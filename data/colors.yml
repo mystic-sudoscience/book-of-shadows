@@ -78,6 +78,9 @@ black:
     - rebirth/renewal
     - secrets
     - set hexes
+  correspondences:
+    holidays:
+      - samhain
   citation:
     - kynes-correspondences
 blue:
@@ -164,6 +167,9 @@ blue:
         - kindness
         - patience
         - well-being
+      correspondences:
+        holidays:
+          - ostara
     midnight:
       properties:
         - darkness
@@ -177,6 +183,10 @@ blue:
         - psychic ability
         - purification
         - strength
+  correspondences:
+    holidays:
+      - mabon
+      - summer solstice
   citation:
     - kynes-correspondences
 brown:
@@ -226,6 +236,10 @@ brown:
     - money
     - nurture
     - stability
+  correspondences:
+    holidays:
+      - earth day
+      - mabon
   citation:
     - kynes-correspondences
 copper:
@@ -293,6 +307,12 @@ gold:
     - success
     - wealth
     - wisdom
+  correspondences:
+    holidays:
+      - lughnasadh
+      - mabon
+      - summer solstice
+      - yule
   citation:
     - kynes-correspondences
 gray:
@@ -428,6 +448,14 @@ green:
       properties:
         - harmony
         - influence
+  correspondences:
+    holidays:
+      - beltane
+      - earth day
+      - imbolc
+      - ostara
+      - summer solstice
+      - yule
   citation:
     - kynes-correspondences
 indigo:
@@ -578,6 +606,12 @@ orange:
     - luck
     - stimulation
     - success
+  correspondences:
+    holidays:
+      - beltane
+      - lughnasadh
+      - mabon
+      - samhain
   citation:
     - kynes-correspondences
 peach:
@@ -650,6 +684,10 @@ pink:
     pale:
       properties:
         - calm
+  correspondences:
+    holidays:
+      - imbolc
+      - ostara
   citation:
     - kynes-correspondences
 purple:
@@ -724,6 +762,9 @@ purple:
         - black magic
         - death
         - grief
+  correspondences:
+    holidays:
+      - lughnasadh
   citation:
     - kynes-correspondences
 red:
@@ -796,6 +837,11 @@ red:
     - sexuality
     - strength
     - willpower
+  correspondences:
+    holidays:
+      - beltane
+      - summer solstice
+      - yule
   citation:
     - kynes-correspondences
 rose:
@@ -865,6 +911,9 @@ silver:
     - psychic ability
     - purification
     - spirituality
+  correspondences:
+    holidays:
+      - yule
   citation:
     - kynes-correspondences
 turquoise:
@@ -925,6 +974,9 @@ violet:
     - transformation
     - truth
     - wisdom
+  correspondences:
+    holidays:
+      - mabon
   citation:
     - kynes-correspondences
 white:
@@ -999,6 +1051,9 @@ white:
     - purity
     - spirituality
     - truth
+  correspondences:
+    holidays:
+      - imbolc
   citation:
     - kynes-correspondences
 yellow:
@@ -1075,5 +1130,12 @@ yellow:
         - anger
         - jealousy
         - prosperity
+  correspondences:
+    holidays:
+      - beltane
+      - imbolc
+      - lughnasadh
+      - mabon
+      - ostara
   citation:
     - kynes-correspondences

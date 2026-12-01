@@ -35,6 +35,8 @@ pomegranate:
     - protection
     - wealth
     - wishes
+  holidays:
+    - samhain
   citation:
     - johnson-mystical-stitches
     - kynes-correspondences

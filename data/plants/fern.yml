@@ -43,6 +43,9 @@ fern:
     - purification
     - wealth
     - youth
+  holidays:
+    - mabon
+    - walpurgis
   citation:
     - cunningham-herbs
     - kynes-correspondences

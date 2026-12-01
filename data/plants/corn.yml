@@ -36,6 +36,11 @@ corn:
       - infusion of cornsilk
       - capsules
       - tincture
+  holidays:
+    - imbolc
+    - lughnasadh
+    - mabon
+    - walpurgis
   citation:
     - cunningham-herbs
     - chevallier-herbal-medicine

@@ -114,6 +114,12 @@ elderberry:
       - infusion
       - tincture
       - decoction of berries
+  holidays:
+    - beltane
+    - midsummer's eve
+    - new year's day
+    - summer solstice
+    - walpurgis
   citation:
     - morgana-green-witch
     - chevallier-herbal-medicine

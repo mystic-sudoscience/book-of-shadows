@@ -80,6 +80,8 @@ ginseng:
       - capsules
       - soup
       - tablets
+  holidays:
+    - lughnasadh
   citation:
     - cunningham-herbs
     - kynes-correspondences

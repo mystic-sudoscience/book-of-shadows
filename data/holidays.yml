@@ -1,4 +1,8 @@
 beltane:
+  date: may 1
+  also known as:
+    - bealteine
+    - may day
   properties:
     - agriculture
     - creativity
@@ -14,23 +18,110 @@ beltane:
     - visions
     - warmth
     - youth
+  correspondences:
+    animals:
+      - bee
+      - cattle (cow)
+      - goat
+      - rabbit
+    colors:
+      - green
+      - orange
+      - red
+      - yellow
+    crystals:
+      - bloodstone
+      - sapphire
+    deities:
+      - aphrodite
+      - artemis
+      - baal
+      - balder
+      - belenus
+      - cernunnos
+      - cupid
+      - cybele
+      - danu
+      - diana
+      - don
+      - eros
+      - faunus
+      - flora
+      - freya
+      - freyr
+      - frigg
+      - maia
+      - odin
+      - pan
+      - rhea
+      - rhiannon
+      - the green man
+      - venus
+    elements:
+      - fire
+    moon:
+      - full
+    planets:
+      - moon
+    plants:
+      - angelica
+      - apple
+      - ash
+      - blackberry
+      - bluebell
+      - cedar
+      - cinquefoil
+      - daisy
+      - elderberry
+      - fir
+      - gorse
+      - hawthorn
+      - honeysuckle
+      - ivy
+      - juniper
+      - lilac
+      - linden
+      - marigold
+      - meadowsweet
+      - mesquite
+      - mushroom
+      - pine
+      - poplar
+      - primrose
+      - rowan
+      - sweet woodruff
+      - white oak
+      - willow
+    seasons:
+      - spring
   citation:
     - kynes-correspondences
-birth of isis:
+birthday of isis:
+  date: july 17
   properties:
     - beginnings
     - endings
     - rebirth/renewal
+  correspondences:
+    deities:
+      - isis
   citation:
     - kynes-correspondences
 compitalia:
+  date: january 12
+  also known as:
+    - feast of the lares
   properties:
     - crossroads
     - prosperity
     - well-being
+  correspondences:
+    animals:
+      - pig
   citation:
     - kynes-correspondences
 earth day:
+  date: april 22
   properties:
     - agriculture
     - awareness
@@ -44,18 +135,51 @@ earth day:
     - healing
     - mindfulness
     - respect
+  correspondences:
+    colors:
+      - brown
+      - green
+    deities:
+      - gaia
+    elements:
+      - earth
+    planets:
+      - earth
+  citation:
+    - kynes-correspondences
+feast of epona:
+  date: december 18
+  correspondences:
+    animals:
+      - horse
+    deities:
+      - athena
+      - epona
+      - minerva
   citation:
     - kynes-correspondences
 festival of luna:
+  date: march 31
   properties:
     - awareness
     - mystery of enchantment
+  correspondences:
+    deities:
+      - luna
+    moon:
+      - full
   citation:
     - kynes-correspondences
 ganesh chaturthi:
+  date: 4th day of bhadrapad (august/september)
+  notes:
+    - birth of ganesh
   properties:
     - community
     - unity
+  correspondences:
+    deities:
+      - ganesh
   citation:
     - kynes-correspondences
 hunting of the wren:
@@ -69,6 +193,11 @@ hunting of the wren:
   citation:
     - kynes-correspondences
 imbolc:
+  date: february 1 or 2
+  also known as:
+    - imbolg
+    - candlemas
+    - oimelc
   properties:
     - activate/awaken
     - animals
@@ -97,9 +226,67 @@ imbolc:
     - light
     - prophecy
     - purification
+  correspondences:
+    animals:
+      - badger
+      - deer
+      - dragon
+      - groundhog
+      - robin
+      - sheep (ewe)
+      - sheep (lamb)
+      - swan
+    colors:
+      - green
+      - pink
+      - white
+      - yellow
+    crystals:
+      - amethyst
+      - turquoise
+    deities:
+      - arianrhod
+      - artio
+      - athena
+      - bragi
+      - brigid
+      - cupid
+      - danu
+      - dian cecht
+      - dumuzi
+      - eros
+      - gaia
+      - inanna
+      - juno
+      - selene
+      - vesta
+    elements:
+      - fire
+    moon:
+      - waxing
+    planets:
+      - moon
+    plants:
+      - angelica
+      - basil
+      - blackberry
+      - blackthorn
+      - cedar
+      - corn
+      - reed
+      - rowan
+      - sycamore
+      - wheat
+    seasons:
+      - winter
+    zodiac:
+      - aquarius
   citation:
     - kynes-correspondences
 lughnasadh:
+  date: august 1
+  also known as:
+    - lammas
   properties:
     - accomplishment
     - agriculture
@@ -109,24 +296,93 @@ lughnasadh:
     - endings
     - release
     - transformation
+  correspondences:
+    animals:
+      - cattle (bull)
+      - cattle (calf)
+      - chicken (rooster)
+    colors:
+      - brown (reddish)
+      - gold
+      - orange
+      - purple
+      - yellow
+    crystals:
+      - citrine
+      - diamond (yellow)
+      - peridot
+    deities:
+      - aine
+      - ceres
+      - demeter
+      - dumuzi
+      - ereshkigal
+      - freya
+      - frigg
+      - inanna
+      - ishtar
+      - kore
+      - lugh
+      - odin
+      - persephone
+    moon:
+      - waning
+    planets:
+      - moon
+    plants:
+      - acacia
+      - aloe
+      - apple
+      - blackberry
+      - corn
+      - ginseng
+      - gorse
+      - myrtle
+      - rowan
+      - wheat
+      - white oak
+    seasons:
+      - summer
   citation:
     - kynes-correspondences
 lunantishees:
+  date: november 11
+  also known as:
+    - day of the sidhe
   properties:
     - connect with the fairy realm
     - connections
     - fairy magic
     - spirits
+  correspondences:
+    deities:
+      - aine
+    plants:
+      - blackthorn
   citation:
     - kynes-correspondences
 lupercalia:
+  date: february 15
+  also known as:
+    - pan's day
   properties:
     - animal fertility
     - fertility
     - purification
+  correspondences:
+    animals:
+      - dog
+      - goat
+    deities:
+      - faunus
+      - pan
   citation:
     - kynes-correspondences
 mabon:
+  date: september 21 or 22
+  also known as:
+    - autumn equinox
+    - alban elfed
   properties:
     - accomplishment
     - agriculture
@@ -134,29 +390,153 @@ mabon:
     - goals
     - gratitude
     - grounding
+  correspondences:
+    animals:
+      - dog
+      - goose (wild)
+      - hawk
+      - swallow
+      - swan
+      - wolf
+    colors:
+      - blue
+      - brown
+      - gold
+      - maroon
+      - orange
+      - violet
+      - yellow
+    crystals:
+      - amethyst
+      - topaz (yellow)
+    deities:
+      - bacchus
+      - dionysus
+      - dumuzi
+      - epona
+      - hermes
+      - inanna
+      - ishtar
+      - kore
+      - mabon
+      - modron
+      - persephone
+      - the green man
+      - the morrigan
+      - thoth
+    elements:
+      - water
+    planets:
+      - sun
+    plants:
+      - aspen
+      - aster
+      - blackberry
+      - cedar
+      - chrysanthemum
+      - corn
+      - fern
+      - grape
+      - hazel
+      - ivy
+      - locust
+      - maple
+      - marigold
+      - myrtle
+      - sage
+      - thistle
+      - wheat
+      - white oak
+    seasons:
+      - autumn
+    times:
+      - dusk
   citation:
     - kynes-correspondences
 midsummer's eve:
+  date: june 22 or 23
+  also known as:
+    - midsummer
   properties:
     - otherworld/underworld
     - purification
     - visions
+  correspondences:
+    animals:
+      - horse
+      - seal
+      - selkies
+    deities:
+      - aine
+      - balder
+      - nergal
+    plants:
+      - betony, wood
+      - elderberry
+      - holly
+      - lavender
+      - st. john's wort
+      - white oak
+    zodiac:
+      - cancer
+  citation:
+    - kynes-correspondences
+neptunalia:
+  date: july 23
+  correspondences:
+    crystals:
+      - salt (sea)
+    deities:
+      - aegir
+      - neptune
+      - ran
+    elements:
+      - water
   citation:
     - kynes-correspondences
 new year's day:
+  date: january 1
+  also known as:
+    - hogmanay
   properties:
     - beginnings
     - hope
+  correspondences:
+    animals:
+      - cattle (bull)
+      - dolphin
+      - robin
+      - wren
+    deities:
+      - bertha
+      - fortuna
+      - hera
+      - janus
+      - juno
+      - jupiter
+      - the morrigan
+      - zeus
+    plants:
+      - elderberry
   citation:
     - kynes-correspondences
 night of hecate:
+  date: november 16
   properties:
     - crossroads
     - night magic
     - witches/witchcraft
+  correspondences:
+    deities:
+      - hecate
   citation:
     - kynes-correspondences
 ostara:
+  date: march 21 or 22
+  also known as:
+    - spring equinox
+    - vernal equinox
+    - alban eilir
   properties:
     - agriculture
     - balance
@@ -167,16 +547,102 @@ ostara:
     - light
     - love
     - rebirth/renewal
+  correspondences:
+    animals:
+      - cormorant
+      - hare
+      - hawk
+      - rabbit
+      - sheep (ram)
+      - snake
+      - sparrow
+      - swallow
+    colors:
+      - blue (light)
+      - green
+      - pink
+      - yellow
+    crystals:
+      - aquamarine
+      - moonstone
+      - rose quartz
+    deities:
+      - adonis
+      - aphrodite
+      - ariadne
+      - artemis
+      - astarte
+      - athena
+      - attis
+      - cernunnos
+      - coatlicue
+      - cybele
+      - demeter
+      - diana
+      - dumuzi
+      - eos
+      - gaia
+      - hera
+      - idunn
+      - iris
+      - ishtar
+      - isis
+      - juno
+      - minerva
+      - mithras
+      - odin
+      - osiris
+      - ostara
+      - pan
+      - persephone
+      - the dagda
+      - the green man
+      - venus
+      - vesta
+    elements:
+      - air
+    planets:
+      - sun
+    plants:
+      - ash
+      - birch
+      - daffodil
+      - gorse
+      - honeysuckle
+      - lily
+      - maple
+      - rose
+      - violet
+      - yew
+    seasons:
+      - spring
+    times:
+      - dawn
+    zodiac:
+      - aries
+      - pisces
   citation:
     - kynes-correspondences
 rosalia:
+  date: may 23
+  also known as:
+    - rose festival
   properties:
     - agriculture
     - beauty
     - smell
+  correspondences:
+    deities:
+      - flora
+    plants:
+      - rose
   citation:
     - kynes-correspondences
 samhain:
+  date: october 31
+  also known as:
+    - samhuinn
+    - hallowmas
   properties:
     - crossroads
     - darkness
@@ -188,16 +654,93 @@ samhain:
     - release
     - visions
     - wisdom
+  correspondences:
+    animals:
+      - bat
+      - boar
+      - cat
+      - cattle (cow)
+      - dog
+    colors:
+      - black
+      - orange
+    crystals:
+      - carnelian
+      - obsidian
+      - onyx
+    deities:
+      - arawn
+      - badb
+      - banba
+      - belenus
+      - cailleach bheur
+      - coyote
+      - durga
+      - hades
+      - hecate
+      - hel
+      - inanna
+      - ishtar
+      - kali
+      - loki
+      - macha
+      - nephthys
+      - odin
+      - pluto
+      - rhiannon
+      - the dagda
+    moon:
+      - new
+    planets:
+      - moon
+    plants:
+      - allspice
+      - angelica
+      - apple
+      - beech
+      - bittersweet
+      - blackthorn
+      - broom
+      - catnip
+      - dittany
+      - garlic
+      - heather
+      - locust
+      - mugwort
+      - mullein
+      - patchouli
+      - pomegranate
+      - reed
+      - sage
+      - willow
+      - witch hazel
+      - yew
+    seasons:
+      - autumn
   citation:
     - kynes-correspondences
 saturnalia:
+  date: december 17 to 23
   properties:
     - lust
     - pleasure
     - reversal of roles
+  correspondences:
+    animals:
+      - donkey
+      - wren
+    deities:
+      - saturn
+    plants:
+      - holly
+      - ivy
   citation:
     - kynes-correspondences
 summer solstice:
+  date: june 21 or 22
+  also known as:
+    - litha
+    - alban hefin
   properties:
     - agriculture
     - changes
@@ -213,22 +756,110 @@ summer solstice:
     - stress
     - success
     - unity
+  correspondences:
+    animals:
+      - cattle
+      - crab
+      - goldfinch
+      - horse
+      - kingfisher
+      - meadowlark
+      - octopus
+      - owl
+      - robin
+      - wren
+    colors:
+      - blue
+      - gold
+      - green
+      - red
+    crystals:
+      - diamond
+      - emerald
+      - jade
+      - lapis lazuli
+      - tiger's eye
+    deities:
+      - amaterasu
+      - apollo
+      - balder
+      - helios
+      - jupiter
+      - loki
+      - lugh
+      - mithras
+      - phoebe
+      - ra
+      - surya
+      - the dagda
+      - the green man
+      - thor
+      - zeus
+    elements:
+      - fire
+    planets:
+      - sun
+    plants:
+      - bay leaf
+      - beech
+      - chamomile
+      - elderberry
+      - galangal
+      - heather
+      - heliotrope
+      - holly
+      - lavender
+      - linden
+      - mistletoe
+      - saffron
+      - st. john's wort
+      - vervain
+      - white oak
+    seasons:
+      - summer
+    times:
+      - noon
   citation:
     - kynes-correspondences
 twelfth night:
+  date: january 6
+  also known as:
+    - epiphany of kore-persephone
+    - bertha night
   properties:
     - manifestation
     - return from darkness
     - visions
+  correspondences:
+    deities:
+      - bertha
+      - kore
+      - persephone
+    plants:
+      - elderberry
   citation:
     - kynes-correspondences
 vasant panchami:
+  date: 5th day of magha (january/february)
+  notes:
+    - start of spring
   properties:
     - changes
     - sweetness of life
+  correspondences:
+    colors:
+      - yellow
+    deities:
+      - sarasvati
+    plants:
+      - grain (rice)
+      - saffron
   citation:
     - kynes-correspondences
 walpurgis:
+  date: april 30
+  also known as:
+    - may eve
   properties:
     - agriculture
     - crossroads
@@ -236,9 +867,42 @@ walpurgis:
     - divination
     - fertility
     - witches/witchcraft
+  correspondences:
+    animals:
+      - dog
+    deities:
+      - holle
+    planets:
+      - earth
+      - sun
+    plants:
+      - angelica
+      - anise
+      - ash
+      - blackthorn
+      - chamomile
+      - dill
+      - elderberry
+      - fennel
+      - fern
+      - flax
+      - geranium
+      - hawthorn
+      - juniper
+      - mandrake
+      - mullein
+      - pennyroyal
+      - rosemary
+      - rue
+      - sage
+      - sweet woodruff
+      - thyme
+      - white oak
   citation:
     - kynes-correspondences
 yule:
+  also known as:
+    - winter solstice
   properties:
     - darkness
     - divination

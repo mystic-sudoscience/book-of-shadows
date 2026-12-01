@@ -98,6 +98,8 @@ galangal:
       - decoction
       - powder
       - tincture
+  holidays:
+    - summer solstice
   citation:
     - morgana-green-witch
     - cunningham-herbs

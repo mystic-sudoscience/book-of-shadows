@@ -65,6 +65,13 @@ sun:
     - protection
     - solar energy
     - solar magic
+  correspondences:
+    holidays:
+      - mabon
+      - ostara
+      - summer solstice
+      - walpurgis
+      - yule
   citation:
     - kynes-correspondences
     - johnson-mystical-stitches
@@ -136,6 +143,12 @@ moon:
     - protection
     - psychic ability
     - subconscious
+  correspondences:
+    holidays:
+      - beltane
+      - imbolc
+      - lughnasadh
+      - samhain
   citation:
     - kynes-correspondences
 mercury:
@@ -256,6 +269,10 @@ earth:
     - purpose
     - revenge
     - spirits
+  correspondences:
+    holidays:
+      - earth day
+      - walpurgis
   citation:
     - kynes-correspondences
     - johnson-mystical-stitches

@@ -63,6 +63,7 @@ heather:
     humans: false
     pets: false
   holidays:
+    - samhain
     - summer solstice
   medicinal:
     parts used: flowering tips

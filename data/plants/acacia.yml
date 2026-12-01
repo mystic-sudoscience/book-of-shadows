@@ -54,6 +54,8 @@ acacia:
   toxicity:
     notes:
       - may cause gastritis
+  holidays:
+    - lughnasadh
   citation:
     - cunningham-herbs
     - kynes-correspondences

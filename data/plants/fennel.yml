@@ -83,6 +83,8 @@ fennel:
       - infusion
       - syrup
       - eyewash
+  holidays:
+    - walpurgis
   citation:
     - morgana-green-witch
     - kynes-correspondences

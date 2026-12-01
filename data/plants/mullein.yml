@@ -99,6 +99,9 @@ mullein:
     preparations:
       - infusion
       - infused oil of flowers
+  holidays:
+    - samhain
+    - walpurgis
   citation:
     - morgana-green-witch
     - kynes-correspondences

@@ -64,6 +64,11 @@ earth:
     - prosperity
     - stability
     - wealth
+  correspondences:
+    holidays:
+      - earth day
+      - hunting of the wren
+      - yule
   citation:
     - cunningham-herbs
     - kynes-correspondences
@@ -128,6 +133,9 @@ air:
     - psychic ability
     - travel
     - wisdom
+  correspondences:
+    holidays:
+      - ostara
   citation:
     - cunningham-herbs
     - kynes-correspondences
@@ -195,6 +203,11 @@ fire:
     - sexuality
     - transformation
     - willpower
+  correspondences:
+    holidays:
+      - beltane
+      - imbolc
+      - summer solstice
   citation:
     - cunningham-herbs
     - kynes-correspondences
@@ -266,6 +279,10 @@ water:
     - purification
     - reconciliation
     - sleep
+  correspondences:
+    holidays:
+      - mabon
+      - neptunalia
   citation:
     - cunningham-herbs
     - kynes-correspondences

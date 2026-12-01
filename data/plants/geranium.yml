@@ -56,6 +56,8 @@ geranium:
     - relationships
     - security
     - spirituality
+  holidays:
+    - walpurgis
   citation:
     - cunningham-herbs
     - kynes-correspondences

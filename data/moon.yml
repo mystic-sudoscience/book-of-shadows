@@ -28,6 +28,9 @@ new:
     - manifestation
     - night magic
     - rebirth/renewal
+  correspondences:
+    holidays:
+      - samhain
   citation:
     - kynes-correspondences
     - johnson-mystical-stitches
@@ -68,6 +71,9 @@ waxing:
     - luck
     - money
     - motivation
+  correspondences:
+    holidays:
+      - imbolc
   citation:
     - kynes-correspondences
 waxing summer:
@@ -224,6 +230,10 @@ full:
         - goals
         - home
         - truth
+  correspondences:
+    holidays:
+      - beltane
+      - festival of luna
   citation:
     - kynes-correspondences
     - johnson-mystical-stitches
@@ -263,6 +273,9 @@ waning:
     - release
     - reversal
     - transformation
+  correspondences:
+    holidays:
+      - lughnasadh
   citation:
     - kynes-correspondences
 waning gibbous:

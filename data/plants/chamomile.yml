@@ -110,6 +110,10 @@ chamomile:
       - ointment
       - essential oil
       - tincture
+  holidays:
+    - summer solstice
+    - walpurgis
+    - yule
   citation:
     - morgana-green-witch
     - kynes-correspondences

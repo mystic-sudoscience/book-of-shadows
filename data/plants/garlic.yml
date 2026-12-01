@@ -99,6 +99,8 @@ garlic:
       - capsules
       - tablets
       - syrup
+  holidays:
+    - samhain
   citation:
     - morgana-green-witch
     - cunningham-herbs

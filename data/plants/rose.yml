@@ -130,6 +130,9 @@ rose:
     preparations:
       - rosewater
       - essential oil
+  holidays:
+    - ostara
+    - rosalia
   citation:
     - morgana-green-witch
     - kynes-correspondences

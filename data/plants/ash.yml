@@ -81,6 +81,10 @@ ash:
     uses:
       - fever
       - mild constipation
+  holidays:
+    - beltane
+    - ostara
+    - walpurgis
   citation:
     - morgana-green-witch
     - kynes-correspondences

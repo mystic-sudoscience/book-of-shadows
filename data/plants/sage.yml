@@ -92,6 +92,7 @@ sage:
   holidays:
     - mabon
     - samhain
+    - walpurgis
     - yule
   medicinal:
     parts used: leaves

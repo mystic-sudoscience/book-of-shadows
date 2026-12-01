@@ -37,6 +37,9 @@ aquarius:
     - independence
     - intelligence
     - spirituality
+  correspondences:
+    holidays:
+      - imbolc
   citation:
     - kynes-correspondences
     - johnson-mystical-stitches
@@ -82,6 +85,9 @@ aries:
     - energy
     - leadership
     - passion
+  correspondences:
+    holidays:
+      - ostara
   citation:
     - kynes-correspondences
     - johnson-mystical-stitches
@@ -123,6 +129,9 @@ cancer:
     - protection
     - psychic ability
     - sensitivity
+  correspondences:
+    holidays:
+      - midsummer's eve
   citation:
     - kynes-correspondences
     - johnson-mystical-stitches
@@ -322,6 +331,9 @@ pisces:
     - psychic ability
     - sensitivity
     - spirituality
+  correspondences:
+    holidays:
+      - ostara
   citation:
     - kynes-correspondences
     - johnson-mystical-stitches
@@ -363,6 +375,9 @@ sagittarius:
     - spirituality
     - travel
     - truth
+  correspondences:
+    holidays:
+      - yule
   citation:
     - kynes-correspondences
     - johnson-mystical-stitches

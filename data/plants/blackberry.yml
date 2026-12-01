@@ -43,6 +43,8 @@ blackberry:
     - spirits
     - wealth
   holidays:
+    - beltane
+    - imbolc
     - lughnasadh
     - mabon
   medicinal:

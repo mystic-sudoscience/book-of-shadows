@@ -69,6 +69,14 @@ white oak:
   toxicity:
     humans: false
     pets: false
+  holidays:
+    - beltane
+    - lughnasadh
+    - mabon
+    - midsummer's eve
+    - summer solstice
+    - walpurgis
+    - yule
   citation:
     - morgana-green-witch
     - kynes-correspondences

@@ -505,6 +505,9 @@ amethyst:
         - purification
         - strength
         - stress
+  holidays:
+    - imbolc
+    - mabon
   citation:
     - kynes-correspondences
     - riteofritual-crystals
@@ -820,6 +823,8 @@ aquamarine:
     - psychic ability
     - stress
     - travel
+  holidays:
+    - ostara
   citation:
     - kynes-correspondences
 aragonite:
@@ -1481,6 +1486,8 @@ carnelian:
     yellow:
       properties:
         - eloquence
+  holidays:
+    - samhain
   citation:
     - kynes-correspondences
     - riteofritual-crystals
@@ -1954,6 +1961,8 @@ diamond:
       properties:
         - clarity
         - support
+  holidays:
+    - summer solstice
   citation:
     - kynes-correspondences
 diopside:
@@ -2072,6 +2081,8 @@ emerald:
     - psychic ability
     - secure love
     - security in love
+  holidays:
+    - summer solstice
   citation:
     - kynes-correspondences
 fluorite:
@@ -2704,6 +2715,8 @@ jade:
       core properties:
         - clarity
         - concentration/focus
+  holidays:
+    - summer solstice
   citation:
     - kynes-correspondences
     - riteofritual-crystals
@@ -3284,6 +3297,8 @@ lapis lazuli:
     - prophecy
     - stimulation
     - unity
+  holidays:
+    - summer solstice
   citation:
     - kynes-correspondences
     - riteofritual-crystals
@@ -3660,6 +3675,8 @@ moonstone:
         - spiritual guidance
       notes:
         - also known as white labradorite.
+  holidays:
+    - ostara
   citation:
     - kynes-correspondences
     - riteofritual-crystals
@@ -3883,6 +3900,8 @@ obsidian:
         - purification
         - spiritual energy
         - support
+  holidays:
+    - samhain
   citation:
     - kynes-correspondences
     - riteofritual-crystals
@@ -3952,6 +3971,8 @@ onyx:
         - insight
         - psychic ability
         - spiritual connections
+  holidays:
+    - samhain
   citation:
     - kynes-correspondences
     - riteofritual-crystals
@@ -4689,6 +4710,8 @@ ruby:
     - power
     - protection
     - self-respect
+  holidays:
+    - yule
   citation:
     - kynes-correspondences
 ruby in zoisite:
@@ -4824,6 +4847,8 @@ sapphire:
         - attract prosperity
         - magic
         - moods
+  holidays:
+    - beltane
   citation:
     - kynes-correspondences
 sard:
@@ -5439,6 +5464,8 @@ tiger's eye:
         - vitality
       notes:
         - often heat-treated golden tiger's eye
+  holidays:
+    - summer solstice
   citation:
     - kynes-correspondences
     - riteofritual-crystals
@@ -5534,6 +5561,8 @@ topaz:
         - peace
         - psychic ability
         - sleep
+  holidays:
+    - mabon
   citation:
     - kynes-correspondences
 tourmaline:
@@ -5839,6 +5868,8 @@ turquoise:
     - unity
     - wealth
     - well-being
+  holidays:
+    - imbolc
   citation:
     - kynes-correspondences
 unakite:

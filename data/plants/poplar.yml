@@ -37,6 +37,8 @@ poplar:
   toxicity:
     humans: false
     pets: false
+  holidays:
+    - beltane
   citation:
     - morgana-green-witch
     - kynes-correspondences

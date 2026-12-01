@@ -11,6 +11,11 @@ wheat:
     - purity
     - rebirth/renewal
     - wealth
+  holidays:
+    - imbolc
+    - lughnasadh
+    - mabon
+    - walpurgis
   citation:
     - cunningham-herbs
     - kynes-correspondences
