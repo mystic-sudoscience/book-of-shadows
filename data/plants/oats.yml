@@ -1,8 +1,14 @@
 oats:
-  planet: venus
+  type: grain
+  planet: venus, earth
   element: earth
   properties:
     - money
+    - abundance
+    - animals
+    - cycles
+    - fertility
+    - wealth
   medicinal:
     parts used: seeds, straw
     key constituents:
@@ -31,6 +37,22 @@ oats:
       - itchiness and eczema
     preparations:
       - decoction
+  holidays:
+    - imbolc
+    - lughnasadh
+    - mabon
+    - walpurgis
+  correspondences:
+    colors:
+      - yellow
+    deities:
+      - bertha
+      - ceres
+      - cerridwen
+      - demeter
+      - inanna
+      - lugh
   citation:
     - cunningham-herbs
     - chevallier-herbal-medicine
+    - kynes-correspondences

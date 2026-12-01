@@ -69,10 +69,15 @@ lugh:
       - sun
     plants:
       - apple
+      - barley
       - birch
+      - corn
       - gorse
-      - grain
       - holly
+      - oats
+      - rice
+      - rye
+      - wheat
       - yew
   citation:
     - kynes-correspondences

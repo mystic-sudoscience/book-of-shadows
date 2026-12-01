@@ -1,5 +1,6 @@
 wheat:
-  planet: venus
+  type: grain
+  planet: venus, earth
   element: earth
   properties:
     - abundance
@@ -11,11 +12,25 @@ wheat:
     - purity
     - rebirth/renewal
     - wealth
+    - animals
+    - cycles
   holidays:
     - imbolc
     - lughnasadh
     - mabon
     - walpurgis
+  correspondences:
+    colors:
+      - yellow
+    deities:
+      - bertha
+      - byelobog
+      - ceres
+      - cerridwen
+      - demeter
+      - inanna
+      - lugh
+      - osiris
   citation:
     - cunningham-herbs
     - kynes-correspondences

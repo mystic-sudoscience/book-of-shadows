@@ -1,0 +1,34 @@
+rice:
+  type: grain
+  planet: sun, earth
+  element: air
+  properties:
+    - abundance
+    - animals
+    - cycles
+    - fertility
+    - money
+    - protection
+    - rain magic
+    - wealth
+  holidays:
+    - imbolc
+    - lughnasadh
+    - mabon
+    - vasant panchami
+    - walpurgis
+  correspondences:
+    colors:
+      - yellow
+    deities:
+      - amaterasu
+      - bertha
+      - ceres
+      - cerridwen
+      - demeter
+      - inanna
+      - lugh
+      - sarasvati
+  citation:
+    - cunningham-herbs
+    - kynes-correspondences

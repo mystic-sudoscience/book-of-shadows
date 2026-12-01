@@ -60,16 +60,21 @@ cerridwen:
     planets:
       - moon
     plants:
+      - barley
       - beech
       - birch
+      - corn
       - elm
-      - grain
       - honeysuckle
       - locust
       - oak
+      - oats
+      - rice
       - rowan
+      - rye
       - spruce
       - vervain
+      - wheat
       - willow
     sea:
       - cowry

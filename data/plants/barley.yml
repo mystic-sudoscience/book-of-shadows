@@ -1,0 +1,36 @@
+barley:
+  type: grain
+  planet: venus, earth
+  element: earth
+  properties:
+    - abundance
+    - animals
+    - cycles
+    - fertility
+    - healing
+    - love
+    - protection
+    - wealth
+  holidays:
+    - imbolc
+    - lughnasadh
+    - mabon
+    - walpurgis
+  correspondences:
+    colors:
+      - yellow
+    deities:
+      - bertha
+      - ceres
+      - cerridwen
+      - demeter
+      - geb
+      - inanna
+      - lugh
+      - odin
+    moon:
+      - full (august)
+      - full (september)
+  citation:
+    - cunningham-herbs
+    - kynes-correspondences

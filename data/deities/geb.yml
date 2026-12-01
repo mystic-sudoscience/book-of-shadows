@@ -19,7 +19,7 @@ geb:
     planets:
       - earth
     plants:
-      - grain
+      - barley
       - reed
   citation:
     - kynes-correspondences

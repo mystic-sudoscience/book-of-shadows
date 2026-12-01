@@ -1,0 +1,30 @@
+rye:
+  type: grain
+  planet: venus, earth
+  element: earth
+  properties:
+    - abundance
+    - animals
+    - cycles
+    - fertility
+    - fidelity
+    - love
+    - wealth
+  holidays:
+    - imbolc
+    - lughnasadh
+    - mabon
+    - walpurgis
+  correspondences:
+    colors:
+      - yellow
+    deities:
+      - bertha
+      - ceres
+      - cerridwen
+      - demeter
+      - inanna
+      - lugh
+  citation:
+    - cunningham-herbs
+    - kynes-correspondences

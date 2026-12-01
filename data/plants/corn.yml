@@ -1,5 +1,6 @@
 corn:
-  planet: venus
+  type: grain
+  planet: venus, sun, earth
   element: earth
   properties:
     - protection
@@ -9,6 +10,11 @@ corn:
     - balance
     - mind
     - pregnancy/childbirth
+    - abundance
+    - animals
+    - cycles
+    - fertility
+    - wealth
   medicinal:
     parts used: cornsilk, meal
     key constituents:
@@ -41,6 +47,34 @@ corn:
     - lughnasadh
     - mabon
     - walpurgis
+  correspondences:
+    animals:
+      - jaguar
+    colors:
+      - yellow
+    deities:
+      - bertha
+      - ceres
+      - cerridwen
+      - demeter
+      - epona
+      - inanna
+      - lugh
+      - osiris
+      - persephone
+      - quetzalcoatl
+      - spider woman
+      - surya
+      - xochiquetzal
+    directions:
+      - west
+    moon:
+      - full (august)
+      - full (june)
+    seasons:
+      - summer
+    tarot:
+      - empress
   citation:
     - cunningham-herbs
     - chevallier-herbal-medicine

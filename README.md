@@ -81,7 +81,8 @@ aconite:
 ```
 
 `type` is one of `tree`, `herb & garden`, or `misc` (the categories used in
-*Llewellyn's Complete Book of Correspondences*). Leave it out if unsure.
+*Llewellyn's Complete Book of Correspondences*), or `grain` for individual grains (barley, corn, oats, rice, rye, wheat).
+Kynes groups grains under one entry; here each grain has its own file so the spell builder can suggest the specific one. Leave it out if unsure.
 
 Only `parts used`, `planet`, `element`, `properties`, and `citation` are typically present. `moon phase`, `zodiac sign`, `chakra`, `toxicity`, `notes`, and `holidays` are optional.
 

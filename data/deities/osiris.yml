@@ -74,13 +74,14 @@ osiris:
       - acacia
       - blackberry/bram ble
       - cedar
+      - corn
       - dittany
       - fir
-      - grain
       - ivy
       - lotus
       - orrisroot
       - sycamore
+      - wheat
       - willow
     zodiac:
       - scorpio

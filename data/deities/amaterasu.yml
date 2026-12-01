@@ -52,8 +52,8 @@ amaterasu:
     planets:
       - sun
     plants:
-      - grain
       - heliotrope
       - olive
+      - rice
   citation:
     - kynes-correspondences

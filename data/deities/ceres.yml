@@ -42,11 +42,16 @@ ceres:
       - earth
       - saturn
     plants:
-      - grain
+      - barley
+      - corn
       - laurel
       - oak
+      - oats
       - pomegranate
       - poppy
+      - rice
+      - rye
+      - wheat
       - willow
     zodiac:
       - cancer id flowers

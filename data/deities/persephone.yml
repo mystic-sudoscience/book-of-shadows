@@ -38,11 +38,12 @@ persephone:
       - moon
       - pluto
     plants:
+      - corn
       - daffodil
       - dittany
       - ivy
       - poppy
-      - vervain i grain
+      - vervain
     zodiac:
       - scorpio
       - virgo

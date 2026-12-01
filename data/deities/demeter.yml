@@ -75,7 +75,8 @@ demeter:
       - earth
       - saturn
     plants:
-      - grain
+      - barley
+      - corn
       - lady's mantle
       - myrrh
       - oak
@@ -84,6 +85,7 @@ demeter:
       - rose
       - sunflower
       - vervain
+      - wheat
     zodiac:
       - cancer
       - virgo

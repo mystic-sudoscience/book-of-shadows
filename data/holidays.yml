@@ -268,13 +268,17 @@ imbolc:
       - moon
     plants:
       - angelica
+      - barley
       - basil
       - blackberry
       - blackthorn
       - cedar
       - corn
+      - oats
       - reed
+      - rice
       - rowan
+      - rye
       - sycamore
       - wheat
     seasons:
@@ -333,12 +337,16 @@ lughnasadh:
       - acacia
       - aloe
       - apple
+      - barley
       - blackberry
       - corn
       - ginseng
       - gorse
       - myrtle
+      - oats
+      - rice
       - rowan
+      - rye
       - wheat
       - white oak
     seasons:
@@ -431,6 +439,7 @@ mabon:
     plants:
       - aspen
       - aster
+      - barley
       - blackberry
       - cedar
       - chrysanthemum
@@ -443,6 +452,9 @@ mabon:
       - maple
       - marigold
       - myrtle
+      - oats
+      - rice
+      - rye
       - sage
       - thistle
       - wheat
@@ -852,7 +864,7 @@ vasant panchami:
     deities:
       - sarasvati
     plants:
-      - grain (rice)
+      - rice
       - saffron
   citation:
     - kynes-correspondences
