@@ -59,7 +59,7 @@ mugwort:
     humans: true
     pets: true
     notes:
-      - humans: nontoxic in small amounts
+      - "humans: nontoxic in small amounts"
       - avoid if pregnant
   holidays:
     - samhain

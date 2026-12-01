@@ -39,7 +39,7 @@ raspberry:
     humans: false
     pets: true
     notes:
-      - pets: berries are not toxic; those who are pregnant or breastfeeding should not ingest raspberry leaves
+      - "pets: berries are not toxic; those who are pregnant or breastfeeding should not ingest raspberry leaves"
       - do not take medicinally in early pregnancy
   medicinal:
     parts used: leaves, fruit

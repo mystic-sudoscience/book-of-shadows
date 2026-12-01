@@ -87,7 +87,7 @@ vervain:
     humans: true
     pets: true
     notes:
-      - humans: nontoxic in small amounts
+      - "humans: nontoxic in small amounts"
       - avoid if pregnant
       - can cause vomiting in excess
   holidays:

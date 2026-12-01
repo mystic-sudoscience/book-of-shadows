@@ -11,7 +11,7 @@ wood sorrel:
     humans: true
     pets: true
     notes:
-      - humans: nontoxic in small amounts
+      - "humans: nontoxic in small amounts"
       - those who are pregnant and people with gout should avoid consuming it
   holidays:
     - summer solstice

@@ -74,7 +74,7 @@ hawthorn:
     pets: true
     notes:
       - edible if seeds removed
-      - pets: nontoxic in small amounts
+      - "pets: nontoxic in small amounts"
       - drug interactions are possible; may interfere with digitalis medications
       - may interact with prescribed medicines
       - especially for blood pressure and heart conditions

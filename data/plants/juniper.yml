@@ -76,7 +76,7 @@ juniper:
     humans: true
     pets: true
     notes:
-      - humans: nontoxic in small amounts
+      - "humans: nontoxic in small amounts"
       - avoid if pregnant
       - do not abuse, internally; not for long-term use (maximum of 4-6 weeks at a time)
       - avoid if prone to heavy menstrual bleeding

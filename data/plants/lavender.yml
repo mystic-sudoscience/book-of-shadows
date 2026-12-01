@@ -72,7 +72,7 @@ lavender:
     humans: false
     pets: true
     notes:
-      - pets: nontoxic in small amounts
+      - "pets: nontoxic in small amounts"
       - do not take essential oil internally except under professional supervision
   holidays:
     - summer solstice

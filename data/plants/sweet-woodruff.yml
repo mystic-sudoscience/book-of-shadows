@@ -35,7 +35,7 @@ sweet woodruff:
     humans: true
     pets: false
     notes:
-      - humans: nontoxic in small amounts
+      - "humans: nontoxic in small amounts"
       - excessive doses can cause internal bleeding
       - do not use with medication for circulatory problems
       - avoid if pregnant

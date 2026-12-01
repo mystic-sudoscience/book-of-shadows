@@ -70,7 +70,7 @@ lilac:
     humans: false
     pets: true
     notes:
-      - pets: nontoxic in small amounts
+      - "pets: nontoxic in small amounts"
   holidays:
     - beltane
   citation:
