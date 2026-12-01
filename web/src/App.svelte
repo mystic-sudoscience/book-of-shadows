@@ -5,6 +5,7 @@
   import Details from './components/Details.svelte'
   import Spell from './components/Spell.svelte'
   import SpellPage from './components/SpellPage.svelte'
+  import AltarPage from './components/AltarPage.svelte'
   import Chip from './components/Chip.svelte'
   import ModeSwitch from './components/ModeSwitch.svelte'
   import WebLegend from './components/WebLegend.svelte'
@@ -12,7 +13,8 @@
   import { TYPE_ORDER } from './lib/types.js'
   import { intentionWeb, spellWeb, itemView } from './lib/web.js'
   import { parseHash, intentionsHash, itemHash, go, MAX_INTENTIONS, isItemHub, itemHub, isSpellRoute } from './lib/route.js'
-  import { persisted, spell } from './lib/state.svelte.js'
+  import { persisted, spell, altar } from './lib/state.svelte.js'
+  import { isOwnable } from './lib/altar.js'
 
   let route = $state(parseHash(location.hash))
   $effect(() => {
@@ -27,6 +29,12 @@
   let selectedId = $state(null)
 
   const onSpellTab = $derived(isSpellRoute(route))
+  const onAltarTab = $derived(route.mode === 'altar')
+  const onExploreTab = $derived(!onSpellTab && !onAltarTab)
+  // Full-width pages (no filters column).
+  const pageMode = $derived(route.mode === 'home' || onAltarTab)
+  // Intentions to filter the altar by (from the search box on the Altar tab).
+  let altarIntentions = $state([])
   // Where the Explore tab returns to, and the hubs of the last web (so item views can build on them).
   let lastExplore = $state('#/explore')
   let lastHubs = $state([])
@@ -37,12 +45,12 @@
   )
   const baseHubs = $derived(hubs.length ? hubs : lastHubs)
   // The intentions to highlight in item details.
-  const highlight = $derived(onSpellTab ? spell.intentions : baseHubs.filter((h) => !isItemHub(h)))
+  const highlight = $derived(onSpellTab ? spell.intentions : onAltarTab ? altarIntentions : baseHubs.filter((h) => !isItemHub(h)))
   const selected = $derived(selectedId ? itemsById.get(selectedId) : null)
   const spellSet = $derived(new Set(spell.ids))
 
   $effect(() => {
-    if (!onSpellTab) lastExplore = location.hash || '#/explore'
+    if (onExploreTab) lastExplore = location.hash || '#/explore'
   })
   $effect(() => {
     if (hubs.length) lastHubs = hubs
@@ -53,7 +61,9 @@
 
   // The graph for the current view.
   const view = $derived.by(() => {
-    const ctx = { exact: exact.value, enabled: enabled.value, spellSet }
+    // Only reads the altar when filtering by it, so ticking 'I have this' doesn't redraw every web.
+    const ownedSet = altar.ownedOnly ? new Set(altar.ids) : null
+    const ctx = { exact: exact.value, enabled: enabled.value, spellSet, ownedOnly: altar.ownedOnly, ownedSet }
     if (route.mode === 'intentions' && hubs.length) return intentionWeb(hubs, ctx)
     if (route.mode === 'spell' && spell.ids.length) return spellWeb(spell.items, { ...ctx, starred: spell.intentions })
     if (route.mode === 'item' && itemsById.has(route.item)) return itemView(itemsById.get(route.item), ctx)
@@ -75,17 +85,29 @@
     go(itemHash(id))
   }
 
+  // On the Altar tab, searching an item you can own puts it on the altar.
+  function altarItem(id) {
+    if (isOwnable(itemsById.get(id))) altar.add(id)
+    selectedId = id
+  }
+  const addAltarIntention = (name) => (altarIntentions = altarIntentions.includes(name) ? altarIntentions : [...altarIntentions, name])
+  function exploreOwned() {
+    altar.ownedOnly = true
+    go(intentionsHash(altarIntentions.slice(0, MAX_INTENTIONS)))
+  }
+
   let graph = $state()
   let panelOpen = $state(false) // mobile: show sidebar
   const starters = allIntentions.slice(0, 18)
 </script>
 
-<div class="app" class:spellpage={route.mode === 'home'}>
+<div class="app" class:spellpage={pageMode}>
   <header class="top">
     <h1><a href="#/">Spell Web</a></h1>
     <nav class="tabs" aria-label="Sections">
       <a href="#/" class:on={onSpellTab} aria-current={onSpellTab ? 'page' : undefined}>Spell{#if spell.ids.length}&nbsp;<span class="n">{spell.ids.length}</span>{/if}</a>
-      <a href={lastExplore} class:on={!onSpellTab} aria-current={!onSpellTab ? 'page' : undefined}>Explore</a>
+      <a href={lastExplore} class:on={onExploreTab} aria-current={onExploreTab ? 'page' : undefined}>Explore</a>
+      <a href="#/altar" class:on={onAltarTab} aria-current={onAltarTab ? 'page' : undefined}>Altar{#if altar.ids.length}&nbsp;<span class="n">{altar.ids.length}</span>{/if}</a>
     </nav>
     <nav class="history">
       <button class="btn" onclick={() => history.back()} aria-label="Back" title="Back">←</button>
@@ -93,6 +115,8 @@
     </nav>
     {#if onSpellTab}
       <Search placeholder="Add an intention to the spell, or find an item…" onintention={spell.addIntention} onitem={select} />
+    {:else if onAltarTab}
+      <Search placeholder="Add something you own, or filter by intention…" onintention={addAltarIntention} onitem={altarItem} />
     {:else}
       <Search
         placeholder={hubs.length && hubs.length < MAX_INTENTIONS ? 'Add an intention to overlap, or find an item…' : 'Search intentions or items…'}
@@ -117,11 +141,24 @@
 
   <aside class="left" class:open={panelOpen}>
     <ModeSwitch />
+    <label class="owned-only" title="Hide plants, crystals and metals that aren't on your altar">
+      <input type="checkbox" checked={altar.ownedOnly} onchange={(e) => (altar.ownedOnly = e.currentTarget.checked)} />
+      Only what I own <span class="muted">{altar.ids.length}</span>
+    </label>
     <TypeToggles enabled={enabled.value} counts={view?.counts ?? null} onchange={(t) => (enabled.value = t)} />
   </aside>
 
-  <main class="stage" class:scroll={route.mode === 'home'}>
-    {#if route.mode === 'home'}
+  <main class="stage" class:scroll={pageMode}>
+    {#if onAltarTab}
+      <AltarPage
+        exact={exact.value}
+        intentions={altarIntentions}
+        {selectedId}
+        onselect={select}
+        onremoveintention={(a) => (altarIntentions = altarIntentions.filter((x) => x !== a))}
+        onexplore={exploreOwned}
+      />
+    {:else if route.mode === 'home'}
       <SpellPage
         exact={exact.value}
         {selectedId}
@@ -149,7 +186,13 @@
         <button class="btn" onclick={() => graph.fit()} aria-label="Fit to screen">Fit</button>
       </div>
       {#if view.shown === 0}
-        <div class="overlay center"><p>No items of the selected types. Turn on more types in Filters.</p></div>
+        <div class="overlay center">
+          {#if altar.ownedOnly}
+            <p>Nothing you own fits here. <button class="link" onclick={() => (altar.ownedOnly = false)}>Show everything</button></p>
+          {:else}
+            <p>No items of the selected types. Turn on more types in Filters.</p>
+          {/if}
+        </div>
       {/if}
     {:else}
       <div class="home">
@@ -187,6 +230,9 @@
           onclose={() => (selectedId = null)}
         />
       </div>
+    {/if}
+    {#if onAltarTab && !selected}
+      <div class="panel muted">Select something on your altar to change its forms or note.</div>
     {/if}
     {#if !onSpellTab}
       <div class="panel">
@@ -279,6 +325,25 @@
   }
   .filters-btn {
     display: none;
+  }
+  .owned-only {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 12px 0 14px;
+    padding: 6px 8px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    font-size: 13px;
+    cursor: pointer;
+  }
+  .owned-only input {
+    margin: 0;
+    accent-color: var(--owned);
+  }
+  .owned-only .muted {
+    margin-left: auto;
+    font-size: 12px;
   }
   .plain {
     color: inherit;

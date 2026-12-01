@@ -1,6 +1,8 @@
 <script>
   import Value from './Value.svelte'
   import RefList from './RefList.svelte'
+  import AltarForms from './AltarForms.svelte'
+  import { isOwnable } from '../lib/altar.js'
   import { bibliography, itemsById, countFor, toxicityWarning, relatedTo, groupsOf, mode } from '../lib/data.js'
   import { typeInfo, itemColor } from '../lib/types.js'
   import { groupBy } from '../lib/util.js'
@@ -56,6 +58,10 @@
     <button class="btn" onclick={() => onfocus(item.id)}>Centre web on this</button>
     <button class="btn" disabled={inWeb} onclick={() => onaddhub(item.id)} title="Add as a hub to the intention web, to overlap with your intentions and other items">{inWeb ? '✓ In web' : '+ Add to web'}</button>
   </div>
+
+  {#if isOwnable(item)}
+    <AltarForms {item} />
+  {/if}
 
   {#if warning}
     <div class="warning" role="note">

@@ -6,6 +6,7 @@
 //   #/i/love/@crystals%3Ajet  '@' + item id
 //   #/item/plants%3Arose    web centred on one item
 //   #/spell                 web of the current spell's components
+//   #/altar                 what you own
 
 export const MAX_INTENTIONS = 5
 
@@ -19,6 +20,7 @@ export function parseHash(hash) {
   if (parts[0] === 'item' && parts[1]) return { mode: 'item', item: parts[1] }
   if (parts[0] === 'spell') return { mode: 'spell' }
   if (parts[0] === 'explore') return { mode: 'explore' }
+  if (parts[0] === 'altar') return { mode: 'altar' }
   return { mode: 'home' }
 }
 

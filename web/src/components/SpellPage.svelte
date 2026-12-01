@@ -2,11 +2,13 @@
   // The spell workspace: name, intentions, components, balance, and ideas to add.
   import ItemRow from './ItemRow.svelte'
   import Chip from './Chip.svelte'
-  import Balance from './Balance.svelte'
+  import ElementalBalance from './ElementalBalance.svelte'
+  import ChakraFocus from './ChakraFocus.svelte'
   import { toxicityWarning, matchingProps, relatedTo, groupCountFor, intentions as allIntentions } from '../lib/data.js'
   import { typeInfo } from '../lib/types.js'
   import { sharedCorrespondences, bestDay as findBestDay, suggestions } from '../lib/spell.js'
-  import { spell } from '../lib/state.svelte.js'
+  import { spell, altar } from '../lib/state.svelte.js'
+  import { ownedFilter } from '../lib/web.js'
 
   let { exact = false, selectedId = null, onselect, onexplore, onview } = $props()
 
@@ -16,7 +18,7 @@
   const shared = $derived(sharedCorrespondences(items))
   const bestDay = $derived(findBestDay(shared))
   const uncovered = $derived(intentions.filter((a) => !items.some((it) => matchingProps(it, a, exact).length)))
-  const ideas = $derived(suggestions(items, intentions, exact))
+  const ideas = $derived(suggestions(items, intentions, exact, { keep: ownedFilter({ ownedOnly: altar.ownedOnly, ownedSet: new Set(altar.ids) }) }))
   const related = (a) => (exact ? [] : [...relatedTo(a)].slice(1))
   let showAllIdeas = $state(false)
   const starters = allIntentions.slice(0, 12)
@@ -101,8 +103,12 @@
   {#if items.length}
     <section class="grid">
       <div>
-        <h3 class="label">Balance</h3>
-        <Balance {items} {onselect} />
+        <h3 class="label">Elemental balance</h3>
+        <ElementalBalance {items} {onselect} />
+      </div>
+      <div>
+        <h3 class="label">Chakras</h3>
+        <ChakraFocus {items} {onselect} />
       </div>
       {#if shared.length}
         <div>
@@ -131,9 +137,15 @@
     <section>
       <h3 class="label">Ideas to add</h3>
       {#if !ideas.length}
-        <p class="muted">Nothing else matches these intentions.</p>
+        <p class="muted">
+          Nothing else matches these intentions{altar.ownedOnly ? ' among what you own' : ''}.
+          {#if altar.ownedOnly}<button class="link" onclick={() => (altar.ownedOnly = false)}>Show everything</button>{/if}
+        </p>
       {:else}
-        <p class="muted">Best matches for your intentions{items.length ? ', favouring ones that fill a missing chakra or element' : ''}.</p>
+        <p class="muted">
+          Best matches for your intentions{items.length ? ', favouring ones that fill a missing chakra or element' : ''}.
+          <label class="owned-only"><input type="checkbox" checked={altar.ownedOnly} onchange={(e) => (altar.ownedOnly = e.currentTarget.checked)} /> Only plants, crystals and metals I own</label>
+        </p>
         <div class="ideas">
           {#each showAllIdeas ? ideas : ideas.slice(0, 6) as g (g.type)}
             <div>
@@ -260,6 +272,19 @@
   }
   .link {
     align-self: flex-start;
+  }
+  .owned-only {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    margin-left: 6px;
+    color: var(--text);
+    cursor: pointer;
+    white-space: nowrap;
+  }
+  .owned-only input {
+    margin: 0;
+    accent-color: var(--owned);
   }
   .grid {
     display: grid;

@@ -26,6 +26,9 @@
   --warn-bg: #fbe9e2;
   --warn-text: #9a3412;
   --shadow: 0 8px 24px rgba(40, 30, 60, 0.14);
+  --owned: #3f8a5a;
+  --owned-bg: #e3f1e6;
+  --owned-text: #2c6b43;
   color-scheme: light;
 }
 
@@ -53,6 +56,9 @@
     --warn-bg: #3a2018;
     --warn-text: #f4a582;
     --shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+    --owned: #5fb57f;
+    --owned-bg: #1f3a29;
+    --owned-text: #9dd8b2;
     color-scheme: dark;
   }
 }
@@ -80,6 +86,9 @@
   --warn-bg: #3a2018;
   --warn-text: #f4a582;
   --shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+  --owned: #5fb57f;
+  --owned-bg: #1f3a29;
+  --owned-text: #9dd8b2;
   color-scheme: dark;
 }
 

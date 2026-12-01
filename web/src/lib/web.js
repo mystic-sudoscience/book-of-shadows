@@ -4,6 +4,7 @@ import { itemsById, itemsFor, relatedTo, countFor } from './data.js'
 import { itemColor, shapeOf } from './types.js'
 import { layoutWeb, layoutFocus } from './layout.js'
 import { isItemHub } from './route.js'
+import { OWNABLE } from './altar.js'
 
 // --- members -------------------------------------------------------------
 
@@ -51,6 +52,10 @@ export function countTypes(list) {
   return counts
 }
 
+/** With `ownedOnly`, ownable items (plants, crystals, metals) must be in `ownedSet`. */
+export const ownedFilter = ({ ownedOnly = false, ownedSet = null } = {}) =>
+  ownedOnly && ownedSet ? (item) => !OWNABLE.includes(item.type) || ownedSet.has(item.id) : () => true
+
 // --- nodes and edges -----------------------------------------------------
 
 export const itemNode = (item, { kind = 'item', size = 16, inSpell = false, ...rest } = {}) => ({
@@ -71,9 +76,9 @@ export const intentionNode = (name, { size = 14, label = name } = {}) => ({ id: 
 const withPos = (node, pos) => ({ ...node, ...pos.get(node.id) })
 
 /** A hub-and-members web: hubs placed by layoutWeb, members sized by how many hubs they share. */
-function hubWeb({ hubIds, hubNodes, sources, enabled, minShared = 1, memberNode, colorEdges = true }) {
+function hubWeb({ hubIds, hubNodes, sources, enabled, minShared = 1, memberNode, colorEdges = true, keep = () => true }) {
   const { members, hubLinks } = collectMembers(hubIds, sources)
-  const kept = members.filter((m) => bitCount(m.mask) >= minShared)
+  const kept = members.filter((m) => bitCount(m.mask) >= minShared && (isIntention(m.item) || keep(m.item)))
   const on = new Set(enabled)
   const shown = kept.filter((m) => isIntention(m.item) || on.has(m.item.type))
   const pos = layoutWeb(hubIds, shown)
@@ -101,7 +106,7 @@ function hubWeb({ hubIds, hubNodes, sources, enabled, minShared = 1, memberNode,
  * Explorer web for up to five hubs. Intention hubs pull in the items that have them;
  * item hubs ('@<id>') pull in their intentions and linked items.
  */
-export function intentionWeb(hubs, { exact, enabled, spellSet }) {
+export function intentionWeb(hubs, { exact, enabled, spellSet, ...owned }) {
   const hubItem = (h) => (isItemHub(h) ? itemsById.get(h.slice(1)) : null)
   const hubIds = hubs.map((h) => (isItemHub(h) ? h.slice(1) : 'intent:' + h))
   const sources = hubs.map((h) => (hubItem(h) ? itemNeighbours(hubItem(h)) : itemsFor(h, exact)))
@@ -120,11 +125,11 @@ export function intentionWeb(hubs, { exact, enabled, spellSet }) {
   })
   const memberNode = (item, extraHubs) =>
     isIntention(item) ? intentionNode(item.name, { size: 14 + 5 * extraHubs }) : itemNode(item, { size: 16 + 5 * extraHubs, inSpell: spellSet.has(item.id) })
-  return hubWeb({ hubIds, hubNodes, sources, enabled, memberNode })
+  return hubWeb({ hubIds, hubNodes, sources, enabled, memberNode, keep: ownedFilter(owned) })
 }
 
 /** The spell's components as hubs, with what at least two of them share between them. */
-export function spellWeb(spellItems, { enabled, starred = [] }) {
+export function spellWeb(spellItems, { enabled, starred = [], ...owned }) {
   const star = new Set(starred)
   const hubNodes = spellItems.map((it) => itemNode(it, { kind: 'hub', size: 56, inSpell: true }))
   const memberNode = (item, extraHubs) => {
@@ -140,20 +145,22 @@ export function spellWeb(spellItems, { enabled, starred = [] }) {
       minShared: spellItems.length > 1 ? 2 : 1,
       memberNode,
       colorEdges: false,
+      keep: ownedFilter(owned),
     }),
     spell: true,
   }
 }
 
 /** One item in the middle: its relatives and intentions around it, linked items further out. */
-export function itemView(item, { enabled, spellSet }) {
+export function itemView(item, { enabled, spellSet, ...owned }) {
   const relatives = [item.parent, ...item.children].filter(Boolean).map((id) => itemsById.get(id))
   const sats = [
     ...relatives.map((r) => ({ ...itemNode(r, { size: 20, inSpell: spellSet.has(r.id) }), relation: true })),
     ...item.properties.map((p) => intentionNode(p, { size: Math.round(10 + 2.5 * Math.log2(countFor(p) + 1)) })),
   ]
   const satIds = new Set(sats.map((s) => s.id))
-  const linkedAll = linkedItems(item).filter((l) => !satIds.has(l.id))
+  const keep = ownedFilter(owned)
+  const linkedAll = linkedItems(item).filter((l) => !satIds.has(l.id) && keep(l))
   const on = new Set(enabled)
   const linked = linkedAll.filter((l) => on.has(l.type))
   const pos = layoutFocus(item.id, sats, linked)

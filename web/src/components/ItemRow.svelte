@@ -2,6 +2,7 @@
   // One item in a list: dot, name, toxicity mark, optional type and match count, and one action.
   import { toxicityWarning } from '../lib/data.js'
   import { typeInfo, itemColor } from '../lib/types.js'
+  import { altar } from '../lib/state.svelte.js'
 
   let { item, selected = false, showType = false, matches = null, total = 0, note = '', action = 'remove', onselect, onaction } = $props()
 </script>
@@ -10,6 +11,10 @@
   <span class="dot" style:background={itemColor(item)}></span>
   <button class="name" onclick={() => onselect(item.id)} title={matches?.join(', ') || undefined}>{item.name}</button>
   {#if toxicityWarning(item)}<span class="warn" title="Toxicity warning — see details">⚠</span>{/if}
+  {#if altar.has(item.id)}
+    {@const forms = altar.get(item.id).forms}
+    <span class="have" title={forms.length ? 'On your altar: ' + forms.join(', ') : 'On your altar'}>{forms.length ? forms.join(', ') : 'have'}</span>
+  {/if}
   {#if showType}<span class="type">{typeInfo(item.type).label}</span>{/if}
   {#if matches && total}<span class="badge" class:none={!matches.length} title={matches.join(', ') || 'matches none of the intentions'}>{matches.length}/{total}</span>{/if}
   {#if note}<span class="note">{note}</span>{/if}
@@ -56,6 +61,17 @@
   }
   .note {
     font-size: 11px;
+  }
+  .have {
+    max-width: 40%;
+    padding: 0 6px;
+    border-radius: 999px;
+    background: var(--owned-bg);
+    color: var(--owned-text);
+    font-size: 11px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
   }
   .action {
     background: none;

@@ -1,17 +1,80 @@
 bee balm:
+  type: herb & garden
   parts used: flowers, leaves
-  planet: mercury
+  planet: mercury, moon, venus
   element: air
   moon phase: new
-  zodiac sign: gemini
+  zodiac sign: gemini, virgo
   chakra: throat
+  direction: east
   properties:
     - purification
     - calm
     - intellectual
     - success
+    - anxiety
+    - assertiveness
+    - authority
+    - awareness
+    - balance
+    - concentration/focus
+    - confidence
+    - control
+    - courage
+    - discipline
+    - dream work
+    - emotions
+    - encouragement
+    - energy
+    - goodness
+    - grief
+    - happiness
+    - harmony
+    - break hexes
+    - open to love
+    - money
+    - moods
+    - optimism
+    - peace
+    - money
+    - magical power
+    - obstacles
+    - prosperity
+    - sleep
+    - stress
+    - support
+    - wealth
+    - youth
+  core properties:
+    - calm
+    - confidence
+    - courage
+    - happiness
+    - harmony
+    - money
+    - peace
+    - prosperity
+    - sleep
+    - success
+  medicinal:
+    parts used: essential oil
+    key constituents:
+      - volatile oil including linalyl acetate, limonene, and linalool
+      - bergapten
+      - a diterpene
+    key actions:
+      - relaxant
+      - antispasmodic
+    uses:
+      - tension
+      - muscle spasms
+      - poor digestion
   notes:
     - used as a replacement for tea after boston tea party
     - wild bergamot
+    - also called scarlet bergamot, oswego tea
   citation:
     - morgana-green-witch
+    - kynes-correspondences
+    - cunningham-herbs
+    - chevallier-herbal-medicine

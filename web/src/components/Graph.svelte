@@ -1,6 +1,7 @@
 <script>
   import cytoscape from 'cytoscape'
   import { onMount } from 'svelte'
+  import { altar } from '../lib/state.svelte.js'
 
   /**
    * nodes: {id, label, kind: 'hub'|'item'|'intention'|'center', x, y, color?, shape?, size?, hub?, itemId?, name?, inSpell?}
@@ -69,6 +70,10 @@
           'font-size': 11,
           'border-color': bg,
         },
+      },
+      {
+        selector: 'node.owned',
+        style: { 'border-width': 2.5, 'border-color': css('--owned') },
       },
       {
         selector: 'node.inspell',
@@ -204,6 +209,14 @@
   $effect(() => {
     selected
     markSelected()
+  })
+
+  // Ring what's on your altar. Runs after a redraw, and when the altar changes (without redrawing).
+  $effect(() => {
+    if (!cy) return
+    nodes
+    const owned = new Set(altar.ids)
+    cy.batch(() => cy.nodes().forEach((n) => n.toggleClass('owned', owned.has(n.data('itemId')))))
   })
 
   export function fit() {

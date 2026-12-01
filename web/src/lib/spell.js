@@ -60,14 +60,14 @@ export function bestDay(shared) {
  * Items to add: they match the spell's intentions (most intentions first), and get a
  * boost for covering a chakra or element the spell is missing. Grouped by type.
  */
-export function suggestions(spellItems, intentions, exact, { perType = 4, types = null } = {}) {
+export function suggestions(spellItems, intentions, exact, { perType = 4, types = null, keep = () => true } = {}) {
   if (!intentions.length) return []
   const inSpell = new Set(spellItems.map((it) => it.id))
   const missingChakras = CHAKRAS.filter((c) => !spellItems.some((it) => touches(it, 'chakra', CHAKRAS).has(c)))
   const missingElements = ELEMENTS.filter((e) => !spellItems.some((it) => touches(it, 'element', ELEMENTS).has(e)))
   const scored = []
   for (const it of items) {
-    if (inSpell.has(it.id) || it.parent || (types && !types.includes(it.type))) continue
+    if (inSpell.has(it.id) || it.parent || (types && !types.includes(it.type)) || !keep(it)) continue
     const matches = intentions.filter((a) => matchingProps(it, a, exact).length)
     if (!matches.length) continue
     const fills = [
