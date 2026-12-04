@@ -53,8 +53,40 @@ agate:
     - stability
     - support
     - truth
+  correspondences:
+    chakras:
+      - solar plexus
+    deities:
+      - asclepius
+    directions:
+      - northeast
+      - south
+      - southeast
+      - southwest
+    elements:
+      - earth
+    moon:
+      - full (june)
+      - full (may)
+    numbers:
+      - 9
+    planets:
+      - moon
+    tarot:
+      - fool
+      - lovers
+      - magician
+    weekdays:
+      - wednesday
+    zodiac:
+      - cancer
+      - capricorn
+      - libra
+      - virgo
   varieties:
     banded:
+      energy:
+        - yang
       properties:
         - danger
         - energy
@@ -65,9 +97,16 @@ agate:
       core properties:
         - face danger
         - growth
+      correspondences:
+        chakras:
+          - root
+        elements:
+          - fire
     black:
       zodiac sign: capricorn
       chakra: root
+      energy:
+        - yang
       properties:
         - calm
         - communication
@@ -89,7 +128,12 @@ agate:
         - protection
         - success
         - support
+      correspondences:
+        elements:
+          - fire
     black with white veining:
+      energy:
+        - yin
       properties:
         - beauty
         - danger
@@ -103,6 +147,8 @@ agate:
         - inner healing
         - universal love
     brown:
+      energy:
+        - yang
       properties:
         - battle/war
         - courage
@@ -113,6 +159,14 @@ agate:
         - sexuality
         - success
         - wealth
+      correspondences:
+        chakras:
+          - root
+          - sacral
+        elements:
+          - fire
+        planets:
+          - earth
     cherry blossom:
       zodiac sign: gemini, libra, capricorn
       chakra: heart, third eye
@@ -134,6 +188,8 @@ agate:
     fire:
       zodiac sign: aries
       chakra: root, sacral
+      energy:
+        - yang
       properties:
         - courage
         - protection
@@ -145,7 +201,14 @@ agate:
         - security
         - sexuality
         - strength
+      correspondences:
+        elements:
+          - fire
+        planets:
+          - mercury
     green:
+      energy:
+        - yin
       properties:
         - fertility
         - healing
@@ -155,7 +218,16 @@ agate:
         - fertility
         - healing
         - receptive energy
+      correspondences:
+        chakras:
+          - heart
+        numbers:
+          - 2
+        planets:
+          - mercury
     red:
+      energy:
+        - yang
       properties:
         - action
         - courage
@@ -169,7 +241,22 @@ agate:
         - courage
         - energy
         - peace
+      correspondences:
+        chakras:
+          - root
+        deities:
+          - the morrigan
+        elements:
+          - fire
+        numbers:
+          - 1
+        planets:
+          - mercury
+        zodiac:
+          - aquarius
     red banded:
+      energy:
+        - yang
       properties:
         - courage
         - determination
@@ -183,7 +270,15 @@ agate:
         - enmity
         - fear
         - success
+      correspondences:
+        chakras:
+          - root
+        elements:
+          - fire
     snakeskin:
+      energy:
+        - yang
+        - yin
       properties:
         - animal magic
         - animals
@@ -201,9 +296,18 @@ agate:
         - guardian
         - guidance
         - sexual energy
+      correspondences:
+        elements:
+          - fire
+        planets:
+          - mercury
+        zodiac:
+          - scorpio
     tree:
       zodiac sign: virgo
       chakra: heart, crown
+      energy:
+        - yin
       properties:
         - abundance
         - agriculture
@@ -228,6 +332,18 @@ agate:
         - remove obstacles
         - wealth
         - well-being
+      correspondences:
+        chakras:
+          - root
+        elements:
+          - air
+        numbers:
+          - 3
+        planets:
+          - mercury
+        zodiac:
+          - gemini
+          - taurus
     yellow crazy lace:
       zodiac sign: gemini
       chakra: solar plexus, third eye, crown
@@ -288,11 +404,41 @@ alexandrite:
     - spiritual transformation
     - spirituality
     - wealth
+  correspondences:
+    chakras:
+      - sacral
+      - heart
+      - throat
+      - crown
+    directions:
+      - south
+      - southeast
+    elements:
+      - earth
+      - water
+    moon:
+      - full (june)
+    numbers:
+      - 5
+    planets:
+      - venus
+    seasons:
+      - summer
+    tarot:
+      - lovers
+    weekdays:
+      - friday
+    zodiac:
+      - gemini
+      - pisces
+      - scorpio
   citation:
     - kynes-correspondences
 amazonite:
   zodiac sign: leo, virgo
   chakra: throat, heart
+  energy:
+    - yin
   properties:
     - afterlife
     - anxiety
@@ -341,10 +487,24 @@ amazonite:
     - inspiration
     - luck
     - memory/memories
+  correspondences:
+    chakras:
+      - sacral
+    directions:
+      - northeast
+      - southwest
+    elements:
+      - earth
+    numbers:
+      - 5
+    planets:
+      - uranus
   citation:
     - kynes-correspondences
     - riteofritual-crystals
 amber:
+  energy:
+    - yang
   properties:
     - ambition
     - angel magic
@@ -406,12 +566,49 @@ amber:
     - solar magic
     - stimulate happiness
     - warmth
+  correspondences:
+    chakras:
+      - solar plexus
+    deities:
+      - apollo
+      - danu
+      - freya
+      - njord
+    directions:
+      - east
+      - northeast
+      - southeast
+      - southwest
+      - west
+    elements:
+      - earth
+      - fire
+    numbers:
+      - 1
+      - 3
+    planets:
+      - mercury
+      - sun
+    tarot:
+      - chariot
+      - death
+    weekdays:
+      - friday
+      - sunday
+    zodiac:
+      - aquarius
+      - cancer
+      - leo
+      - sagittarius
   citation:
     - kynes-correspondences
 amethyst:
   planet: jupiter, moon
   zodiac sign: pisces, aquarius, capricorn, virgo
   chakra: third eye, crown
+  energy:
+    - yang
+    - yin
   properties:
     - angel magic
     - anger
@@ -474,6 +671,36 @@ amethyst:
     - sleep
     - spiritual connections
     - spirituality
+  correspondences:
+    deities:
+      - bacchus
+      - diana
+      - dionysus
+      - justitia
+      - venus
+    directions:
+      - northeast
+      - southeast
+    elements:
+      - water
+    moon:
+      - full (february)
+    numbers:
+      - 3
+    planets:
+      - neptune
+      - pluto
+    seasons:
+      - spring
+    tarot:
+      - temperance
+      - wheel of fortune
+    weekdays:
+      - saturday
+      - thursday
+      - wednesday
+    zodiac:
+      - sagittarius
   varieties:
     aura:
       planet: jupiter, moon
@@ -512,6 +739,9 @@ amethyst:
     - kynes-correspondences
     - riteofritual-crystals
 ametrine:
+  energy:
+    - yang
+    - yin
   properties:
     - astral realm
     - awareness
@@ -547,6 +777,27 @@ ametrine:
     - spiritual clarity
     - spirituality
     - stability
+  correspondences:
+    chakras:
+      - root
+      - sacral
+      - solar plexus
+      - heart
+      - throat
+      - third eye
+      - crown
+    elements:
+      - air
+      - fire
+      - water
+    numbers:
+      - 4
+    planets:
+      - earth
+      - jupiter
+      - sun
+    zodiac:
+      - libra
   citation:
     - kynes-correspondences
 ammonite:
@@ -642,6 +893,8 @@ anorthosite:
   citation:
     - riteofritual-crystals
 apache tears:
+  energy:
+    - yang
   properties:
     - afterlife
     - balance body, mind, and spirit
@@ -675,6 +928,19 @@ apache tears:
     - peace
     - protection
     - sorrow
+  correspondences:
+    chakras:
+      - sacral
+    elements:
+      - fire
+    numbers:
+      - 6
+    planets:
+      - saturn
+    weekdays:
+      - saturday
+    zodiac:
+      - aries
   citation:
     - kynes-correspondences
 apatite:
@@ -718,6 +984,16 @@ apatite:
     - mental stimulation
     - motivation
     - self-expression
+  correspondences:
+    chakras:
+      - solar plexus
+    directions:
+      - east
+      - northwest
+      - southeast
+      - west
+    zodiac:
+      - virgo
   varieties:
     blue:
       planet: pluto
@@ -734,6 +1010,8 @@ apatite:
     - kynes-correspondences
     - riteofritual-crystals
 apophyllite:
+  energy:
+    - yin
   properties:
     - astral realm
     - cheerfulness
@@ -761,15 +1039,29 @@ apophyllite:
     - spirituality
     - stimulate intuition
     - trust
+  correspondences:
+    chakras:
+      - third eye
+      - crown
+    directions:
+      - northeast
+      - southwest
+    elements:
+      - earth
   varieties:
     green:
       properties:
         - growth
         - receptive energy
         - transformation
+      correspondences:
+        chakras:
+          - heart
   citation:
     - kynes-correspondences
 aquamarine:
+  energy:
+    - yin
   properties:
     - alert mind
     - angel magic
@@ -825,6 +1117,35 @@ aquamarine:
     - travel
   holidays:
     - ostara
+  correspondences:
+    chakras:
+      - sacral
+      - heart
+      - throat
+    directions:
+      - north
+      - southwest
+    elements:
+      - water
+    moon:
+      - full (december)
+      - full (march)
+      - full (october)
+    numbers:
+      - 1
+    planets:
+      - moon
+      - neptune
+    tarot:
+      - hanged man
+    zodiac:
+      - aquarius
+      - aries
+      - gemini
+      - libra
+      - pisces
+      - scorpio
+      - virgo
   citation:
     - kynes-correspondences
 aragonite:
@@ -851,12 +1172,28 @@ aragonite:
     - stress
     - support
     - truth
+  correspondences:
+    chakras:
+      - root
+      - sacral
+      - crown
+    directions:
+      - north
+      - southeast
+    elements:
+      - air
+      - water
   varieties:
     blue:
       properties:
         - compassion
         - growth
         - self-healing
+      correspondences:
+        chakras:
+          - heart
+          - throat
+          - third eye
   citation:
     - kynes-correspondences
 astrophyllite:
@@ -887,6 +1224,8 @@ atlantisite:
   citation:
     - riteofritual-crystals
 aventurine:
+  energy:
+    - yang
   properties:
     - abundance
     - activate/awaken
@@ -935,6 +1274,31 @@ aventurine:
     - prosperity
     - wealth
     - well-being
+  correspondences:
+    chakras:
+      - sacral
+      - heart
+    directions:
+      - north
+      - west
+    elements:
+      - air
+    moon:
+      - full (march)
+    numbers:
+      - 3
+    planets:
+      - mercury
+      - uranus
+      - venus
+    tarot:
+      - fool
+    weekdays:
+      - wednesday
+    zodiac:
+      - aquarius
+      - aries
+      - virgo
   varieties:
     aura:
       zodiac sign: aries, taurus, virgo
@@ -1000,6 +1364,8 @@ aventurine:
     - kynes-correspondences
     - riteofritual-crystals
 azurite:
+  energy:
+    - yin
   properties:
     - anxiety
     - astral realm
@@ -1044,9 +1410,35 @@ azurite:
     - receptive energy
     - spiritual guidance
     - spirituality
+  correspondences:
+    chakras:
+      - sacral
+      - throat
+      - third eye
+    deities:
+      - brigid
+      - epona
+      - manannan
+      - ogma
+    directions:
+      - northeast
+      - northwest
+      - west
+    elements:
+      - water
+    numbers:
+      - 1
+    planets:
+      - saturn
+      - venus
+    zodiac:
+      - capricorn
+      - sagittarius
   citation:
     - kynes-correspondences
 beryl:
+  energy:
+    - yin
   properties:
     - acceptance
     - awareness
@@ -1094,11 +1486,56 @@ beryl:
     - reconcile marriage
     - reconciliation
     - well-being
+  correspondences:
+    chakras:
+      - root
+      - throat
+      - crown
+    deities:
+      - neptune
+      - poseidon
+      - tiamat
+    directions:
+      - north
+      - southwest
+    elements:
+      - water
+    moon:
+      - full (april)
+      - full (november)
+    numbers:
+      - 8
+    planets:
+      - mars
+      - moon
+      - neptune
+    tarot:
+      - hanged man
+    zodiac:
+      - cancer
+      - capricorn
+      - libra
+      - scorpio
   varieties:
     golden:
+      energy:
+        - yang
       properties:
         - learning
         - mind
+      correspondences:
+        chakras:
+          - solar plexus
+        deities:
+          - helios
+        elements:
+          - fire
+        numbers:
+          - 1
+        planets:
+          - sun
+        zodiac:
+          - leo
   citation:
     - kynes-correspondences
 bloodstone:
@@ -1228,6 +1665,8 @@ bronzite:
   citation:
     - riteofritual-crystals
 calcite:
+  energy:
+    - yin
   properties:
     - astral realm
     - attachments
@@ -1259,6 +1698,21 @@ calcite:
     - subconscious
     - support
     - wealth
+  correspondences:
+    directions:
+      - north
+      - northeast
+      - northwest
+      - southeast
+      - west
+    elements:
+      - water
+    numbers:
+      - 8
+    planets:
+      - venus
+    zodiac:
+      - cancer
   varieties:
     amber:
       zodiac sign: cancer, leo, pisces
@@ -1291,6 +1745,9 @@ calcite:
         - psychic ability
         - purification
         - receptive energy
+      correspondences:
+        numbers:
+          - 3
     caribbean blue:
       zodiac sign: cancer, pisces
       chakra: throat, third eye
@@ -1334,6 +1791,14 @@ calcite:
         - introspection
         - receptive energy
         - spirituality
+      correspondences:
+        chakras:
+          - third eye
+          - crown
+        planets:
+          - moon
+        tarot:
+          - lovers
     golden:
       planet: sun, mercury
       zodiac sign: cancer
@@ -1356,6 +1821,11 @@ calcite:
         - prosperity
         - receptive energy
         - release attachments
+      correspondences:
+        elements:
+          - earth
+        numbers:
+          - 3
     mangano:
       zodiac sign: taurus, cancer, libra
       chakra: heart
@@ -1370,6 +1840,8 @@ calcite:
       element: fire, earth
       zodiac sign: cancer, leo, sagittarius
       chakra: sacral, solar plexus
+      energy:
+        - yang
       properties:
         - confidence
         - courage
@@ -1383,6 +1855,11 @@ calcite:
         - energy
         - expand awareness
         - shyness
+      correspondences:
+        numbers:
+          - 5
+        planets:
+          - sun
     pink:
       properties:
         - calm
@@ -1398,13 +1875,27 @@ calcite:
         - emotional balance
         - love
         - well-being
+      correspondences:
+        chakras:
+          - heart
+        numbers:
+          - 4
     red:
+      energy:
+        - yang
       properties:
         - messages/omens
         - rebirth/renewal
         - spirituality
       core properties:
         - rebirth/renewal
+      correspondences:
+        chakras:
+          - root
+        elements:
+          - fire
+        planets:
+          - sun
     yellow:
       zodiac sign: sagittarius, pisces
       chakra: solar plexus, sacral, crown
@@ -1419,6 +1910,8 @@ carnelian:
   planet: mars
   zodiac sign: aries, taurus, cancer, leo
   chakra: sacral
+  energy:
+    - yang
   properties:
     - aggression
     - alert mind
@@ -1482,6 +1975,41 @@ carnelian:
     - psychic protection
     - self-respect
     - shyness
+  correspondences:
+    chakras:
+      - solar plexus
+      - heart
+    deities:
+      - isis
+    directions:
+      - south
+      - southeast
+      - west
+    elements:
+      - fire
+    moon:
+      - full (august)
+      - full (july)
+      - full (may)
+      - full (september)
+    numbers:
+      - 5
+    planets:
+      - earth
+      - mercury
+      - saturn
+      - sun
+      - venus
+    tarot:
+      - hierophant
+      - justice
+    weekdays:
+      - sunday
+      - thursday
+    zodiac:
+      - capricorn
+      - scorpio
+      - virgo
   varieties:
     yellow:
       properties:
@@ -1492,6 +2020,8 @@ carnelian:
     - kynes-correspondences
     - riteofritual-crystals
 cat's eye:
+  energy:
+    - yang
   properties:
     - animal magic
     - animals
@@ -1510,12 +2040,46 @@ cat's eye:
     - insight
     - rebirth/renewal
     - wealth
+  correspondences:
+    chakras:
+      - third eye
+    deities:
+      - bast
+    directions:
+      - north
+      - northeast
+      - southeast
+      - west
+    elements:
+      - earth
+    moon:
+      - full (june)
+      - full (november)
+      - full (september)
+    numbers:
+      - 6
+      - 7
+    planets:
+      - mercury
+      - venus
+    tarot:
+      - justice
+      - strength
+    weekdays:
+      - friday
+      - thursday
+    zodiac:
+      - capricorn
+      - gemini
+      - pisces
   citation:
     - kynes-correspondences
 celestite:
   planet: mercury
   zodiac sign: gemini, libra, cancer, pisces
   chakra: throat, third eye, crown
+  energy:
+    - yin
   properties:
     - angel magic
     - astral realm
@@ -1555,10 +2119,23 @@ celestite:
     - stress
   notes:
     - also known as celestine.
+  correspondences:
+    directions:
+      - east
+      - northeast
+    elements:
+      - air
+    numbers:
+      - 8
+    planets:
+      - neptune
+      - venus
   citation:
     - kynes-correspondences
     - riteofritual-crystals
 cerussite:
+  energy:
+    - yin
   properties:
     - astral realm
     - clarity
@@ -1574,6 +2151,15 @@ cerussite:
     - consciousness
     - enlightenment
     - respect
+  correspondences:
+    chakras:
+      - root
+      - solar plexus
+      - crown
+    directions:
+      - southwest
+    elements:
+      - earth
   citation:
     - kynes-correspondences
 chalcedony:
@@ -1626,6 +2212,19 @@ charoite:
     - spiritual power
     - transformation
     - unity
+  correspondences:
+    chakras:
+      - solar plexus
+      - heart
+      - throat
+      - third eye
+      - crown
+    directions:
+      - east
+      - north
+      - northeast
+    elements:
+      - water
   citation:
     - kynes-correspondences
 chinese writing stone:
@@ -1643,6 +2242,8 @@ chinese writing stone:
   citation:
     - riteofritual-crystals
 chrysoberyl:
+  energy:
+    - yang
   properties:
     - abundance
     - clarity
@@ -1657,11 +2258,39 @@ chrysoberyl:
     - rebirth/renewal
     - self-respect
     - support healing
+  correspondences:
+    chakras:
+      - solar plexus
+      - heart
+      - crown
+    directions:
+      - north
+      - southeast
+      - southwest
+    elements:
+      - air
+    moon:
+      - full (june)
+      - full (november)
+    numbers:
+      - 6
+    planets:
+      - sun
+      - venus
+    seasons:
+      - spring
+    weekdays:
+      - friday
+      - thursday
+    zodiac:
+      - leo
   citation:
     - kynes-correspondences
 chrysocolla:
   zodiac sign: taurus, gemini, virgo
   chakra: heart, throat
+  energy:
+    - yin
   properties:
     - anger
     - anxiety
@@ -1702,6 +2331,24 @@ chrysocolla:
     - relationships
     - stress
     - support
+  correspondences:
+    chakras:
+      - solar plexus
+    directions:
+      - north
+      - northeast
+      - northwest
+      - southwest
+      - west
+    elements:
+      - earth
+      - water
+    numbers:
+      - 5
+    planets:
+      - venus
+    tarot:
+      - hanged man
   citation:
     - kynes-correspondences
     - riteofritual-crystals
@@ -1869,11 +2516,24 @@ danburite:
     - self-love
     - sensitivity
     - spirituality
+  correspondences:
+    chakras:
+      - solar plexus
+      - heart
+      - third eye
+      - crown
+    directions:
+      - north
+      - northeast
+    zodiac:
+      - leo
   citation:
     - kynes-correspondences
 desert rose:
   zodiac sign: taurus, scorpio, capricorn
   chakra: root, crown
+  energy:
+    - yin
   properties:
     - beauty
     - confidence
@@ -1888,10 +2548,26 @@ desert rose:
     - enlightenment
     - life
     - perseverance
+  correspondences:
+    chakras:
+      - heart
+    directions:
+      - northeast
+      - southwest
+    elements:
+      - air
+    planets:
+      - venus
+    plants:
+      - rose
+    zodiac:
+      - libra
   citation:
     - kynes-correspondences
     - riteofritual-crystals
 diamond:
+  energy:
+    - yang
   properties:
     - beauty
     - challenges
@@ -1942,6 +2618,51 @@ diamond:
     - spirituality
     - trust
     - truth
+  correspondences:
+    chakras:
+      - root
+      - sacral
+      - solar plexus
+      - heart
+      - throat
+      - third eye
+      - crown
+    deities:
+      - danu
+      - the dagda
+    directions:
+      - east
+      - north
+      - southeast
+      - southwest
+    elements:
+      - fire
+    moon:
+      - full (april)
+    numbers:
+      - 5
+      - 6
+    planets:
+      - mars
+      - sun
+      - venus
+    seasons:
+      - winter
+    tarot:
+      - devil
+      - emperor
+      - strength
+      - sun
+    weekdays:
+      - saturday
+      - sunday
+    zodiac:
+      - aries
+      - leo
+      - libra
+      - pisces
+      - taurus
+      - virgo
   varieties:
     blue:
       properties:
@@ -1961,7 +2682,11 @@ diamond:
       properties:
         - clarity
         - support
+      correspondences:
+        chakras:
+          - crown
   holidays:
+    - lughnasadh
     - summer solstice
   citation:
     - kynes-correspondences
@@ -1969,6 +2694,8 @@ diopside:
   planet: pluto
   zodiac sign: virgo
   chakra: heart
+  energy:
+    - yin
   properties:
     - community
     - concentration/focus
@@ -1988,6 +2715,18 @@ diopside:
     - emotional balance
     - forgiveness
     - insight
+  correspondences:
+    chakras:
+      - third eye
+    directions:
+      - east
+      - northeast
+      - southwest
+    elements:
+      - earth
+    planets:
+      - earth
+      - jupiter
   citation:
     - kynes-correspondences
     - riteofritual-crystals
@@ -2017,6 +2756,17 @@ dioptase:
     - self-respect
     - truth
     - well-being
+  correspondences:
+    chakras:
+      - heart
+    directions:
+      - northwest
+      - southeast
+      - southwest
+    elements:
+      - water
+    planets:
+      - venus
   citation:
     - kynes-correspondences
 dumortierite:
@@ -2030,6 +2780,8 @@ dumortierite:
   citation:
     - riteofritual-crystals
 emerald:
+  energy:
+    - yin
   properties:
     - business
     - clairvoyance
@@ -2083,9 +2835,53 @@ emerald:
     - security in love
   holidays:
     - summer solstice
+  correspondences:
+    chakras:
+      - heart
+    deities:
+      - ceres
+      - isis
+      - mercury
+      - venus
+      - vishnu
+    directions:
+      - north
+      - southeast
+      - southwest
+    elements:
+      - earth
+    moon:
+      - full (august)
+      - full (june)
+      - full (may)
+    numbers:
+      - 4
+      - 6
+    planets:
+      - jupiter
+      - venus
+    seasons:
+      - spring
+    tarot:
+      - empress
+      - high priestess
+    weekdays:
+      - friday
+      - monday
+      - tuesday
+    zodiac:
+      - aries
+      - cancer
+      - gemini
+      - libra
+      - sagittarius
+      - taurus
+      - virgo
   citation:
     - kynes-correspondences
 fluorite:
+  energy:
+    - yang
   properties:
     - activate/awaken
     - analytical mind
@@ -2130,6 +2926,23 @@ fluorite:
     - illumination
     - mental power
     - self-discipline
+  correspondences:
+    chakras:
+      - third eye
+    directions:
+      - north
+      - south
+    elements:
+      - earth
+      - water
+    planets:
+      - mercury
+      - neptune
+    zodiac:
+      - aquarius
+      - capricorn
+      - gemini
+      - pisces
   varieties:
     aura:
       zodiac sign: pisces, aquarius
@@ -2401,12 +3214,19 @@ hawk's eye:
     - psychic ability
   notes:
     - also known as blue tiger's eye.
+  correspondences:
+    directions:
+      - north
+      - northeast
+      - northwest
   citation:
     - kynes-correspondences
     - riteofritual-crystals
 hematite:
   zodiac sign: aries, aquarius
   chakra: root
+  energy:
+    - yang
   properties:
     - activate/awaken
     - adaptability
@@ -2466,10 +3286,33 @@ hematite:
     - mind
     - protection
     - willpower
+  correspondences:
+    chakras:
+      - third eye
+    directions:
+      - northeast
+      - southeast
+    elements:
+      - earth
+      - fire
+    numbers:
+      - 9
+    planets:
+      - mars
+      - mercury
+      - saturn
+    tarot:
+      - judgement
+    weekdays:
+      - saturday
+    zodiac:
+      - capricorn
   citation:
     - kynes-correspondences
     - riteofritual-crystals
 herkimer diamond:
+  energy:
+    - yang
   properties:
     - agriculture
     - awareness
@@ -2518,6 +3361,20 @@ herkimer diamond:
     - sleep
     - stability
     - well-being
+  correspondences:
+    directions:
+      - east
+      - northeast
+      - southwest
+    elements:
+      - fire
+    planets:
+      - moon
+      - sun
+      - uranus
+    zodiac:
+      - aries
+      - sagittarius
   citation:
     - kynes-correspondences
 howlite:
@@ -2536,6 +3393,13 @@ howlite:
     - spiritual connections
     - spirituality
     - stress
+  correspondences:
+    chakras:
+      - solar plexus
+      - heart
+    directions:
+      - southeast
+      - southwest
   citation:
     - kynes-correspondences
     - riteofritual-crystals
@@ -2555,6 +3419,8 @@ iolite:
   planet: mars, jupiter
   zodiac sign: aries, taurus, libra, sagittarius
   chakra: third eye, crown, throat
+  energy:
+    - yin
   properties:
     - activate/awaken
     - astral realm
@@ -2591,10 +3457,21 @@ iolite:
     - spiritual connections
     - spirituality
     - stimulation
+  correspondences:
+    chakras:
+      - root
+      - sacral
+    directions:
+      - northwest
+      - southeast
+    moon:
+      - full (september)
   citation:
     - kynes-correspondences
     - riteofritual-crystals
 jade:
+  energy:
+    - yin
   properties:
     - abundance
     - afterlife
@@ -2647,6 +3524,42 @@ jade:
     - money
     - nurture
     - truth
+  correspondences:
+    chakras:
+      - heart
+      - third eye
+      - crown
+    deities:
+      - buddha
+      - chalchiuhtlicue
+      - coatlicue
+      - kuan yin
+      - maat
+    directions:
+      - east
+      - northeast
+      - southwest
+    elements:
+      - earth
+      - water
+    moon:
+      - full (august)
+    numbers:
+      - 2
+      - 7
+    planets:
+      - neptune
+      - venus
+    tarot:
+      - hierophant
+    zodiac:
+      - aquarius
+      - aries
+      - gemini
+      - libra
+      - pisces
+      - taurus
+      - virgo
   varieties:
     black:
       zodiac sign: aries, taurus, gemini, libra
@@ -2750,6 +3663,27 @@ jasper:
     - sexuality
     - stress
     - support
+  correspondences:
+    deities:
+      - isis
+    directions:
+      - east
+      - southeast
+      - southwest
+      - west
+    elements:
+      - earth
+    moon:
+      - full (march)
+    planets:
+      - mercury
+      - venus
+    tarot:
+      - strength
+    zodiac:
+      - leo
+      - libra
+      - pisces
   varieties:
     black:
       zodiac sign: aries, scorpio
@@ -2773,6 +3707,8 @@ jasper:
         - grounding
         - vitality
     brown:
+      energy:
+        - yin
       properties:
         - balance
         - danger
@@ -2783,6 +3719,16 @@ jasper:
         - face danger
         - grounding
         - receptive energy
+      correspondences:
+        chakras:
+          - root
+          - sacral
+        numbers:
+          - 6
+        planets:
+          - saturn
+        zodiac:
+          - sagittarius
     dalmatian:
       zodiac sign: virgo
       chakra: root
@@ -2804,6 +3750,8 @@ jasper:
         - grounding
         - perseverance
     green:
+      energy:
+        - yin
       properties:
         - balance
         - clairvoyance
@@ -2835,6 +3783,15 @@ jasper:
         - sleep
         - wealth
         - well-being
+      correspondences:
+        chakras:
+          - heart
+        numbers:
+          - 1
+        planets:
+          - venus
+        zodiac:
+          - gemini
     himalayan green:
       planet: earth, venus
       zodiac sign: taurus, virgo, capricorn
@@ -2864,6 +3821,8 @@ jasper:
       notes:
         - also known as sesame jasper.
     leopard skin:
+      energy:
+        - yang
       properties:
         - animal magic
         - animals
@@ -2881,6 +3840,11 @@ jasper:
         - introspection
         - order/organize
         - travel
+      correspondences:
+        chakras:
+          - root
+          - sacral
+          - solar plexus
     mookaite:
       zodiac sign: virgo, scorpio
       chakra: root, sacral, solar plexus
@@ -2895,6 +3859,8 @@ jasper:
       planet: venus
       zodiac sign: pisces, virgo, cancer, capricorn
       chakra: heart, solar plexus
+      energy:
+        - yin
       properties:
         - balance
         - calm
@@ -2916,6 +3882,12 @@ jasper:
         - patience
       notes:
         - also known as orbicular jasper, atlantis stone.
+      correspondences:
+        chakras:
+          - sacral
+          - throat
+        elements:
+          - water
     picture:
       properties:
         - awareness
@@ -3073,6 +4045,8 @@ jet:
     - kynes-correspondences
     - riteofritual-crystals
 kunzite:
+  energy:
+    - yin
   properties:
     - activate/awaken
     - beauty
@@ -3111,6 +4085,30 @@ kunzite:
     - relationships
     - stress
     - unconditional love
+  correspondences:
+    chakras:
+      - sacral
+      - heart
+    directions:
+      - north
+      - northeast
+      - southwest
+    elements:
+      - earth
+    moon:
+      - full (october)
+    numbers:
+      - 7
+    planets:
+      - pluto
+      - venus
+    tarot:
+      - world
+    zodiac:
+      - leo
+      - libra
+      - scorpio
+      - taurus
   citation:
     - kynes-correspondences
 kyanite:
@@ -3144,6 +4142,19 @@ kyanite:
     - energy
     - guidance
     - stability
+  correspondences:
+    chakras:
+      - root
+      - sacral
+      - heart
+      - throat
+    directions:
+      - north
+      - west
+    elements:
+      - water
+    zodiac:
+      - libra
   varieties:
     black:
       planet: saturn
@@ -3197,6 +4208,8 @@ labradorite:
   planet: jupiter, pluto
   zodiac sign: leo, sagittarius, scorpio, aquarius, pisces
   chakra: third eye, crown
+  energy:
+    - yin
   properties:
     - animals
     - awareness
@@ -3237,6 +4250,24 @@ labradorite:
     - protection
     - transformation
     - vitality
+  correspondences:
+    chakras:
+      - sacral
+      - heart
+      - throat
+    directions:
+      - northeast
+      - south
+      - southeast
+    elements:
+      - water
+    planets:
+      - neptune
+      - uranus
+    seasons:
+      - winter
+    weekdays:
+      - saturday
   citation:
     - kynes-correspondences
     - riteofritual-crystals
@@ -3244,6 +4275,8 @@ lapis lazuli:
   planet: jupiter
   zodiac sign: libra, sagittarius
   chakra: throat, third eye
+  energy:
+    - yin
   properties:
     - afterlife
     - awareness
@@ -3299,10 +4332,41 @@ lapis lazuli:
     - unity
   holidays:
     - summer solstice
+  correspondences:
+    deities:
+      - isis
+      - justitia
+      - nut
+      - venus
+    directions:
+      - north
+      - northeast
+      - west
+    elements:
+      - water
+    moon:
+      - full (september)
+    numbers:
+      - 3
+    planets:
+      - neptune
+      - venus
+    tarot:
+      - hierophant
+      - strength
+      - wheel of fortune
+      - world
+    zodiac:
+      - aries
+      - capricorn
+      - taurus
+      - virgo
   citation:
     - kynes-correspondences
     - riteofritual-crystals
 larimar:
+  energy:
+    - yin
   properties:
     - acceptance
     - anger
@@ -3321,6 +4385,21 @@ larimar:
     - harmony
     - negativity
     - relationships
+  correspondences:
+    chakras:
+      - sacral
+      - heart
+      - throat
+      - third eye
+      - crown
+    directions:
+      - north
+      - southwest
+    elements:
+      - water
+    zodiac:
+      - leo
+      - scorpio
   citation:
     - kynes-correspondences
 lava stone:
@@ -3337,6 +4416,8 @@ lava stone:
 lepidolite:
   zodiac sign: libra, capricorn
   chakra: solar plexus, third eye, crown, heart, throat
+  energy:
+    - yin
   properties:
     - awareness
     - balance
@@ -3372,10 +4453,21 @@ lepidolite:
     - shyness
     - stress
     - support during transitions
+  correspondences:
+    elements:
+      - water
+    numbers:
+      - 8
+    planets:
+      - jupiter
+      - neptune
   citation:
     - kynes-correspondences
     - riteofritual-crystals
 lodestone:
+  energy:
+    - yang
+    - yin
   properties:
     - attraction
     - authority
@@ -3439,6 +4531,23 @@ lodestone:
     - luck
     - security
     - willpower
+  correspondences:
+    chakras:
+      - sacral
+    directions:
+      - north
+      - south
+    elements:
+      - water
+    planets:
+      - venus
+    tarot:
+      - tower
+    weekdays:
+      - wednesday
+    zodiac:
+      - gemini
+      - virgo
   citation:
     - kynes-correspondences
 magnesite:
@@ -3573,6 +4682,8 @@ moonstone:
   planet: jupiter, moon
   zodiac sign: cancer, libra, scorpio, sagittarius, pisces
   chakra: sacral, third eye, crown
+  energy:
+    - yin
   properties:
     - accomplishment
     - affection
@@ -3635,6 +4746,45 @@ moonstone:
     - sensitivity
     - sleep
     - stress
+  correspondences:
+    chakras:
+      - solar plexus
+      - heart
+      - throat
+    deities:
+      - arianrhod
+      - diana
+      - hecate
+      - isis
+      - luna
+      - rhiannon
+      - selene
+    directions:
+      - north
+      - northwest
+      - southeast
+      - southwest
+      - west
+    elements:
+      - water
+    moon:
+      - full (august)
+      - full (february)
+      - full (january)
+      - full (june)
+    numbers:
+      - 2
+      - 4
+      - 7
+    seasons:
+      - winter
+    tarot:
+      - high priestess
+      - moon
+    weekdays:
+      - monday
+    zodiac:
+      - gemini
   varieties:
     black:
       planet: mercury, moon
@@ -3681,6 +4831,8 @@ moonstone:
     - kynes-correspondences
     - riteofritual-crystals
 morganite:
+  energy:
+    - yin
   properties:
     - angel magic
     - calm
@@ -3707,12 +4859,27 @@ morganite:
     - patience
     - relationships
     - stress
+  correspondences:
+    chakras:
+      - heart
+      - third eye
+    directions:
+      - north
+      - southwest
+    elements:
+      - water
+    moon:
+      - full (october)
+    planets:
+      - moon
   citation:
     - kynes-correspondences
 moss agate:
   planet: venus, moon
   zodiac sign: virgo
   chakra: heart, crown
+  energy:
+    - yin
   properties:
     - abundance
     - agriculture
@@ -3755,6 +4922,23 @@ moss agate:
     - money
     - wealth
     - well-being
+  correspondences:
+    chakras:
+      - root
+    directions:
+      - northeast
+      - southwest
+    elements:
+      - earth
+    numbers:
+      - 1
+    planets:
+      - earth
+      - mercury
+    zodiac:
+      - aquarius
+      - gemini
+      - taurus
   varieties:
     red:
       planet: mars, earth
@@ -3801,6 +4985,8 @@ nuumite:
 obsidian:
   zodiac sign: aries, scorpio, sagittarius, capricorn
   chakra: root
+  energy:
+    - yang
   properties:
     - afterlife
     - aggression
@@ -3848,6 +5034,25 @@ obsidian:
     - protection
     - remove obstacles
     - subconscious
+  correspondences:
+    deities:
+      - lugh
+      - pele
+      - the morrigan
+    directions:
+      - north
+      - south
+    elements:
+      - fire
+    moon:
+      - full (february)
+    numbers:
+      - 1
+    planets:
+      - pluto
+      - saturn
+    tarot:
+      - devil
   varieties:
     black:
       zodiac sign: aries, scorpio, sagittarius, capricorn
@@ -3858,6 +5063,12 @@ obsidian:
     gold sheen:
       properties:
         - develop skills
+      correspondences:
+        chakras:
+          - root
+          - solar plexus
+        elements:
+          - water
     mahogany:
       zodiac sign: libra, scorpio
       chakra: root, sacral
@@ -3873,6 +5084,17 @@ obsidian:
         - awareness
         - heighten senses
         - relationships
+      correspondences:
+        chakras:
+          - root
+          - sacral
+          - solar plexus
+          - heart
+          - throat
+          - third eye
+          - crown
+        deities:
+          - iris
     snowflake:
       zodiac sign: virgo, capricorn
       chakra: root, sacral, solar plexus
@@ -3900,12 +5122,18 @@ obsidian:
         - purification
         - spiritual energy
         - support
+      correspondences:
+        chakras:
+          - heart
+          - throat
   holidays:
     - samhain
   citation:
     - kynes-correspondences
     - riteofritual-crystals
 onyx:
+  energy:
+    - yang
   properties:
     - authority
     - balance
@@ -3957,6 +5185,35 @@ onyx:
     - patience
     - protection
     - willpower
+  correspondences:
+    chakras:
+      - root
+      - sacral
+      - throat
+    deities:
+      - don
+      - mars
+      - the morrigan
+      - venus
+    directions:
+      - northeast
+    elements:
+      - fire
+    moon:
+      - full (february)
+      - full (july)
+    numbers:
+      - 6
+    planets:
+      - mars
+      - mercury
+      - saturn
+    tarot:
+      - world
+    zodiac:
+      - aquarius
+      - capricorn
+      - leo
   varieties:
     black:
       planet: saturn
@@ -3977,6 +5234,9 @@ onyx:
     - kynes-correspondences
     - riteofritual-crystals
 opal:
+  energy:
+    - yang
+    - yin
   properties:
     - adaptability
     - astral realm
@@ -4020,6 +5280,42 @@ opal:
     - psychic ability
     - rebirth/renewal
     - receptive energy
+  correspondences:
+    chakras:
+      - throat
+      - third eye
+      - crown
+    deities:
+      - cupid
+    directions:
+      - north
+      - south
+      - southeast
+      - west
+    elements:
+      - air
+      - water
+    moon:
+      - full (march)
+      - full (october)
+    numbers:
+      - 8
+    planets:
+      - mercury
+      - moon
+    tarot:
+      - judgement
+      - world
+    weekdays:
+      - wednesday
+    zodiac:
+      - aquarius
+      - cancer
+      - libra
+      - sagittarius
+      - scorpio
+      - taurus
+      - virgo
   varieties:
     black:
       properties:
@@ -4029,6 +5325,11 @@ opal:
         - discipline
         - moon magic
         - night magic
+      correspondences:
+        chakras:
+          - root
+        tarot:
+          - wheel of fortune
     fire:
       properties:
         - clairaudience
@@ -4037,6 +5338,19 @@ opal:
         - money
         - passion
         - vitality
+      correspondences:
+        chakras:
+          - sacral
+          - solar plexus
+        elements:
+          - fire
+        seasons:
+          - summer
+        tarot:
+          - judgement
+          - magician
+        zodiac:
+          - aries
     green:
       planet: venus, moon
       zodiac sign: libra, cancer, pisces
@@ -4149,6 +5463,8 @@ peridot:
 petrified wood:
   zodiac sign: leo, virgo
   chakra: root, sacral
+  energy:
+    - yin
   properties:
     - balance
     - community
@@ -4178,6 +5494,16 @@ petrified wood:
     - strength
     - support
     - vitality
+  correspondences:
+    chakras:
+      - heart
+    directions:
+      - east
+      - north
+      - south
+      - southeast
+    elements:
+      - earth
   citation:
     - kynes-correspondences
     - riteofritual-crystals
@@ -4192,6 +5518,10 @@ phenacite:
     - loss
     - receptive energy
     - travel
+  correspondences:
+    chakras:
+      - third eye
+      - crown
   citation:
     - kynes-correspondences
 prehnite:
@@ -4219,6 +5549,8 @@ pyrite:
   planet: sun
   zodiac sign: leo, capricorn, sagittarius
   chakra: solar plexus, root
+  energy:
+    - yang
   properties:
     - abundance
     - concentration/focus
@@ -4255,6 +5587,15 @@ pyrite:
     - willpower
   notes:
     - also known as fool's gold.
+  correspondences:
+    chakras:
+      - heart
+    elements:
+      - fire
+    planets:
+      - mars
+    zodiac:
+      - taurus
   citation:
     - kynes-correspondences
     - riteofritual-crystals
@@ -4267,6 +5608,29 @@ quartz:
     - psychic energy
     - transformation
     - vitality
+  correspondences:
+    deities:
+      - hecate
+    directions:
+      - east
+      - north
+      - northeast
+      - northwest
+      - south
+      - southeast
+      - southwest
+      - west
+    elements:
+      - fire
+      - water
+    numbers:
+      - 4
+    planets:
+      - moon
+      - sun
+      - uranus
+    tarot:
+      - magician
   varieties:
     angel aura:
       planet: moon, venus
@@ -4304,6 +5668,8 @@ quartz:
     blue:
       zodiac sign: gemini, libra
       chakra: throat, third eye
+      energy:
+        - yin
       properties:
         - clarity
         - communication
@@ -4320,6 +5686,9 @@ quartz:
         - intuition
         - prosperity
     clear:
+      energy:
+        - yang
+        - yin
       properties:
         - activate/awaken
         - afterlife
@@ -4381,6 +5750,30 @@ quartz:
         - moon magic
         - psychic ability
         - spirituality
+      correspondences:
+        chakras:
+          - root
+          - sacral
+          - solar plexus
+          - heart
+          - throat
+          - third eye
+          - crown
+        elements:
+          - air
+        seasons:
+          - winter
+        tarot:
+          - star
+        weekdays:
+          - monday
+          - sunday
+        zodiac:
+          - aquarius
+          - aries
+          - cancer
+          - capricorn
+          - gemini
     fire:
       zodiac sign: aries, scorpio
       chakra: root, sacral
@@ -4403,8 +5796,13 @@ quartz:
         - raise consciousness
         - spiritual connections
     green:
+      energy:
+        - yin
       properties:
         - prosperity
+      correspondences:
+        chakras:
+          - heart
     rose aura:
       zodiac sign: taurus, libra
       chakra: heart, crown, third eye
@@ -4421,6 +5819,8 @@ quartz:
     rutilated:
       zodiac sign: taurus, gemini, leo
       chakra: crown, third eye
+      energy:
+        - yang
       properties:
         - amplification
         - energy
@@ -4431,6 +5831,13 @@ quartz:
         - pregnancy/childbirth
         - psychic ability
         - willpower
+      correspondences:
+        chakras:
+          - sacral
+        elements:
+          - earth
+        zodiac:
+          - scorpio
     shamanic dream:
       zodiac sign: scorpio, pisces
       chakra: root, third eye, crown
@@ -4476,6 +5883,8 @@ quartz:
     tourmalated:
       zodiac sign: libra, scorpio
       chakra: root, crown
+      energy:
+        - yin
       properties:
         - astral realm
         - balance
@@ -4483,19 +5892,32 @@ quartz:
         - protection
       core properties:
         - astral realm
+      correspondences:
+        planets:
+          - pluto
     white:
       properties:
         - family
+      correspondences:
+        directions:
+          - west
+        weekdays:
+          - monday
     yellow:
       properties:
         - awareness
         - protection
       core properties:
         - awareness
+      correspondences:
+        chakras:
+          - solar plexus
   citation:
     - kynes-correspondences
     - riteofritual-crystals
 rhodochrosite:
+  energy:
+    - yang
   properties:
     - abundance
     - activate/awaken
@@ -4534,6 +5956,25 @@ rhodochrosite:
     - soothe mind
     - stability
     - warmth
+  correspondences:
+    chakras:
+      - root
+      - sacral
+      - heart
+    directions:
+      - southeast
+      - southwest
+    elements:
+      - fire
+    numbers:
+      - 4
+    planets:
+      - mars
+      - mercury
+      - venus
+    zodiac:
+      - leo
+      - scorpio
   citation:
     - kynes-correspondences
 rhodonite:
@@ -4651,6 +6092,8 @@ rose quartz:
     - kynes-correspondences
     - riteofritual-crystals
 ruby:
+  energy:
+    - yang
   properties:
     - acceptance
     - agriculture
@@ -4712,6 +6155,51 @@ ruby:
     - self-respect
   holidays:
     - yule
+  correspondences:
+    chakras:
+      - root
+      - sacral
+      - solar plexus
+      - heart
+    deities:
+      - buddha
+      - krishna
+      - the morrigan
+    directions:
+      - northeast
+      - northwest
+      - southeast
+      - southwest
+    elements:
+      - fire
+    moon:
+      - full (december)
+      - full (january)
+      - full (july)
+      - full (june)
+    numbers:
+      - 3
+      - 9
+    planets:
+      - mars
+      - sun
+    seasons:
+      - summer
+    tarot:
+      - emperor
+      - tower
+    weekdays:
+      - friday
+      - tuesday
+      - wednesday
+    zodiac:
+      - aries
+      - cancer
+      - capricorn
+      - leo
+      - sagittarius
+      - scorpio
+      - taurus
   citation:
     - kynes-correspondences
 ruby in zoisite:
@@ -4726,6 +6214,8 @@ ruby in zoisite:
   citation:
     - riteofritual-crystals
 salt:
+  energy:
+    - yin
   properties:
     - abundance
     - banish
@@ -4760,6 +6250,14 @@ salt:
     - receptive energy
     - set hexes
     - wealth
+  correspondences:
+    animals:
+      - parrot
+      - porcupine
+    chakras:
+      - root
+    elements:
+      - earth
   varieties:
     sea:
       properties:
@@ -4767,9 +6265,18 @@ salt:
         - rebirth/renewal
         - reversal
         - warmth
+      holidays:
+        - neptunalia
+      correspondences:
+        deities:
+          - aphrodite
+          - neptune
+          - poseidon
   citation:
     - kynes-correspondences
 sapphire:
+  energy:
+    - yin
   properties:
     - anger
     - astral realm
@@ -4831,6 +6338,57 @@ sapphire:
     - prophecy
     - reconciliation
     - spirituality
+  correspondences:
+    chakras:
+      - throat
+      - third eye
+      - crown
+    deities:
+      - angus
+      - apollo
+      - hecate
+      - justitia
+      - lugh
+    directions:
+      - north
+      - northeast
+      - northwest
+      - southwest
+    elements:
+      - water
+    moon:
+      - full (april)
+      - full (july)
+      - full (november)
+      - full (october)
+      - full (september)
+    numbers:
+      - 2
+      - 4
+      - 8
+    planets:
+      - moon
+      - neptune
+      - saturn
+      - venus
+    seasons:
+      - autumn
+      - winter
+    tarot:
+      - hermit
+      - wheel of fortune
+    weekdays:
+      - monday
+      - thursday
+    zodiac:
+      - aquarius
+      - cancer
+      - gemini
+      - leo
+      - libra
+      - pisces
+      - taurus
+      - virgo
   varieties:
     black star:
       properties:
@@ -4847,6 +6405,18 @@ sapphire:
         - attract prosperity
         - magic
         - moods
+      correspondences:
+        deities:
+          - isis
+        numbers:
+          - 6
+        planets:
+          - jupiter
+        weekdays:
+          - tuesday
+        zodiac:
+          - capricorn
+          - sagittarius
   holidays:
     - beltane
   citation:
@@ -5054,12 +6624,18 @@ smithsonite:
     - growth
     - relationships
     - stress
+  correspondences:
+    chakras:
+      - sacral
+      - heart
   citation:
     - kynes-correspondences
 smoky quartz:
   planet: saturn
   zodiac sign: capricorn, sagittarius, scorpio
   chakra: root, solar plexus
+  energy:
+    - yin
   properties:
     - abundance
     - balance
@@ -5099,12 +6675,27 @@ smoky quartz:
     - self-improvement
     - sexual energy
     - unity
+  correspondences:
+    chakras:
+      - sacral
+      - crown
+    directions:
+      - northeast
+      - southwest
+      - west
+    elements:
+      - earth
+      - fire
+    zodiac:
+      - libra
   citation:
     - kynes-correspondences
     - riteofritual-crystals
 sodalite:
   zodiac sign: sagittarius
   chakra: throat, third eye
+  energy:
+    - yin
   properties:
     - adaptability
     - attraction
@@ -5145,6 +6736,23 @@ sodalite:
     - knowledge
     - quiet mind
     - stress
+  correspondences:
+    chakras:
+      - crown
+    directions:
+      - east
+      - north
+      - northeast
+      - south
+      - southwest
+    elements:
+      - air
+      - water
+    numbers:
+      - 4
+    planets:
+      - mercury
+      - venus
   citation:
     - kynes-correspondences
     - riteofritual-crystals
@@ -5163,6 +6771,8 @@ sphalerite:
   citation:
     - riteofritual-crystals
 sphene:
+  energy:
+    - yang
   properties:
     - knowledge
     - mental power
@@ -5170,9 +6780,26 @@ sphene:
     - stability
     - support
     - think things through
+  correspondences:
+    chakras:
+      - third eye
+      - crown
+    directions:
+      - north
+      - northeast
+    elements:
+      - air
+    numbers:
+      - 4
+    planets:
+      - mercury
+    zodiac:
+      - sagittarius
   citation:
     - kynes-correspondences
 spinel:
+  energy:
+    - yang
   properties:
     - challenges
     - changes
@@ -5196,6 +6823,29 @@ spinel:
     - sorrow
     - success
     - wealth
+  correspondences:
+    chakras:
+      - sacral
+      - solar plexus
+      - throat
+    directions:
+      - north
+      - southeast
+      - southwest
+    elements:
+      - fire
+    moon:
+      - full (july)
+      - full (september)
+    numbers:
+      - 3
+    planets:
+      - pluto
+    seasons:
+      - summer
+    zodiac:
+      - aries
+      - sagittarius
   varieties:
     red:
       properties:
@@ -5205,9 +6855,17 @@ spinel:
         - subdue passion
         - trust
         - truth
+      correspondences:
+        chakras:
+          - root
+        seasons:
+          - spring
   citation:
     - kynes-correspondences
 staurolite:
+  energy:
+    - yang
+    - yin
   properties:
     - astral realm
     - awareness
@@ -5247,6 +6905,24 @@ staurolite:
     - sexual energy
     - travel
     - wealth
+  correspondences:
+    chakras:
+      - root
+      - heart
+      - crown
+    directions:
+      - northwest
+    elements:
+      - air
+      - earth
+      - fire
+      - water
+    numbers:
+      - 5
+    tarot:
+      - lovers
+    zodiac:
+      - pisces
   citation:
     - kynes-correspondences
 sugilite:
@@ -5380,6 +7056,8 @@ tiger's eye:
   planet: sun, mars
   zodiac sign: leo, capricorn
   chakra: solar plexus, root, sacral, third eye
+  energy:
+    - yang
   properties:
     - abundance
     - acceptance
@@ -5454,6 +7132,24 @@ tiger's eye:
     - protection
     - security
     - spiritual protection
+  correspondences:
+    chakras:
+      - throat
+      - crown
+    deities:
+      - bast
+      - ra
+    elements:
+      - fire
+    numbers:
+      - 4
+    tarot:
+      - magician
+      - sun
+    weekdays:
+      - sunday
+    zodiac:
+      - gemini
   varieties:
     red:
       zodiac sign: leo, capricorn, aries, taurus
@@ -5470,6 +7166,8 @@ tiger's eye:
     - kynes-correspondences
     - riteofritual-crystals
 topaz:
+  energy:
+    - yang
   properties:
     - abundance
     - adaptability
@@ -5521,6 +7219,47 @@ topaz:
     - money
     - prosperity
     - wealth
+  correspondences:
+    chakras:
+      - solar plexus
+      - heart
+      - third eye
+      - crown
+    deities:
+      - jupiter
+      - lugh
+      - ra
+    directions:
+      - southeast
+      - southwest
+    elements:
+      - fire
+    moon:
+      - full (august)
+      - full (february)
+      - full (november)
+    numbers:
+      - 1
+      - 4
+      - 6
+    planets:
+      - mercury
+      - sun
+    seasons:
+      - autumn
+    tarot:
+      - fool
+      - hierophant
+      - strength
+    weekdays:
+      - sunday
+      - tuesday
+    zodiac:
+      - gemini
+      - leo
+      - sagittarius
+      - scorpio
+      - taurus
   varieties:
     blue:
       properties:
@@ -5561,11 +7300,22 @@ topaz:
         - peace
         - psychic ability
         - sleep
+      correspondences:
+        chakras:
+          - throat
+        elements:
+          - air
+          - water
+        moon:
+          - full (december)
+          - full (march)
   holidays:
     - mabon
   citation:
     - kynes-correspondences
 tourmaline:
+  energy:
+    - yin
   properties:
     - attract loyalty
     - attraction
@@ -5597,6 +7347,24 @@ tourmaline:
     - increase
     - psychic ability
     - transformation
+  correspondences:
+    directions:
+      - north
+      - northeast
+      - southwest
+      - west
+    moon:
+      - full (august)
+      - full (may)
+      - full (october)
+    planets:
+      - pluto
+    seasons:
+      - autumn
+    tarot:
+      - fool
+    zodiac:
+      - scorpio
   varieties:
     black:
       planet: mars, jupiter, saturn
@@ -5626,6 +7394,17 @@ tourmaline:
         - protection against draining energy
         - purification
         - support
+      correspondences:
+        chakras:
+          - sacral
+        elements:
+          - earth
+          - water
+        numbers:
+          - 3
+          - 4
+        planets:
+          - sun
     blue:
       properties:
         - beginnings
@@ -5658,6 +7437,26 @@ tourmaline:
         - self-knowledge
         - sleep
         - stress
+      correspondences:
+        chakras:
+          - solar plexus
+          - throat
+          - third eye
+          - crown
+        elements:
+          - air
+          - water
+        moon:
+          - full (september)
+        numbers:
+          - 6
+        planets:
+          - venus
+        tarot:
+          - hermit
+        zodiac:
+          - libra
+          - taurus
     brown:
       properties:
         - courage
@@ -5668,6 +7467,13 @@ tourmaline:
         - courage
         - peace
         - self-healing
+      correspondences:
+        chakras:
+          - root
+          - sacral
+          - heart
+        elements:
+          - earth
     green:
       properties:
         - abundance
@@ -5703,6 +7509,21 @@ tourmaline:
         - success
         - wealth
         - well-being
+      correspondences:
+        chakras:
+          - sacral
+          - solar plexus
+          - heart
+          - throat
+        elements:
+          - earth
+        numbers:
+          - 6
+        planets:
+          - venus
+        zodiac:
+          - capricorn
+          - sagittarius
     orange:
       properties:
         - connect with earth energies
@@ -5719,6 +7540,10 @@ tourmaline:
         - power
         - receptive energy
         - sensitivity
+      correspondences:
+        chakras:
+          - root
+          - sacral
     pink:
       zodiac sign: libra, scorpio, sagittarius
       chakra: root, heart
@@ -5808,6 +7633,8 @@ tsavorite:
   citation:
     - kynes-correspondences
 turquoise:
+  energy:
+    - yin
   properties:
     - astral realm
     - attraction
@@ -5870,6 +7697,53 @@ turquoise:
     - well-being
   holidays:
     - imbolc
+  correspondences:
+    chakras:
+      - heart
+      - throat
+      - crown
+    deities:
+      - buddha
+      - chalchiuhtlicue
+      - hathor
+      - kuan yin
+      - maat
+      - manannan
+      - ogma
+    directions:
+      - north
+      - southwest
+    elements:
+      - earth
+      - water
+    moon:
+      - full (december)
+      - full (july)
+    numbers:
+      - 1
+      - 6
+    planets:
+      - jupiter
+      - moon
+      - neptune
+      - venus
+    seasons:
+      - winter
+    tarot:
+      - empress
+      - fool
+      - star
+    weekdays:
+      - saturday
+      - thursday
+      - wednesday
+    zodiac:
+      - aquarius
+      - pisces
+      - sagittarius
+      - scorpio
+      - taurus
+      - virgo
   citation:
     - kynes-correspondences
 unakite:
@@ -5897,6 +7771,11 @@ unakite:
     - personal power
     - release attachments
     - transformation
+  correspondences:
+    chakras:
+      - sacral
+    elements:
+      - earth
   citation:
     - kynes-correspondences
     - riteofritual-crystals
@@ -5927,6 +7806,10 @@ wulfenite:
     - physical balance
     - sexuality
     - warmth
+  correspondences:
+    chakras:
+      - sacral
+      - solar plexus
   citation:
     - kynes-correspondences
 yooperlite:
@@ -5942,6 +7825,8 @@ yooperlite:
   citation:
     - riteofritual-crystals
 zircon:
+  energy:
+    - yang
   properties:
     - abundance
     - cheerfulness
@@ -5971,6 +7856,35 @@ zircon:
     - success
     - unity
     - weather
+  correspondences:
+    chakras:
+      - solar plexus
+      - crown
+    deities:
+      - danu
+      - the dagda
+    directions:
+      - north
+      - northeast
+      - southeast
+    elements:
+      - fire
+    moon:
+      - full (april)
+      - full (december)
+      - full (september)
+    numbers:
+      - 4
+    planets:
+      - sun
+    seasons:
+      - summer
+    tarot:
+      - star
+    zodiac:
+      - leo
+      - scorpio
+      - taurus
   varieties:
     blue:
       properties:
@@ -5978,6 +7892,11 @@ zircon:
         - jealousy
         - power
         - travel
+      correspondences:
+        chakras:
+          - throat
+        elements:
+          - water
     brown:
       properties:
         - connect with earth energies
@@ -5986,10 +7905,17 @@ zircon:
       core properties:
         - connect with earth energies
         - money
+      correspondences:
+        chakras:
+          - sacral
+          - solar plexus
     green:
       properties:
         - acceptance
         - money
+      correspondences:
+        chakras:
+          - heart
     red:
       properties:
         - acceptance
@@ -6015,12 +7941,40 @@ zircon:
         - peace
         - power
         - wealth
+      correspondences:
+        animals:
+          - dragon
+        chakras:
+          - root
+        moon:
+          - full (february)
+        numbers:
+          - 2
+          - 7
+        planets:
+          - jupiter
+          - mars
+        seasons:
+          - autumn
+        tarot:
+          - temperance
+        zodiac:
+          - aquarius
+          - cancer
+          - libra
+          - sagittarius
+          - virgo
     yellow:
       properties:
         - encouragement
         - goodness
         - peace
         - sexual energy
+      correspondences:
+        chakras:
+          - solar plexus
+        zodiac:
+          - capricorn
   citation:
     - kynes-correspondences
 zoisite:
@@ -6045,10 +7999,17 @@ zoisite:
     - integrity
     - psychic ability
     - release/dispel fear
+  correspondences:
+    chakras:
+      - root
   varieties:
     green:
       properties:
         - motivation
         - trust
+      correspondences:
+        chakras:
+          - sacral
+          - heart
   citation:
     - kynes-correspondences

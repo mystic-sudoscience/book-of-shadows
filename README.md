@@ -25,7 +25,8 @@ A community-maintained collection of correspondences (plants, crystals, colors, 
 | [data/chakras.yml](data/chakras.yml)           | The seven chakras: color, location, meaning, and signs of blockage                                           |
 | [data/colors.yml](data/colors.yml)             | Colors and their shades (dark blue, royal blue, ...) with their properties                                   |
 | [data/bibliography.yml](data/bibliography.yml) | Every source, keyed by a short id that entries reference in `citation`                                     |
-| [load_db.py](scripts/load_db.py)               | Script that loads the YAML data into a local MongoDB database                                                |
+| [load_db.py](scripts/load_db.py)               | Loads the data into PostgreSQL, with links between entries resolved                                          |
+| [export_json.py](scripts/export_json.py)       | Exports the data, with links resolved, as one JSON file                                                      |
 | [data_files.py](scripts/data_files.py)         | Shared helper that reads single-file and one-file-per-entry collections                                      |
 
 ## How to contribute
@@ -137,7 +138,7 @@ turquoise:
     # ...up to about 12
 ```
 
-The app's **Properties** switch (top of the Filters panel) chooses between **Full**, which uses `properties`, and **Focused**, which uses `core properties` where an entry has them and the full list everywhere else. Varieties inherit their parent's core properties in Focused mode, the same way they inherit its properties in Full mode.
+An app can offer both views: a full one that uses `properties`, and a focused one that uses `core properties` where an entry has them and the full list everywhere else. Varieties inherit their parent's core properties, the same way they inherit its properties.
 
 ### Crystals (`crystals.yml`)
 
@@ -365,35 +366,70 @@ pre-commit install          # once, to run the checks on each commit
 pre-commit run --all-files  # run them manually
 ```
 
-## Loading into MongoDB
+## Using the data
 
-The YAML files can be loaded into a local MongoDB database. You need a running MongoDB instance (for example `brew services start mongodb-community` on macOS) and the virtual environment from [Validating your changes](#validating-your-changes).
+Two scripts turn the YAML into something an app can use. Both use the virtual environment from [Validating your changes](#validating-your-changes), and both resolve links between entries the same way (see [items.py](scripts/items.py)).
+
+**Items.** Every entry becomes an item with an id of `<collection>:<name>` (`crystals:salt`). Varieties, shades, and months become items of their own with a parent (`crystals:salt/sea`, named `salt (sea)`). They inherit their parent's properties and core properties as well as having their own.
+
+**Links.** An item's `correspondences`, plus single-value fields like `planet`, `element`, `zodiac sign`, `chakra`, `moon phase`, `holidays`, and `color`, name other items. Each name resolves to an item id where one exists. A name like `full (june)` or `cattle (cow)` resolves to the matching variety. A name with no entry yet, such as a deity without a file, is kept as text with no id.
+
+A variety that names nothing of its own for a collection is best treated as having its parent's links for it. For example, sea salt has no element of its own, so it counts as earth like salt. The data leaves that choice to the app.
+
+### PostgreSQL
+
+You need a running PostgreSQL server, for example `brew services start postgresql@16` on macOS, then `createdb book_of_shadows`.
 
 ```sh
-cp .env.example .env    # then edit .env if your setup differs
+cp .env.example .env    # then edit DATABASE_URL if your setup differs
 python scripts/load_db.py
 ```
 
-Configuration lives in `.env` (git-ignored; never commit it):
+`DATABASE_URL` (default `postgresql://localhost/book_of_shadows`) can be set in `.env` (git-ignored; never commit it) or the environment, or passed as `--url`. Each run drops and recreates the tables below in one transaction, so it is safe to re-run, and entries deleted from the YAML disappear. Nothing else in the database is touched.
 
-| Variable      | Default                       | Description                                                                         |
-| ------------- | ----------------------------- | ----------------------------------------------------------------------------------- |
-| `MONGO_URI` | `mongodb://localhost:27017` | MongoDB connection string. Include credentials here if your instance requires auth. |
-| `MONGO_DB`  | `book_of_shadows`           | Database to load into                                                               |
+| Table | Rows |
+| --- | --- |
+| `items` | One per entry and sub-entry: `id`, `collection`, `name`, `parent_id`, `relation` (`varieties`, `shades`, `months`), `properties`, `core_properties`, `own_properties`, `citations` (text arrays), and `fields` (JSONB: every other field, such as `type`, `notes`, `toxicity`, and `energy`) |
+| `correspondences` | What each item names: `item_id`, `collection`, `name`, `target_id` (the linked item, or NULL), `position` |
+| `intentions` | Every allowed property |
+| `intention_groups` | `intention` (broad) to `specific` (narrower wording) |
+| `sources` | The bibliography: `id` (matches `citations`), `citation`, `data` (JSONB) |
 
-Command-line flags override `.env`, and real environment variables take precedence over `.env` values.
+Example queries:
 
-Each file or folder in `data/` becomes a collection (`plants/` -> `plants`, `bibliography.yml` -> `bibliography`). Each top-level entry becomes a document whose `_id` and `name` are the entry name, so a `citation` id such as `cunningham-herbs` matches the `_id` of a document in `bibliography`. The script is safe to re-run: documents are upserted. Options:
+```sql
+-- crystals linked to earth
+SELECT i.name FROM correspondences c JOIN items i ON i.id = c.item_id
+WHERE c.target_id = 'elements:earth' AND i.collection = 'crystals';
 
-- `--uri` MongoDB connection string (overrides `MONGO_URI`)
-- `--db` database name (overrides `MONGO_DB`)
-- `--drop` drop each collection before loading, which also removes entries deleted from the YAML
+-- plants for protection
+SELECT name FROM items WHERE collection = 'plants' AND 'protection' = ANY(properties);
+```
 
-Example query:
+### JSON
 
 ```sh
-mongosh book_of_shadows --eval 'db.plants.find({planet: "venus"}, {name: 1})'
+python scripts/export_json.py            # writes dist/data.json (git-ignored)
+python scripts/export_json.py out.json   # or anywhere else
 ```
+
+The file holds `intentions`, `groups`, `items` (keyed by id, each with resolved `correspondences`), `bibliography`, and `fieldLinks`. The docstring in [export_json.py](scripts/export_json.py) lists every field.
+
+Each link is written once, on the item that names it. To show what names an item (everything that lists earth, say), build the reverse index when loading:
+
+```js
+const linkedFrom = new Map()   // target id -> { collection: [source ids] }
+for (const item of Object.values(data.items))
+  for (const refs of Object.values(item.correspondences))
+    for (const { id } of refs) {
+      if (!id || id === item.id) continue
+      const byType = linkedFrom.get(id) ?? {}
+      ;(byType[item.type] ??= []).push(item.id)
+      linkedFrom.set(id, byType)
+    }
+```
+
+Some pairs are linked from both sides (yule names holly, and holly names yule), so remove duplicates if you show both directions in one list.
 
 ## Citations
 

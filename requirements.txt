@@ -1,5 +1,5 @@
 PyYAML
-pymongo
+psycopg[binary]
 python-dotenv
 pre-commit
 yamllint

@@ -1,26 +1,20 @@
-"""Build the JSON file the web app reads (web/src/lib/data.json).
+"""Turn the YAML data into linked items. Used by export_json.py and load_db.py.
 
 Every entry in every collection becomes an item with an id of
 "<collection>:<name>". Sub-entries (crystal varieties, color shades, full
-moons by month) become items of their own with a `parent`, and they inherit
-their parent's properties as well as having their own.
+moons by month) become items of their own with a `parent` id like
+"crystals:salt/sea", and they inherit their parent's properties as well as
+having their own.
 
-Items link to each other through their `correspondences` (and plants' planet,
-element, zodiac sign, chakra, moon phase, and holidays fields). Each item gets
-`links` (what it names) and `linkedFrom` (what names it), as item ids.
-
-Usage: python scripts/build_web_data.py [output path]
+Items name each other through their `correspondences` (and the older
+single-value fields in FIELD_LINKS, such as a plant's `planet` or `element`).
+build_items() resolves each name to an item id where one exists. Names
+with no matching item (a deity without a file yet) stay as text with no id.
 """
 
-import json
 import sys
-from pathlib import Path
 
 from data_files import collection_names, read_collection
-from intentions import INTENTIONS
-
-ROOT = Path(__file__).resolve().parent.parent
-DEFAULT_OUT = ROOT / "web" / "src" / "lib" / "data.json"
 
 # Keys whose value is a dict of sub-entries, each becoming its own item.
 CHILD_KEYS = ("varieties", "shades", "months")
@@ -28,13 +22,10 @@ CHILD_KEYS = ("varieties", "shades", "months")
 # Files in data/ that describe the data rather than hold items.
 NOT_ITEMS = {"bibliography", "intention_groups"}
 
-# Collections kept in the data but not shown in the app yet.
-NOT_IN_APP = {"deities"}
-
-# Keys handled separately rather than shown as plain fields.
+# Keys handled separately rather than kept as plain fields.
 SPECIAL_KEYS = {"properties", "core properties", "citation", "correspondences", *CHILD_KEYS}
 
-# Older plant fields that also name items in another collection.
+# Single-value fields that also name items in another collection.
 FIELD_LINKS = {"planet": "planets", "ruling planet": "planets", "element": "elements", "zodiac sign": "zodiac",
                "chakra": "chakras", "moon phase": "moon", "holidays": "holidays", "color": "colors"}
 
@@ -49,13 +40,15 @@ def make_item(collection, name, entry, parent=None):
     entry = entry or {}
     own = as_list(entry.get("properties"))
     inherited = [p for p in parent["properties"] if p not in own] if parent else []
-    # Focused mode: `core properties` when given, else the full list; varieties inherit the parent's core.
+    # `core properties` when given, else the full list; varieties inherit the parent's core.
     own_core = as_list(entry.get("core properties")) or own
     inherited_core = [p for p in parent["core"] if p not in own_core] if parent else []
     item = {
         "id": f"{collection}:{name}" if not parent else f"{parent['id']}/{name}",
         "name": name if not parent else f"{parent['name']} ({name})",
         "type": collection,
+        "parent": parent["id"] if parent else None,
+        "relation": None,
         "properties": sorted(set(own) | set(inherited)),
         "core": sorted(set(own_core) | set(inherited_core)),
         "own": sorted(own),
@@ -69,8 +62,6 @@ def make_item(collection, name, entry, parent=None):
             for v in str(value).split(","):
                 if v.strip():
                     item["correspondences"].setdefault(coll, []).append(v.strip().lower())
-    if parent:
-        item["parent"] = parent["id"]
     return item
 
 
@@ -89,27 +80,23 @@ def item_id(collection, name, items):
 
 
 def link_items(items):
-    """Resolve correspondences to item ids, both ways. Unresolved names stay visible as text."""
+    """Resolve each correspondence name to {name, id}; id is None when no item matches.
+
+    Links are stored once, on the item that names them. The reverse direction
+    (what names this item) is left for the reader to build.
+    """
     for item in items.values():
-        item["links"] = []
-        item["linkedFrom"] = []
-    for item in items.values():
-        resolved = {}
-        for coll, names in item["correspondences"].items():
-            resolved[coll] = []
-            for n in dict.fromkeys(names):
-                target = item_id(coll, n, items)
-                resolved[coll].append({"name": n, "id": target})
-                if target and target != item["id"] and target not in item["links"]:
-                    item["links"].append(target)
-                    items[target]["linkedFrom"].append(item["id"])
-        item["correspondences"] = resolved
+        item["correspondences"] = {
+            coll: [{"name": n, "id": item_id(coll, n, items)} for n in dict.fromkeys(names)]
+            for coll, names in item["correspondences"].items()
+        }
 
 
-def build():
+def build_items():
+    """{item id: item} for every collection, with correspondences resolved."""
     items = {}
     for collection in collection_names():
-        if collection in NOT_ITEMS or collection in NOT_IN_APP:
+        if collection in NOT_ITEMS:
             continue
         for name, entry in read_collection(collection).items():
             if entry is not None and not isinstance(entry, dict):
@@ -123,38 +110,11 @@ def build():
                     child["relation"] = key
                     items[child["id"]] = child
                     item["children"].append(child["id"])
-
     link_items(items)
-
-    bibliography = {
-        key: (value or {}).get("citation") or (value or {}).get("title") or key
-        for key, value in read_collection("bibliography").items()
-    }
-
-    unknown = sorted({p for it in items.values() for p in it["properties"]} - set(INTENTIONS))
-    if unknown:
-        print(f"warning: {len(unknown)} properties not in INTENTIONS: {', '.join(unknown[:10])}", file=sys.stderr)
-
-    groups_path = ROOT / "data" / "intention_groups.yml"
-    groups = read_collection("intention_groups") if groups_path.exists() else {}
-
-    return {
-        "intentions": INTENTIONS,
-        "groups": {k: v or [] for k, v in groups.items()},
-        "items": list(items.values()),
-        "bibliography": bibliography,
-        # Fields whose values name items in another collection; the app reads this rather than repeating it.
-        "fieldLinks": FIELD_LINKS,
-    }
+    return items
 
 
-def main():
-    out = Path(sys.argv[1]) if len(sys.argv) > 1 else DEFAULT_OUT
-    out.parent.mkdir(parents=True, exist_ok=True)
-    data = build()
-    out.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")))
-    print(f"wrote {len(data['items'])} items to {out.relative_to(ROOT) if out.is_relative_to(ROOT) else out}")
-
-
-if __name__ == "__main__":
-    main()
+def intention_groups():
+    if "intention_groups" not in collection_names():
+        return {}
+    return {k: v or [] for k, v in read_collection("intention_groups").items()}

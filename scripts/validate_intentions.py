@@ -43,7 +43,7 @@ def check(where, entry, intentions, errors):
     for prop in props:
         if prop not in intentions:
             errors.append(f"{where}: '{prop}' is not in intentions.py")
-    # `core properties`: the focused subset shown in the app's Focused mode.
+    # `core properties`: the focused subset of `properties` (an item's central meanings).
     for prop in (entry or {}).get("core properties", []) or []:
         if prop not in props:
             errors.append(f"{where}: core property '{prop}' is not in its properties")

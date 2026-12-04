@@ -1,7 +1,7 @@
 # Groups of related intentions (FIRST DRAFT, needs review).
 #
 # Each key is a broad intention; its list holds more specific intentions that
-# belong under it. Picking the broad intention in the web app can then also
+# belong under it. Picking the broad intention in an app can then also
 # show items listed only under one of the specific wordings, e.g. "love" also
 # shows items whose properties say "attract love" or "true love".
 #

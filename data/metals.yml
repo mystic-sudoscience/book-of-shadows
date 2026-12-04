@@ -1,4 +1,6 @@
 aluminum:
+  energy:
+    - yang
   properties:
     - air elemental power
     - connections
@@ -8,15 +10,29 @@ aluminum:
     - skills
     - stimulation
     - travel
+  correspondences:
+    elements:
+      - air
+    planets:
+      - mercury
+    zodiac:
+      - aquarius
   citation:
     - kynes-correspondences
 antimony:
+  energy:
+    - yang
   properties:
     - build strength
     - energy
     - power of belief
     - protect from negativity
     - protection
+  correspondences:
+    elements:
+      - fire
+    planets:
+      - sun
   citation:
     - kynes-correspondences
 bornite:
@@ -81,6 +97,8 @@ copper:
   citation:
     - kynes-correspondences
 gold:
+  energy:
+    - yang
   properties:
     - attract love
     - authority
@@ -126,11 +144,48 @@ gold:
     - wealth
     - wisdom
   correspondences:
+    animals:
+      - lion
+    chakras:
+      - root
+      - heart
+      - crown
+    deities:
+      - aegir
+      - agni
+      - amaterasu
+      - asclepius
+      - belenus
+      - helios
+      - horus
+      - lugh
+      - manannan
+      - mithras
+      - ogma
+      - phoebe
+      - pushan
+      - ra
+      - ran
+      - surya
+      - vishnu
+    elements:
+      - fire
     holidays:
       - yule
+    numbers:
+      - 1
+    planets:
+      - sun
+    weekdays:
+      - sunday
+    zodiac:
+      - aries
+      - leo
   citation:
     - kynes-correspondences
 iron:
+  energy:
+    - yang
   properties:
     - battle/war
     - defense from psychic attack
@@ -145,9 +200,35 @@ iron:
     - reversal
     - security
     - strength
+  correspondences:
+    chakras:
+      - root
+    colors:
+      - violet
+    deities:
+      - agni
+      - jupiter
+      - selene
+      - the morrigan
+      - thor
+      - vulcan
+    elements:
+      - fire
+    numbers:
+      - 9
+    planets:
+      - mars
+    weekdays:
+      - tuesday
+    zodiac:
+      - aries
+      - leo
+      - scorpio
   citation:
     - kynes-correspondences
 lead:
+  energy:
+    - yin
   properties:
     - aggressive magic
     - bind
@@ -160,9 +241,26 @@ lead:
     - protection
     - receptive energy
     - set hexes
+  correspondences:
+    chakras:
+      - root
+    deities:
+      - don
+    elements:
+      - earth
+    numbers:
+      - 8
+    planets:
+      - saturn
+    zodiac:
+      - aquarius
+      - capricorn
   citation:
     - kynes-correspondences
 mercury:
+  energy:
+    - yang
+    - yin
   properties:
     - changes
     - communication
@@ -175,9 +273,31 @@ mercury:
     - receptive energy
     - shamanic work
     - transformation
+  correspondences:
+    animals:
+      - phoenix
+      - swan
+      - unicorn
+    chakras:
+      - solar plexus
+    elements:
+      - air
+      - earth
+      - water
+    numbers:
+      - 5
+    planets:
+      - mercury
+    weekdays:
+      - wednesday
+    zodiac:
+      - gemini
+      - virgo
   citation:
     - kynes-correspondences
 silver:
+  energy:
+    - yin
   properties:
     - ambition
     - attract love
@@ -237,11 +357,41 @@ silver:
     - purification
     - travel
   correspondences:
+    chakras:
+      - throat
+    colors:
+      - indigo
+    deities:
+      - artemis
+      - diana
+      - dionysus
+      - isis
+      - luna
+      - manannan
+      - rhiannon
+      - selene
+    elements:
+      - water
     holidays:
       - yule
+    moon:
+      - full
+    numbers:
+      - 2
+    planets:
+      - moon
+    weekdays:
+      - monday
+    zodiac:
+      - aquarius
+      - cancer
+      - capricorn
+      - pisces
   citation:
     - kynes-correspondences
 steel:
+  energy:
+    - yang
   properties:
     - battle/war
     - defense
@@ -254,9 +404,21 @@ steel:
     - protection
     - strength
     - support
+  correspondences:
+    deities:
+      - the morrigan
+    elements:
+      - fire
+    planets:
+      - mars
+    zodiac:
+      - aries
+      - scorpio
   citation:
     - kynes-correspondences
 tin:
+  energy:
+    - yang
   properties:
     - divination
     - energy
@@ -267,5 +429,19 @@ tin:
     - money
     - prosperity
     - secrets
+  correspondences:
+    deities:
+      - justitia
+    elements:
+      - air
+    numbers:
+      - 3
+    planets:
+      - jupiter
+    weekdays:
+      - thursday
+    zodiac:
+      - pisces
+      - sagittarius
   citation:
     - kynes-correspondences
