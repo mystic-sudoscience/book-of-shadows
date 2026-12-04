@@ -20,8 +20,7 @@ uva ursi:
       - nontoxic in small amounts
       - avoid if pregnant
       - may cause kidney problems
-      - may disturb some part of the digestive system if used internally
-      - this herb is known as a gi irritant
+      - may irritate the digestive system
       - may cause acidic urine
       - do not take with kidney disease
       - not suitable for children under 12
@@ -29,7 +28,8 @@ uva ursi:
   medicinal:
     parts used: leaves, berries
     key constituents:
-      - hydroquinones, mainly arbutin
+      - hydroquinones
+      - arbutin
       - tannins
       - phenolic glycosides
       - flavonoids
@@ -39,10 +39,9 @@ uva ursi:
       - antibacterial
       - antiseptic
       - diuretic
-      - urinary tract support
-      - traditional kidney + bladder support
+      - urinary support
     uses:
-      - acute and chronic cystitis
+      - cystitis
       - urethritis
   citation:
     - morgana-green-witch

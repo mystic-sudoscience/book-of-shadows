@@ -19,32 +19,37 @@ plantain:
   medicinal:
     parts used: leaves
     key constituents:
-      - iridoids including aucubin
-      - flavonoids including apigenin
+      - iridoids
+      - aucubin
+      - flavonoids
+      - apigenin
       - tannins
       - plant acids
       - mucilage
     key actions:
       - stops bleeding
-      - heals tissue
+      - wound healer
       - diuretic
       - expectorant
-      - reduces mucus
+      - decongestant
       - anti-inflammatory
       - antiseptic
       - astringent
-      - decongestant
     uses:
-      - wounds and bruises
-      - broken bones
-      - hemorrhoids and ulcers
-      - gastritis and peptic ulcers
-      - diarrhea and dysentery
+      - cuts and scrapes
+      - bruises
+      - fractures
+      - hemorrhoids
+      - skin ulcers
+      - gastritis
+      - peptic ulcers
+      - diarrhea
+      - dysentery
       - irritable bowel syndrome
-      - respiratory inflammation
-      - loss of voice
-      - urinary tract bleeding
-      - allergic rhinitis with mucus
+      - respiratory problems
+      - hoarseness
+      - urinary bleeding
+      - hay fever
     preparations:
       - ointment
       - lotion

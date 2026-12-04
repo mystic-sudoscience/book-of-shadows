@@ -8,7 +8,7 @@ fumitory:
   toxicity:
     notes:
       - toxic in excess
-      - use only with professional advice
+      - use only under professional supervision
   medicinal:
     parts used: flowering aerial parts
     key constituents:
@@ -16,11 +16,12 @@ fumitory:
       - flavonoids
     key actions:
       - bitter
-      - liver and gallbladder stimulant
+      - liver support
+      - increases bile flow
       - diuretic
-      - mild laxative
+      - laxative
     uses:
-      - chronic itchy skin problems
+      - itchy skin
       - eczema
   citation:
     - cunningham-herbs

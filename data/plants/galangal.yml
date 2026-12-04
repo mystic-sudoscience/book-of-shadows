@@ -69,29 +69,37 @@ galangal:
   medicinal:
     parts used: rhizome
     key constituents:
-      - volatile oil with alpha-pinene, cineole, and linalool
-      - sesquiterpene lactones including galangol and galangin
+      - volatile oil
+      - alpha-pinene
+      - cineole
+      - linalool
+      - sesquiterpene lactones
+      - galangol
+      - galangin
       - diterpenes
       - flavonoids
     key actions:
-      - warming digestive tonic
+      - warming
+      - digestive support
       - carminative
       - anti-inflammatory
-      - anti-emetic
+      - antiemetic
       - antibacterial
       - antifungal
-      - antitumor
-      - digestive stimulant
-      - circulatory support
+      - anticancer
+      - supports circulation
       - antimicrobial
     uses:
-      - gas and indigestion
-      - nausea and vomiting
+      - gas
+      - indigestion
+      - nausea
+      - vomiting
       - motion sickness
       - hiccups
       - abdominal pain
       - diarrhea
-      - mouth ulcers and sore gums
+      - mouth ulcers
+      - gingivitis
       - intestinal candidiasis
       - osteoarthritis
     preparations:

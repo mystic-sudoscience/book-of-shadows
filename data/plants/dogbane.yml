@@ -3,6 +3,6 @@ dogbane:
     - love
   toxicity:
     notes:
-      - not recommended for internal use
+      - do not take internally
   citation:
     - cunningham-herbs

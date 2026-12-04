@@ -62,28 +62,40 @@ nettle:
   medicinal:
     parts used: aerial parts, leaves, root, seeds
     key constituents:
-      - flavonoids including quercetin
-      - amines including histamine, choline, acetylcholine, and serotonin
+      - flavonoids
+      - quercetin
+      - amines
+      - histamine
+      - choline
+      - acetylcholine
+      - serotonin
       - glucoquinone
-      - minerals including calcium, potassium, silicic acid, and iron
+      - minerals
+      - calcium
+      - potassium
+      - silicic acid
+      - iron
       - plant sterols
       - phenols
     key actions:
       - diuretic
       - tonic
       - astringent
-      - prevents hemorrhaging
+      - stops bleeding
       - anti-allergenic
-      - reduces prostate enlargement
+      - prostate support
       - anti-inflammatory
-      - blood-cleansing
-      - nutrient-rich
-      - supports urinary health
-      - traditionally used for skin + circulatory support
+      - detoxifying
+      - nutritive
+      - urinary support
+      - skin support
+      - supports circulation
     uses:
-      - hay fever and allergies
-      - mild asthma
-      - itchy skin and hives
+      - hay fever
+      - allergies
+      - asthma
+      - itchy skin
+      - hives
       - eczema
       - arthritis
       - anemia
@@ -93,12 +105,12 @@ nettle:
       - insect bites
       - diaper rash
     preparations:
-      - decoction of root
+      - decoction
       - ointment
       - capsules
       - infusion
-      - tincture of root
-      - soup
+      - tincture
+      - food
   citation:
     - morgana-green-witch
     - kynes-correspondences

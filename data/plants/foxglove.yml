@@ -32,7 +32,10 @@ foxglove:
   medicinal:
     parts used: leaves
     key constituents:
-      - cardiac glycosides including digoxin, digitoxin, and lanatosides
+      - cardiac glycosides
+      - digoxin
+      - digitoxin
+      - lanatosides
       - anthraquinones
       - flavonoids
       - saponins

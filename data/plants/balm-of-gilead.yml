@@ -8,13 +8,14 @@ balm of gilead:
     - healing
   toxicity:
     notes:
-      - best avoided if nursing
+      - avoid if nursing
       - do not take if allergic to aspirin
   medicinal:
     parts used: buds, stem bark
     key constituents:
       - flavonoids
-      - phenolic glycosides including salicin
+      - phenolic glycosides
+      - salicin
       - fatty acids
     key actions:
       - expectorant
@@ -24,16 +25,19 @@ balm of gilead:
       - antifungal
     uses:
       - sore throats
-      - dry irritable coughs
+      - dry coughs
       - bronchitis
-      - scrapes and small wounds
-      - chapped and itchy skin
-      - sunburn and chilblains
+      - cuts and scrapes
+      - dry skin
+      - itchy skin
+      - sunburn
+      - chilblains
       - hemorrhoids
-      - rheumatic joints and strained muscles
+      - rheumatism
+      - muscle pain
     preparations:
-      - cough mixture
-      - salve
+      - syrup
+      - ointment
   citation:
     - cunningham-herbs
     - chevallier-herbal-medicine

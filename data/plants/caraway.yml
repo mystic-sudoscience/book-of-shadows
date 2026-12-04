@@ -17,7 +17,9 @@ caraway:
   medicinal:
     parts used: seeds, essential oil
     key constituents:
-      - volatile oil high in carvone and limonene
+      - volatile oil
+      - carvone
+      - limonene
       - fixed oil
       - flavonoids
       - polysaccharides
@@ -30,13 +32,16 @@ caraway:
       - tonic
       - diuretic
     uses:
-      - colic and cramps
-      - bloating and flatulence
-      - dyspepsia
+      - colic
+      - cramps
+      - bloating
+      - gas
+      - indigestion
       - bad breath
       - poor appetite
       - period pain
-      - bronchitis and coughs
+      - bronchitis
+      - coughs
       - low breast milk
       - scabies
     preparations:

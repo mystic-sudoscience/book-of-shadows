@@ -17,17 +17,17 @@ centaury:
       - bitter secoiridoids
     key actions:
       - bitter
-      - digestive stimulant
-      - stimulates appetite
-      - fever
-      - kidney pains
-      - extreme thirst
       - digestive support
+      - stimulates appetite
+      - reduces fever
     uses:
       - weak digestion
       - poor appetite
-      - gas and bloating
+      - gas
+      - bloating
       - nutrient absorption
+      - urinary problems
+      - excessive thirst
   citation:
     - cunningham-herbs
     - chevallier-herbal-medicine

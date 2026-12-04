@@ -91,11 +91,19 @@ rosemary:
   medicinal:
     parts used: leaves, essential oil
     key constituents:
-      - volatile oil with borneol, camphene, camphor, and cineole
-      - flavonoids including apigenin and diosmin
+      - volatile oil
+      - borneol
+      - camphene
+      - camphor
+      - cineole
+      - flavonoids
+      - apigenin
+      - diosmin
       - tannins
       - rosmarinic acid
-      - diterpenes including carnosic acid and carnosol
+      - diterpenes
+      - carnosic acid
+      - carnosol
     key actions:
       - tonic
       - stimulant
@@ -103,20 +111,22 @@ rosemary:
       - nervine
       - anti-inflammatory
       - antioxidant
-      - improves digestion
-      - enhances concentration
-      - supports cognitive health
-      - slows brain aging
+      - digestive support
+      - cognitive support
+      - neuroprotective
     uses:
       - poor circulation
-      - low blood pressure and fainting
-      - memory and concentration
-      - headaches and migraine
-      - long-term stress
-      - mild to moderate depression
-      - recovery from chronic illness
-      - hair growth
-      - aching rheumatic muscles
+      - low blood pressure
+      - fainting
+      - improve memory
+      - poor concentration
+      - headaches
+      - migraines
+      - stress
+      - depression
+      - convalescence
+      - hair loss
+      - rheumatism
       - premenstrual syndrome
       - sore throats
     preparations:

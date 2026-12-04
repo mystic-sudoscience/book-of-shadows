@@ -58,15 +58,15 @@ mandrake:
     pets: true
     notes:
       - wear gloves when handling
-      - poisonous
+      - toxic
       - do not take internally
       - use externally only under professional supervision
       - restricted in some countries
   medicinal:
     key actions:
-      - trigger vomiting
-      - induce sleepiness
-      - reduce pain
+      - emetic
+      - sedative
+      - analgesic
   citation:
     - morgana-green-witch
     - cunningham-herbs

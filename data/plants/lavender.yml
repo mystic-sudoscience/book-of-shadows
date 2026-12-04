@@ -72,14 +72,19 @@ lavender:
     humans: false
     pets: true
     notes:
-      - "pets: nontoxic in small amounts"
+      - nontoxic to pets in small amounts
       - do not take essential oil internally except under professional supervision
   holidays:
     - summer solstice
   medicinal:
     parts used: flowers, essential oil
     key constituents:
-      - volatile oil including linalyl acetate, cineole, linalool, nerol, and borneol
+      - volatile oil
+      - linalyl acetate
+      - cineole
+      - linalool
+      - nerol
+      - borneol
       - flavonoids
     key actions:
       - antispasmodic
@@ -87,30 +92,38 @@ lavender:
       - antidepressant
       - neuroprotective
       - antimicrobial
-      - insect repellant
+      - insect repellent
       - headache relief
       - antiseptic
-      - skin toner
+      - astringent
     uses:
       - anxiety
       - insomnia
       - irritability
-      - headaches and migraine
+      - headaches
+      - migraines
       - depression
-      - indigestion, gas, and colic
-      - nervous asthma
-      - burns and sunburn
-      - wounds and sores
-      - insect bites and stings
-      - head lice and scabies
-      - muscle tension and aching joints
+      - indigestion
+      - gas
+      - colic
+      - asthma
+      - burns
+      - sunburn
+      - cuts and scrapes
+      - sores
+      - insect bites
+      - stings
+      - lice
+      - scabies
+      - muscle tension
+      - joint pain
       - neuralgia
       - earache
     preparations:
       - tincture
       - essential oil
       - infusion
-      - massage oil
+      - oil
   citation:
     - morgana-green-witch
     - kynes-correspondences

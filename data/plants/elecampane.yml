@@ -13,37 +13,39 @@ elecampane:
     notes:
       - avoid if pregnant
       - avoid if nursing
-      - do not take internally in high doses; find several sources that have appropriate doses of this herb
-      - can cause skin reactions
-      - avoid internally if pregnant or nursing
+      - do not take internally in high doses
+      - may cause skin reactions
   notes:
     - also known as elfwort, elfdock.
   medicinal:
     parts used: root
     key constituents:
       - inulin
-      - volatile oil with alantol and sesquiterpene lactones including alantolactone
+      - volatile oil
+      - alantol
+      - sesquiterpene lactones
+      - alantolactone
       - triterpene saponins
       - phytosterols
     key actions:
       - expectorant
-      - soothes coughing
+      - cough suppressant
       - increases sweating
-      - mildly bitter
-      - eliminates worms
+      - bitter
+      - expels worms
       - antibacterial
       - antiseptic
-      - bitter
-      - diaphoretic
-      - supports respiratory and digestive health
+      - respiratory support
+      - digestive support
     uses:
       - chest infections
-      - chronic bronchitis
-      - bronchial asthma
-      - irritable coughs
+      - bronchitis
+      - asthma
+      - dry coughs
       - tonsillitis
-      - poor appetite and dyspepsia
-      - worms
+      - poor appetite
+      - indigestion
+      - intestinal parasites
     preparations:
       - decoction
       - syrup

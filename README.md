@@ -106,7 +106,7 @@ Medicinal (herbalism) information goes under `medicinal`, just before `citation`
       - antispasmodic
       - astringent
     uses:
-      - wounds
+      - cuts and scrapes
       - colds and flu
     preparations:
       - infusion

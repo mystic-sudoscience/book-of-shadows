@@ -6,7 +6,7 @@ radish:
     - lust
   toxicity:
     notes:
-      - avoid if gallstones are present
+      - avoid with gallstones
   medicinal:
     parts used: root
     key constituents:
@@ -15,18 +15,19 @@ radish:
       - phenolic compounds
       - vitamin c
     key actions:
-      - digestive stimulant
+      - digestive support
       - laxative
-      - antibiotic
+      - antibacterial
       - antioxidant
     uses:
-      - poor appetite and digestion
-      - gassy indigestion
+      - poor appetite
+      - weak digestion
+      - gas
       - constipation
-      - abdominal distension
-      - chest problems
+      - bloating
+      - chest complaints
     preparations:
-      - juice of black radish
+      - juice
   citation:
     - cunningham-herbs
     - chevallier-herbal-medicine

@@ -5,8 +5,9 @@ euphorbia:
     - protection
     - purification
   toxicity:
+    humans: true
     notes:
-      - poison
-      - may cause nausea, vomiting
+      - toxic
+      - may cause nausea and vomiting
   citation:
     - cunningham-herbs

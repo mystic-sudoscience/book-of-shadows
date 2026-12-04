@@ -27,30 +27,35 @@ althea:
       - asparagine
     key actions:
       - demulcent
-      - mild laxative
+      - laxative
       - diuretic
       - emollient
       - nutritive
-      - vulnerary
-      - soothes irritation
-      - supports digestive and respiratory health
+      - wound healer
+      - digestive support
+      - respiratory support
     uses:
-      - excess stomach acid and gastritis
+      - heartburn
+      - gastritis
       - peptic ulcers
-      - colitis and diverticulitis
+      - colitis
+      - diverticulitis
       - irritable bowel syndrome
-      - cystitis and frequent urination
-      - dry coughs and bronchitis
-      - bronchial asthma
+      - cystitis
+      - frequent urination
+      - dry coughs
+      - bronchitis
+      - asthma
       - inflamed skin
-      - boils and abscesses
+      - boils
+      - abscesses
       - teething
-      - allergic rhinitis with mucus
+      - hay fever
     preparations:
-      - infusion of flowers
-      - ointment of root
+      - infusion
+      - ointment
       - mouthwash
-      - peeled root
+      - raw herb
   citation:
     - cunningham-herbs
     - chevallier-herbal-medicine

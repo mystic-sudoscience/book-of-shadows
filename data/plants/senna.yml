@@ -10,11 +10,11 @@ senna:
       - do not give to children under 12
       - do not take for more than 10 days at a time
       - do not take with colitis
-      - avoid if pregnant unless advised by a practitioner
   medicinal:
     parts used: leaves, pods
     key constituents:
-      - anthraquinone glycosides including sennosides
+      - anthraquinone glycosides
+      - sennosides
       - naphthalene glycosides
       - mucilage
       - flavonoids
@@ -22,10 +22,9 @@ senna:
     key actions:
       - stimulant
       - laxative
-      - cathartic
     uses:
-      - occasional constipation
-      - anal fissure
+      - constipation
+      - anal fissures
     preparations:
       - tablets
       - decoction

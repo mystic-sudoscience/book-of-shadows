@@ -61,13 +61,16 @@ gardenia:
       - stops bleeding
       - antiseptic
     uses:
-      - fever
-      - irritability and restlessness
+      - fevers
+      - irritability
+      - restlessness
       - insomnia
-      - cystitis and painful urination
+      - cystitis
+      - painful urination
       - jaundice
       - nosebleeds
-      - urinary and rectal bleeding
+      - urinary bleeding
+      - rectal bleeding
   citation:
     - morgana-green-witch
     - kynes-correspondences

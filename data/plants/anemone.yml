@@ -30,10 +30,9 @@ anemone:
     - protection
   toxicity:
     notes:
-      - not recommended for internal use
-      - take only under professional supervision
-      - avoid if pregnant
       - fresh plant is toxic
+      - do not take internally except under professional supervision
+      - avoid if pregnant
   medicinal:
     parts used: dried aerial parts
     key constituents:
@@ -45,12 +44,14 @@ anemone:
       - antispasmodic
       - sedative
     uses:
-      - cramping pain
-      - premenstrual syndrome and period pain
+      - cramps
+      - premenstrual syndrome
+      - period pain
       - reproductive system spasms
-      - emotional distress and nervous exhaustion
+      - emotional distress
+      - nervous exhaustion
       - coughs
-      - sleep difficulties
+      - insomnia
       - cataracts
   citation:
     - cunningham-herbs

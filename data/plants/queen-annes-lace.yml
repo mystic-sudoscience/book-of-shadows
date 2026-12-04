@@ -12,13 +12,19 @@ queen anne's lace:
     humans: false
     pets: false
     notes:
-      - edible with certain identification, though can cause issues with fertility
+      - not toxic, but has toxic lookalikes such as poison hemlock; identify with certainty before use
+      - may cause mild skin irritation
+      - may affect fertility
       - do not take seeds if pregnant
   medicinal:
     parts used: seeds, root, leaves
     key constituents:
       - flavonoids
-      - volatile oil including asarone, carotol, pinene, and limonene
+      - volatile oil
+      - asarone
+      - carotol
+      - pinene
+      - limonene
       - carotene
       - porphyrins in leaves
     key actions:
@@ -31,12 +37,12 @@ queen anne's lace:
       - liver support
       - cystitis
       - kidney stones
-      - threadworms
-      - flatulence
+      - intestinal parasites
+      - gas
       - hangovers
     preparations:
       - juice
-      - grated raw root
+      - raw herb
   citation:
     - morgana-green-witch
     - chevallier-herbal-medicine

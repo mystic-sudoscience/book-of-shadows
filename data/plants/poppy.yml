@@ -55,10 +55,10 @@ poppy:
     pets: true
   medicinal:
     key actions:
-      - supports sleep
-      - digestive aid
-      - skin health
-      - heart health
+      - sedative
+      - digestive support
+      - skin support
+      - cardiotonic
   citation:
     - morgana-green-witch
     - kynes-correspondences

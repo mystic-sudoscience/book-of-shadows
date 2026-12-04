@@ -8,14 +8,18 @@ buchu:
     notes:
       - avoid if pregnant
       - avoid with kidney problems
-      - avoid if pregnant unless advised by a practitioner
-      - potentially toxic in excess
+      - toxic in excess
   medicinal:
     parts used: leaves
     key constituents:
-      - volatile oil including pulegone, menthone, and diosphenol
+      - volatile oil
+      - pulegone
+      - menthone
+      - diosphenol
       - sulphur compounds
-      - flavonoids including diosmin and rutin
+      - flavonoids
+      - diosmin
+      - rutin
       - mucilage
     key actions:
       - urinary antiseptic
@@ -27,8 +31,9 @@ buchu:
       - urethritis
       - urinary tract infections
       - prostatitis
-      - irritable bladder
-      - gas and bloating
+      - urinary relief
+      - gas
+      - bloating
       - yeast infections
     preparations:
       - infusion

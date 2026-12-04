@@ -59,34 +59,36 @@ mugwort:
     humans: true
     pets: true
     notes:
-      - "humans: nontoxic in small amounts"
+      - nontoxic to humans in small amounts
       - avoid if pregnant
   holidays:
     - samhain
   medicinal:
     parts used: leaves, root
     key constituents:
-      - volatile oil, mainly caryophyllene
+      - volatile oil
+      - caryophyllene
       - sesquiterpene lactone
       - flavonoids
       - coumarin derivatives
       - triterpenes
     key actions:
-      - digestive tonic
+      - digestive support
       - increases bile flow
-      - mildly promotes menstruation
+      - promotes menstruation
       - antiseptic
       - expels worms
-      - indigestion
       - menstrual regulation
-      - mild sedative
-      - cold/fever relief
+      - sedative
+      - reduces fever
     uses:
-      - poor appetite and digestion
+      - poor appetite
+      - weak digestion
       - nutrient absorption
-      - worms
-      - delayed menstruation
+      - intestinal parasites
+      - delayed periods
       - malaria
+      - colds
     preparations:
       - moxa
   citation:

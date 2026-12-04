@@ -25,28 +25,35 @@ lovage:
       - avoid if pregnant
       - may cause kidney problems
       - do not take with kidney disease
-      - can increase sensitivity to sunlight
+      - may increase sensitivity to sunlight
   notes:
     - suggestion - place in bath
   medicinal:
     parts used: root, seeds, leaves
     key constituents:
-      - volatile oil, mostly phthalides
-      - coumarins including bergapten, psoralen, and umbelliferone
+      - volatile oil
+      - phthalides
+      - coumarins
+      - bergapten
+      - psoralen
+      - umbelliferone
       - alkynes
       - plant acids
       - sterols
-      - resins and gums
+      - resins
+      - gums
     key actions:
-      - warming tonic
+      - warming
       - diuretic
       - antimicrobial
       - promotes menstruation
     uses:
-      - indigestion and poor appetite
-      - gas and colic
+      - indigestion
+      - poor appetite
+      - gas
+      - colic
       - bronchitis
-      - urinary tract problems
+      - urinary problems
       - period pain
       - poor circulation
       - heavy menstrual bleeding

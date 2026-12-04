@@ -4,29 +4,34 @@ blue flag:
   properties:
     - money
   toxicity:
+    humans: true
     notes:
-      - poison
+      - toxic
       - avoid if pregnant
-      - may cause nausea, vomiting
+      - may cause nausea and vomiting
       - excessive doses cause vomiting
   medicinal:
     parts used: rhizome
     key constituents:
       - triterpenoids
-      - salicylic and isophthalic acids
+      - salicylic acid
+      - isophthalic acid
       - volatile oil
       - starch
-      - resin and oleoresin
+      - resin
+      - oleoresin
       - tannins
     key actions:
       - detoxifying
       - diuretic
-      - increases bile production
-      - mild laxative
+      - increases bile flow
+      - laxative
     uses:
-      - acne and eczema
-      - chronic skin diseases
-      - biliousness and indigestion
+      - acne
+      - eczema
+      - skin conditions
+      - gallbladder problems
+      - indigestion
       - gland problems
   citation:
     - cunningham-herbs

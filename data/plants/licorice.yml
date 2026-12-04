@@ -16,20 +16,21 @@ licorice:
       - avoid if pregnant
       - may cause kidney problems
       - may cause liver problems
-      - may cause hypertension
+      - may cause high blood pressure
       - may cause diabetes
-      - may cause hypokalemia
-      - do not abuse, internally; not for long-term use
-      - do not take internally in high doses; find several sources that have appropriate doses of this herb
       - may deplete potassium
-      - excessive doses can cause high blood pressure
+      - not for long-term internal use
+      - do not take internally in high doses
       - avoid large doses with high blood pressure
-      - take on professional advice if pregnant or for long-term use
   medicinal:
     parts used: root
     key constituents:
-      - triterpene saponins including glycyrrhizin
-      - isoflavones including liquiritin, isoliquiritin, and formononetin
+      - triterpene saponins
+      - glycyrrhizin
+      - isoflavones
+      - liquiritin
+      - isoliquiritin
+      - formononetin
       - polysaccharides
       - phytosterols
     key actions:
@@ -37,30 +38,32 @@ licorice:
       - expectorant
       - demulcent
       - adrenal agent
-      - mild laxative
+      - laxative
       - adaptogen
-      - upper respiratory support
-      - ulcer relief
+      - respiratory support
+      - antiulcer
     uses:
-      - canker sores
+      - mouth ulcers
       - gastritis
       - peptic ulcers
-      - excess stomach acid
-      - coughs and bronchitis
+      - heartburn
+      - coughs
+      - bronchitis
       - asthma
-      - arthritis and inflamed joints
-      - inflamed eyes
-      - menopausal hot flashes
+      - arthritis
+      - joint pain
+      - sore eyes
+      - hot flashes
       - addison's disease
       - constipation
       - oral thrush
-      - loss of appetite and vomiting
+      - poor appetite
+      - vomiting
     preparations:
-      - dried juice stick
+      - extract
       - powder
       - tincture
       - decoction
-      - fluid extract
   citation:
     - cunningham-herbs
     - chevallier-herbal-medicine

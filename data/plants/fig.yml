@@ -13,25 +13,28 @@ fig:
   medicinal:
     parts used: fruit, latex
     key constituents:
-      - fruit sugars, mainly glucose
+      - fruit sugars
+      - glucose
       - flavonoids
       - vitamins
       - enzymes
     key actions:
-      - gentle laxative
+      - laxative
       - emollient
-      - mild expectorant
+      - expectorant
     uses:
-      - mild constipation
-      - swellings and gum abscesses
-      - dry irritable coughs
+      - constipation
+      - swelling
+      - gingivitis
+      - dry coughs
       - bronchitis
       - warts
-      - insect bites and stings
+      - insect bites
+      - stings
     preparations:
       - syrup
-      - roasted fruit
-      - latex
+      - food
+      - sap
   citation:
     - cunningham-herbs
     - chevallier-herbal-medicine

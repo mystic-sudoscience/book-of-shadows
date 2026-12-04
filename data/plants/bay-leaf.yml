@@ -75,31 +75,36 @@ bay leaf:
     - wishes
   toxicity:
     notes:
-      - never take essential oil internally
+      - do not take essential oil internally
       - essential oil may cause allergic reaction
       - apply essential oil only well diluted
   medicinal:
     parts used: leaves, essential oil
     key constituents:
-      - volatile oil with cineole, linalool, alpha-pinene, and alpha-terpineol acetate
+      - volatile oil
+      - cineole
+      - linalool
+      - alpha-pinene
+      - alpha-terpineol acetate
       - mucilage
       - tannin
       - resin
     key actions:
       - tonic
-      - digestive stimulant
+      - digestive support
       - promotes menstruation
       - antibacterial
       - antifungal
-      - boosts appetite
-      - eases joint pain
-      - reduces congestion
+      - stimulates appetite
+      - antirheumatic
+      - decongestant
     uses:
-      - upper digestive disorders
+      - digestive problems
       - poor appetite
-      - digesting heavy food
-      - arthritic aches
-      - aching muscles and joints
+      - indigestion
+      - arthritis
+      - muscle pain
+      - joint pain
     preparations:
       - essential oil
       - decoction

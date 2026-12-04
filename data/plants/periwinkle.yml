@@ -40,24 +40,27 @@ periwinkle:
     pets: true
     notes:
       - safe to handle without gloves
-      - poison
+      - toxic
       - may cause low blood pressure
-      - may cause hypotension
       - may cause constipation
       - avoid if pregnant
   medicinal:
     parts used: leaves
     key constituents:
-      - indole alkaloids including vincamine, vincine, and vincaminine
+      - indole alkaloids
+      - vincamine
+      - vincine
+      - vincaminine
       - bisindole alkaloid vincarubine
       - tannins
     key actions:
       - astringent
       - stops bleeding
-      - increases blood flow to the brain
+      - supports circulation
     uses:
       - sore throats
-      - gingivitis and mouth ulcers
+      - gingivitis
+      - mouth ulcers
       - internal bleeding
       - heavy menstrual bleeding
       - nosebleeds

@@ -74,10 +74,8 @@ hawthorn:
     pets: true
     notes:
       - edible if seeds removed
-      - "pets: nontoxic in small amounts"
-      - drug interactions are possible; may interfere with digitalis medications
-      - may interact with prescribed medicines
-      - especially for blood pressure and heart conditions
+      - nontoxic to pets in small amounts
+      - may interact with prescribed medicines, especially digitalis and blood pressure or heart medications
   holidays:
     - beltane
     - walpurgis
@@ -89,22 +87,22 @@ hawthorn:
       - bioflavonoids
       - triterpenoids
       - coumarins
-      - amines including trimethylamine
+      - amines
+      - trimethylamine
     key actions:
       - cardiotonic
-      - circulatory tonic
+      - supports circulation
       - lowers blood pressure
       - antioxidant
-      - circulatory support
       - diuretic
-      - blood pressure support
     uses:
       - angina
-      - coronary artery disease
-      - mild congestive heart failure
+      - heart disease
+      - heart failure
       - irregular heartbeat
-      - high or low blood pressure
-      - poor memory
+      - high blood pressure
+      - low blood pressure
+      - improve memory
     preparations:
       - tincture
       - decoction

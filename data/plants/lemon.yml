@@ -19,10 +19,18 @@ lemon:
   medicinal:
     parts used: fruit, peel, pith
     key constituents:
-      - volatile oil with limonene, alpha-terpinene, pinenes, and citral
+      - volatile oil
+      - limonene
+      - alpha-terpinene
+      - pinenes
+      - citral
       - coumarins
       - bioflavonoids
-      - vitamins a, b1, b2, b3, and c
+      - vitamin a
+      - vitamin b1
+      - vitamin b2
+      - vitamin b3
+      - vitamin c
       - mucilage
     key actions:
       - antiseptic
@@ -30,21 +38,28 @@ lemon:
       - antibacterial
       - antioxidant
       - reduces fever
-      - circulatory support
+      - supports circulation
       - immune support
     uses:
-      - colds and flu
+      - colds
+      - flu
       - chest infections
       - sore throats
-      - mouth ulcers and gingivitis
+      - mouth ulcers
+      - gingivitis
       - arteriosclerosis
-      - varicose veins and weak capillaries
-      - stomach acidity
-      - arthritis, gout, and rheumatism
+      - varicose veins
+      - weak capillaries
+      - heartburn
+      - arthritis
+      - gout
+      - rheumatism
       - weak digestion
-      - acne, athlete's foot, and warts
+      - acne
+      - athlete's foot
+      - warts
       - chilblains
-      - insect stings
+      - stings
     preparations:
       - juice
       - essential oil

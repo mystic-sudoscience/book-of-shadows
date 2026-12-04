@@ -8,13 +8,13 @@ club moss:
     - use in a purification bath
   toxicity:
     notes:
-      - not recommended for internal use
-      - potentially toxic in overdose
-      - use only under professional supervision
+      - do not take internally except under professional supervision
+      - toxic in overdose
   medicinal:
     parts used: moss, spores
     key constituents:
-      - alkaloids including lycopodine
+      - alkaloids
+      - lycopodine
       - polyphenols
       - flavonoids
       - triterpenes
@@ -23,11 +23,12 @@ club moss:
       - sedative
       - antispasmodic
     uses:
-      - chronic urinary issues
-      - indigestion and gastritis
+      - urinary problems
+      - indigestion
+      - gastritis
       - itchy skin
     preparations:
-      - spores
+      - powder
   citation:
     - cunningham-herbs
     - chevallier-herbal-medicine

@@ -62,9 +62,11 @@ ivy:
     key actions:
       - expectorant
       - antifungal
-      - amebicidal
+      - antiparasitic
     uses:
-      - ear, nose, and throat congestion
+      - earache
+      - nasal congestion
+      - throat congestion
       - bronchitis
       - cellulite
   holidays:

@@ -27,10 +27,11 @@ mallow:
       - emollient
       - laxative
     uses:
-      - sensitive skin
+      - inflamed skin
       - swelling
-      - gut irritation
-      - coughs and chest ailments
+      - abdominal pain
+      - coughs
+      - chest complaints
       - teething
     preparations:
       - poultice

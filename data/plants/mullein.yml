@@ -81,24 +81,26 @@ mullein:
       - tannins
     key actions:
       - expectorant
-      - reduces mucus
+      - decongestant
       - emollient
       - wound healer
-      - lungs and coughing
-      - lymphatic system
-      - glandular swelling
+      - respiratory support
+      - cough suppressant
+      - lymphatic support
       - antimicrobial
       - antispasmodic
-      - blood cleanser
+      - detoxifying
     uses:
-      - coughs and congestion
-      - tracheitis and bronchitis
-      - wounds
+      - coughs
+      - congestion
+      - tracheitis
+      - bronchitis
+      - cuts and scrapes
       - ear infections
       - hemorrhoids
     preparations:
       - infusion
-      - infused oil of flowers
+      - infused oil
   holidays:
     - samhain
     - walpurgis

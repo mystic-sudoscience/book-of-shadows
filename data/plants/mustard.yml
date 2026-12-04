@@ -48,8 +48,8 @@ mustard:
     pets: true
   medicinal:
     key actions:
-      - digestive aid
-      - cardiovascular regulation
+      - digestive support
+      - cardiotonic
       - antioxidant
       - anti-inflammatory
   citation:

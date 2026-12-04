@@ -17,32 +17,38 @@ witch grass:
     - protection
   toxicity:
     notes:
-      - avoid as a tea if pregnant or with kidney issues
+      - avoid as a tea if pregnant
+      - avoid as a tea with kidney problems
   notes:
     - also known as couch grass, dog grass.
   medicinal:
     parts used: rhizome, root, seeds
     key constituents:
-      - polysaccharides including triticin
-      - volatile oil, mainly agropyrene
+      - polysaccharides
+      - triticin
+      - volatile oil
+      - agropyrene
       - mucilage
     key actions:
       - diuretic
       - demulcent
-      - antibiotic
-      - diuretic support
-      - urinary tract support
-      - mild anti-inflammatory
-      - supports urinary tract, kidneys, prostate, liver
+      - antibacterial
+      - urinary support
+      - anti-inflammatory
+      - prostate support
+      - liver support
     uses:
-      - cystitis and urethritis
+      - cystitis
+      - urethritis
       - kidney stones
-      - enlarged prostate and prostatitis
+      - enlarged prostate
+      - prostatitis
       - peptic ulcers
-      - jaundice and liver complaints
+      - jaundice
+      - liver support
     preparations:
       - decoction
-      - hot pack of seeds
+      - poultice
   citation:
     - cunningham-herbs
     - chevallier-herbal-medicine

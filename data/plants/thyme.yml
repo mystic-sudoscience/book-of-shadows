@@ -73,32 +73,41 @@ thyme:
   medicinal:
     parts used: aerial parts, leaves
     key constituents:
-      - volatile oil, mostly thymol and carvacrol
+      - volatile oil
+      - thymol
+      - carvacrol
       - flavonoids
       - phenolic acids
     key actions:
       - antiseptic
       - tonic
-      - relieves muscle spasms
+      - antispasmodic
       - expectorant
       - expels worms
       - antioxidant
       - digestive support
-      - antispasmodic
     uses:
-      - throat and chest infections
-      - coughs and bronchitis
-      - colds and flu
-      - mild asthma
+      - throat infections
+      - chest infections
+      - coughs
+      - bronchitis
+      - colds
+      - flu
+      - asthma
       - hay fever
-      - fungal infections such as thrush, ringworm, and athlete's foot
-      - worms
+      - fungal infections
+      - yeast infections
+      - ringworm
+      - athlete's foot
+      - intestinal parasites
       - period pain
-      - bites and stings
-      - sciatica and rheumatic pain
+      - insect bites
+      - stings
+      - sciatica
+      - rheumatism
       - hair loss
       - earache
-      - tired and aching muscles
+      - muscle pain
     preparations:
       - essential oil
       - tincture

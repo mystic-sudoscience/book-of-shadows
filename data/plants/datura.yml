@@ -36,14 +36,16 @@ datura:
     humans: true
     pets: true
     notes:
-      - extremely poisonous—do not eat! sensitive skin may be irritated simply by touching the plant
-      - take only under professional supervision
-      - toxic beyond small doses
+      - extremely toxic; do not eat
+      - may irritate sensitive skin on contact
+      - use only under professional supervision
       - restricted in most countries
   medicinal:
     parts used: leaves, flowering tops, seeds
     key constituents:
-      - tropane alkaloids including hyoscyamine and hyoscine
+      - tropane alkaloids
+      - hyoscyamine
+      - hyoscine
       - flavonoids
       - steroidal lactones
       - withanolides
@@ -51,13 +53,14 @@ datura:
       - tannins
     key actions:
       - antispasmodic
-      - reduces secretions
+      - astringent
     uses:
       - asthma
       - whooping cough
       - muscle spasms
-      - parkinsonism
-      - rheumatic pain and neuralgia
+      - parkinson's disease
+      - rheumatism
+      - neuralgia
   citation:
     - morgana-green-witch
     - cunningham-herbs

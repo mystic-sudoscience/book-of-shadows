@@ -55,8 +55,7 @@ heliotrope:
     humans: true
     pets: true
     notes:
-      - poisonous
-      - toxic if ingested in large amounts
+      - toxic
   holidays:
     - summer solstice
   citation:

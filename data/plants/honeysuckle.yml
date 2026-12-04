@@ -74,8 +74,7 @@ honeysuckle:
     humans: false
     pets: true
     notes:
-      - do not eat the berries
-      - which are thought to be toxic
+      - do not eat the berries, which are thought to be toxic
   holidays:
     - beltane
     - ostara
@@ -89,15 +88,16 @@ honeysuckle:
       - anti-inflammatory
       - reduces fever
     uses:
-      - fever and colds
-      - upper respiratory infections
+      - fevers
+      - colds
+      - respiratory infections
       - sore throats
       - conjunctivitis
       - mastitis
       - rheumatism
       - high blood pressure
     preparations:
-      - gargle of leaves
+      - gargle
       - mouthwash
   citation:
     - morgana-green-witch

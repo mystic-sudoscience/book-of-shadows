@@ -82,7 +82,12 @@ clove:
   medicinal:
     parts used: flower buds, essential oil
     key constituents:
-      - volatile oil with eugenol, acetyl eugenol, methyl salicylate, pinene, and vanillin
+      - volatile oil
+      - eugenol
+      - acetyl eugenol
+      - methyl salicylate
+      - pinene
+      - vanillin
       - gum
       - tannins
     key actions:
@@ -90,23 +95,27 @@ clove:
       - carminative
       - stimulant
       - analgesic
-      - prevents vomiting
+      - antiemetic
       - antispasmodic
-      - eliminates parasites
+      - antiparasitic
       - antioxidant
-      - supports liver function
-      - reduces ulcers
+      - liver support
+      - antiulcer
       - digestive support
     uses:
       - toothache
-      - gas, colic, and bloating
+      - gas
+      - colic
+      - bloating
       - coughs
       - muscle spasms
       - neuralgia
-      - fever
-      - acne and boils
-      - skin ulcers and styes
-      - fungal skin infections
+      - fevers
+      - acne
+      - boils
+      - skin ulcers
+      - styes
+      - fungal infections
       - insect repellent
     preparations:
       - infusion

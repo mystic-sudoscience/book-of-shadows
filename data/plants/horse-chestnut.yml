@@ -16,11 +16,11 @@ horse chestnut:
     - attract luck
     - wealth
   toxicity:
+    humans: true
     notes:
-      - poison
-      - best taken with professional advice
-      - can cause gastrointestinal upset
-      - toxic in excess
+      - toxic
+      - take only on professional advice
+      - may cause gastrointestinal upset
       - not suitable for children
       - do not apply to broken or ulcerated skin
       - may interact with blood-thinning drugs
@@ -29,25 +29,27 @@ horse chestnut:
   medicinal:
     parts used: seeds, leaves, bark
     key constituents:
-      - triterpenoid saponins including aescin
+      - triterpenoid saponins
+      - aescin
       - polysaccharides
-      - coumarins including aesculin
+      - coumarins
+      - aesculin
       - flavonoids
-      - tannins including proanthocyanidins
+      - tannins
+      - proanthocyanidins
       - fixed oil
     key actions:
       - venous tonic
       - astringent
       - anti-inflammatory
       - antioxidant
-      - reduces fluid retention
-      - vascular tonic
+      - diuretic
       - supports circulation
-      - bruises and hemorrhoids
+      - soothes bruises
     uses:
       - varicose veins
       - chronic venous insufficiency
-      - leg ulcers
+      - skin ulcers
       - hemorrhoids
       - frostbite
       - fluid retention

@@ -76,10 +76,10 @@ juniper:
     humans: true
     pets: true
     notes:
-      - "humans: nontoxic in small amounts"
+      - nontoxic to humans in small amounts
       - avoid if pregnant
-      - do not abuse, internally; not for long-term use (maximum of 4-6 weeks at a time)
-      - avoid if prone to heavy menstrual bleeding
+      - do not take internally for more than 4 to 6 weeks at a time
+      - avoid with heavy menstrual bleeding
       - do not take with kidney infection or kidney disease
       - do not take essential oil internally except under professional supervision
   holidays:
@@ -90,7 +90,11 @@ juniper:
   medicinal:
     parts used: fruit, essential oil
     key constituents:
-      - volatile oil with myrcene, sabinene, pinenes, and cineole
+      - volatile oil
+      - myrcene
+      - sabinene
+      - pinenes
+      - cineole
       - tannins
       - diterpenes
       - sugars
@@ -104,13 +108,16 @@ juniper:
       - promotes menstruation
       - anti-inflammatory
       - antioxidant
-      - antidiabetic
+      - lowers blood sugar
       - antibacterial
     uses:
-      - cystitis and urinary infections
+      - cystitis
+      - urinary tract infections
       - fluid retention
       - colic
-      - chronic arthritis, gout, and rheumatism
+      - arthritis
+      - gout
+      - rheumatism
     preparations:
       - essential oil
   citation:

@@ -38,8 +38,9 @@ daisy:
     - truth
     - youth
   toxicity:
+    pets: true
     notes:
-      - poison
+      - toxic to dogs and cats
   citation:
     - cunningham-herbs
     - kynes-correspondences

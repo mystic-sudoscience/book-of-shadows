@@ -41,7 +41,7 @@ aloe:
     humans: false
     pets: true
     notes:
-      - mild to moderately toxic to pets
+      - mildly to moderately toxic to pets
       - do not apply bitter aloes to the skin
       - avoid internally if pregnant or nursing
       - do not take internally with hemorrhoids or kidney disease
@@ -49,32 +49,34 @@ aloe:
   medicinal:
     parts used: leaves, gel, dried leaf sap
     key constituents:
-      - anthraquinones including aloin and aloe-emodin
+      - anthraquinones
+      - aloin
+      - aloe-emodin
       - resins
       - tannins
       - polysaccharides
       - aloectin b
     key actions:
-      - heals wounds
+      - wound healer
       - emollient
-      - stimulates bile secretion
+      - increases bile flow
       - laxative
     uses:
-      - burns and sunburn
-      - scrapes and scalds
-      - wounds
+      - burns
+      - sunburn
+      - cuts and scrapes
       - eczema
-      - soothing skin conditions
+      - inflamed skin
       - peptic ulcers
       - irritable bowel syndrome
       - constipation
       - stretch marks
       - warts
     preparations:
-      - fresh gel
+      - raw herb
       - juice
       - tincture
-      - bitter aloes
+      - powder
   holidays:
     - lughnasadh
   citation:

@@ -11,28 +11,35 @@ onion:
   medicinal:
     parts used: bulb
     key constituents:
-      - volatile oil with sulphur compounds including allicin and alliin
+      - volatile oil
+      - sulphur compounds
+      - allicin
+      - alliin
       - flavonoids
       - phenolic acids
       - sterols
     key actions:
       - diuretic
-      - antibiotic
+      - antibacterial
       - anti-inflammatory
       - analgesic
       - expectorant
       - antirheumatic
     uses:
-      - colds, flu, and coughs
-      - mild fever
-      - angina and arteriosclerosis
-      - oral infection and tooth decay
+      - colds
+      - flu
+      - coughs
+      - fevers
+      - angina
+      - arteriosclerosis
+      - mouth infections
+      - tooth decay
       - earache
-      - draining pus from sores
-      - hair growth
+      - abscesses
+      - hair loss
     preparations:
       - juice
-      - baked onion poultice
+      - poultice
   citation:
     - cunningham-herbs
     - chevallier-herbal-medicine

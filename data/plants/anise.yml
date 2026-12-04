@@ -54,11 +54,12 @@ anise:
     notes:
       - avoid if pregnant
       - do not take essential oil internally except under professional supervision
-      - avoid medicinal amounts if pregnant
   medicinal:
     parts used: seeds, essential oil
     key constituents:
-      - volatile oil, mostly anethole with methylchavicol
+      - volatile oil
+      - anethole
+      - methylchavicol
       - furanocoumarins
       - flavonoids
       - fatty acids
@@ -68,20 +69,24 @@ anise:
       - carminative
       - antispasmodic
       - expectorant
-      - mildly estrogenic
+      - estrogenic
       - antifungal
     uses:
-      - gas and bloating
+      - gas
+      - bloating
       - infant colic
-      - nausea and indigestion
-      - acidity
-      - stomach spasm
+      - nausea
+      - indigestion
+      - heartburn
+      - abdominal cramps
       - period pain
-      - asthma and whooping cough
+      - asthma
+      - whooping cough
       - bronchitis
       - low breast milk
       - impotence
-      - lice and scabies
+      - lice
+      - scabies
     preparations:
       - essential oil
   holidays:

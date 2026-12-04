@@ -23,8 +23,9 @@ daffodil:
   holidays:
     - ostara
   toxicity:
+    humans: true
     notes:
-      - poison
+      - toxic
   citation:
     - morgana-green-witch
     - cunningham-herbs

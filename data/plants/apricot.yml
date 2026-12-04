@@ -10,20 +10,23 @@ apricot:
   medicinal:
     parts used: fruit, seeds, bark
     key constituents:
-      - fruit sugars, vitamins, and iron in fruit
+      - fruit sugars
+      - vitamins
+      - iron
       - amygdalin in seeds
       - tannins in bark
     key actions:
       - nutritive
-      - mild laxative
+      - laxative
       - astringent
     uses:
-      - mild constipation
-      - inflamed and irritated skin
-      - coughs and asthma
-      - excessive mucus
+      - constipation
+      - inflamed skin
+      - coughs
+      - asthma
+      - congestion
     preparations:
-      - decoction of bark
+      - decoction
   citation:
     - cunningham-herbs
     - chevallier-herbal-medicine

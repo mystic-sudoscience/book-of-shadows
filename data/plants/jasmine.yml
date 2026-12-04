@@ -87,15 +87,21 @@ jasmine:
   medicinal:
     parts used: flowers, essential oil
     key constituents:
-      - volatile oil with benzyl alcohol, benzyl acetate, linalool, and linalyl acetate
+      - volatile oil
+      - benzyl alcohol
+      - benzyl acetate
+      - linalool
+      - linalyl acetate
     key actions:
       - sedative
       - antidepressant
       - relaxant
     uses:
-      - tension
-      - stress and depression
-      - dry or sensitive skin
+      - nervous tension
+      - stress
+      - depression
+      - dry skin
+      - inflamed skin
     preparations:
       - infusion
       - essential oil

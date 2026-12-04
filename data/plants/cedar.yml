@@ -98,24 +98,26 @@ cedar:
   medicinal:
     parts used: leaves, wood, essential oil
     key constituents:
-      - essential oil mainly alpha-pinene
+      - essential oil
+      - alpha-pinene
     key actions:
       - antiseptic
       - expectorant
       - astringent
       - diuretic
       - sedative
-      - topical uses (skin conditions
-      - psoriasis
-      - warts)
-      - steam inhalation (cough relief)
+      - skin support
     uses:
       - congestion
       - chest infections
       - cystitis
-      - skin wounds and ulcers
+      - cuts and scrapes
+      - skin ulcers
+      - psoriasis
+      - warts
     preparations:
       - essential oil
+      - inhalation
   citation:
     - morgana-green-witch
     - cunningham-herbs

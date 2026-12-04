@@ -13,14 +13,18 @@ hyssop:
   toxicity:
     notes:
       - avoid if pregnant
-      - essential oil can induce epileptic seizures
+      - essential oil may cause seizures
       - use essential oil only under professional supervision
       - essential oil restricted in some countries
   medicinal:
     parts used: flowering tops, essential oil
     key constituents:
-      - terpenes including marrubiin
-      - volatile oil with camphor, pinocamphone, and beta-pinene
+      - terpenes
+      - marrubiin
+      - volatile oil
+      - camphor
+      - pinocamphone
+      - beta-pinene
       - flavonoids
       - tannins
       - resin
@@ -31,14 +35,17 @@ hyssop:
       - carminative
       - antiseptic
       - respiratory support
-      - cough relief
-      - immune booster
+      - cough suppressant
+      - immune support
     uses:
-      - bronchitis with excess mucus
+      - bronchitis
       - respiratory infections
-      - recovery after infection
-      - asthma with mucus congestion
-      - indigestion, gas, bloating, and colic
+      - convalescence
+      - asthma
+      - indigestion
+      - gas
+      - bloating
+      - colic
   citation:
     - cunningham-herbs
     - chevallier-herbal-medicine

@@ -58,38 +58,47 @@ ginger:
     - well-being
   toxicity:
     notes:
-      - avoid above normal food use levels
+      - do not take internally above normal food amounts
       - avoid if pregnant
       - may cause gallstones
       - do not take medicinal doses with peptic ulcers
       - do not take essential oil internally except under professional supervision
-      - limit dose if pregnant or using anticoagulants
+      - limit dose if using anticoagulants
   medicinal:
     parts used: rhizome
     key constituents:
-      - volatile oil including zingiberene
-      - oleoresin including gingerol and shogaols
+      - volatile oil
+      - zingiberene
+      - oleoresin
+      - gingerol
+      - shogaols
     key actions:
       - anti-inflammatory
-      - circulatory stimulant
+      - supports circulation
       - antiemetic
       - antiviral
-      - digestive stimulant
-      - warming
       - digestive support
-      - anti-nausea
+      - warming
       - immune support
     uses:
-      - nausea and motion sickness
+      - nausea
+      - motion sickness
       - morning sickness
-      - indigestion, gas, and bloating
-      - colic and cramps
-      - gastrointestinal infections
-      - menstrual cramps
-      - migraine
-      - muscle pain and arthritis
-      - poor circulation and chilblains
-      - coughs, colds, and flu
+      - indigestion
+      - gas
+      - bloating
+      - colic
+      - cramps
+      - digestive infections
+      - period pain
+      - migraines
+      - muscle pain
+      - arthritis
+      - poor circulation
+      - chilblains
+      - coughs
+      - colds
+      - flu
       - fevers
       - cold sores
     preparations:

@@ -54,31 +54,32 @@ rue:
     humans: true
     pets: true
     notes:
-      - toxic if ingested; handling may cause skin irritation, so wearing gloves is recommended
+      - toxic if ingested
+      - wear gloves when handling
+      - fresh plant often causes dermatitis
       - avoid if pregnant
       - may cause kidney problems
       - avoid if using blood-thinning medications
       - may increase sensitivity to sunlight
-      - toxic in excess
-      - fresh plant often causes dermatitis
-      - wear gloves when handling
-      - may cause skin sensitivity to sunlight
   medicinal:
     parts used: aerial parts
     key constituents:
-      - volatile oil including 2-undecanone
-      - flavonoids including rutin
-      - furanocoumarins including bergapten
+      - volatile oil
+      - 2-undecanone
+      - flavonoids
+      - rutin
+      - furanocoumarins
+      - bergapten
       - furoquinoline alkaloids
     key actions:
       - promotes menstruation
       - uterine stimulant
     uses:
-      - delayed menstruation
-      - strained and tired eyes
+      - delayed periods
+      - eyestrain
       - colic
-      - intestinal worms
-      - vertigo
+      - intestinal parasites
+      - dizziness
     preparations:
       - infusion
   citation:

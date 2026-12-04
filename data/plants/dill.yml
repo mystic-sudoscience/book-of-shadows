@@ -56,12 +56,13 @@ dill:
     - willpower
   toxicity:
     notes:
-      - take essential oil internally only under professional supervision
+      - do not take essential oil internally except under professional supervision
   notes: null
   medicinal:
     parts used: seeds, leaves, essential oil
     key constituents:
-      - volatile oil, about half alpha-phellandrene
+      - volatile oil
+      - alpha-phellandrene
       - flavonoids
       - coumarins
       - xanthones
@@ -69,22 +70,26 @@ dill:
     key actions:
       - carminative
       - antispasmodic
-      - mild diuretic
+      - diuretic
       - increases breast milk
       - antioxidant
       - digestive support
-      - blood sugar regulation
-      - general wellness
+      - lowers blood sugar
+      - tonic
     uses:
-      - gas and indigestion
-      - intestinal cramps and colic
+      - gas
+      - indigestion
+      - abdominal cramps
+      - colic
       - infant colic
       - bad breath
-      - coughs, colds, and flu
+      - coughs
+      - colds
+      - flu
       - period pain
       - low breast milk
     preparations:
-      - gripe water
+      - infusion
   holidays:
     - walpurgis
   citation:

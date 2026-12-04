@@ -34,7 +34,7 @@ feverfew:
   toxicity:
     notes:
       - avoid if pregnant
-      - may disturb some part of the digestive system if used internally
+      - may upset digestion if taken internally
       - eating fresh leaves may cause mouth ulcers
       - do not take with blood-thinning drugs
       - may cause allergic reaction in rare cases
@@ -42,27 +42,30 @@ feverfew:
   medicinal:
     parts used: aerial parts, leaves
     key constituents:
-      - volatile oil including alpha-pinene
-      - sesquiterpene lactones including parthenolide
-      - sesquiterpenes including camphor
+      - volatile oil
+      - alpha-pinene
+      - sesquiterpene lactones
+      - parthenolide
+      - sesquiterpenes
+      - camphor
     key actions:
       - anti-inflammatory
       - analgesic
       - reduces fever
       - antirheumatic
-      - promotes menstrual flow
-      - traditionally associated with headache and fever support
-      - digestive support (folk use)
-      - menstrual cycle support (traditional use)
-      - anti-inflammatory (herbal tradition)
+      - promotes menstruation
+      - headache relief
+      - digestive support
+      - menstrual regulation
     uses:
-      - migraine prevention
+      - migraines
       - headaches
       - fevers
-      - arthritis and rheumatic pain
-      - inducing menstruation
+      - arthritis
+      - rheumatism
+      - delayed periods
     preparations:
-      - fresh leaves
+      - raw herb
       - tincture
       - capsules
       - tablets

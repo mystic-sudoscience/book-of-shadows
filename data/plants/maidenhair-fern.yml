@@ -15,24 +15,28 @@ maidenhair fern:
     pets: false
     notes:
       - avoid if pregnant
-      - do not take internally in high doses; find several sources that have appropriate doses of this herb
+      - do not take internally in high doses
   holidays:
     - mabon
   medicinal:
     parts used: aerial parts
     key constituents:
-      - flavonoids including rutin and isoquercitin
-      - terpenoids including adiantone
+      - flavonoids
+      - rutin
+      - isoquercitin
+      - terpenoids
+      - adiantone
       - tannin
       - proanthocyanidins
       - mucilage
     key actions:
       - expectorant
     uses:
-      - coughs and bronchitis
-      - sore throat
-      - chronic nasal congestion
-      - hair and scalp conditions
+      - coughs
+      - bronchitis
+      - sore throats
+      - nasal congestion
+      - scalp conditions
     preparations:
       - decoction
       - tincture

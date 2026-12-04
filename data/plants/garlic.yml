@@ -66,37 +66,45 @@ garlic:
   medicinal:
     parts used: bulb, cloves
     key constituents:
-      - volatile oil with alliin, alliinase, and allicin
+      - volatile oil
+      - alliin
+      - alliinase
+      - allicin
       - scordinins
       - selenium
-      - vitamins a, b, c, and e
+      - vitamin a
+      - vitamin b
+      - vitamin c
+      - vitamin e
     key actions:
-      - antibiotic
+      - antibacterial
       - expectorant
       - increases sweating
       - lowers blood pressure
-      - reduces blood clotting
-      - anti-diabetic
+      - thins the blood
+      - lowers blood sugar
       - expels worms
     uses:
       - chest infections
-      - colds and flu
-      - coughs and bronchitis
+      - colds
+      - flu
+      - coughs
+      - bronchitis
       - ear infections
       - tonsillitis
       - digestive infections
       - intestinal parasites
       - high cholesterol
       - high blood pressure
-      - high blood sugar
+      - insulin resistance
       - fungal infections
-      - acne and boils
+      - acne
+      - boils
       - cold sores
-      - urinary infections
+      - urinary tract infections
     preparations:
-      - pearls
-      - chopped cloves
       - capsules
+      - raw herb
       - tablets
       - syrup
   holidays:

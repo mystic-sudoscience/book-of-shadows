@@ -14,8 +14,9 @@ barberry:
     - purification
   medicinal:
     key actions:
-      - bitter tonic
+      - bitter
       - antimicrobial
-      - liver and bile support (traditional use)
+      - liver support
+      - increases bile flow
   citation:
     - riteofritual-apothecary

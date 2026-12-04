@@ -7,30 +7,37 @@ celandine:
     - cheerfulness
     - legal matters
   toxicity:
+    humans: true
     notes:
-      - poison
+      - toxic
       - use only under professional supervision
-      - can cause liver damage in rare cases
+      - may cause liver damage in rare cases
       - restricted in some countries
   medicinal:
     parts used: aerial parts, latex
     key constituents:
-      - isoquinoline alkaloids including allocryptopine, berberine, chelidonine, and sparteine
+      - isoquinoline alkaloids
+      - allocryptopine
+      - berberine
+      - chelidonine
+      - sparteine
     key actions:
-      - mild sedative
+      - sedative
       - antispasmodic
       - analgesic
-      - improves bile flow
+      - increases bile flow
     uses:
       - bronchitis
       - whooping cough
       - asthma
-      - jaundice and gallstones
-      - gallbladder pain
+      - jaundice
+      - gallstones
+      - gallbladder problems
       - eczema
-      - warts and ringworm
+      - warts
+      - ringworm
     preparations:
-      - latex
+      - sap
   citation:
     - cunningham-herbs
     - chevallier-herbal-medicine

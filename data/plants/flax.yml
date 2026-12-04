@@ -38,13 +38,13 @@ flax:
     - samhain
   toxicity:
     notes:
-      - use an adequate amount of liquid if seed is used internally
-      - do not use immature seeds
-      - which may be toxic
+      - take seeds with plenty of liquid
+      - do not use immature seeds, which may be toxic
   medicinal:
     parts used: seeds, oil
     key constituents:
-      - fixed oil, mostly alpha-linolenic acid
+      - fixed oil
+      - alpha-linolenic acid
       - protein
       - fiber
       - mucilage
@@ -54,21 +54,25 @@ flax:
       - demulcent
       - emollient
       - laxative
-      - phytoestrogenic
-      - cancer-fighting
+      - estrogenic
+      - anticancer
     uses:
-      - chronic constipation
-      - colitis and irritable bowel
+      - constipation
+      - colitis
+      - irritable bowel syndrome
       - hemorrhoids
-      - chronic coughs and bronchitis
-      - chronic cystitis
-      - boils and carbuncles
+      - coughs
+      - bronchitis
+      - cystitis
+      - boils
       - menopausal symptoms
-      - heart and circulatory health
+      - heart health
+      - poor circulation
     preparations:
       - oil
-      - cracked or ground seed
-      - flour
+      - raw herb
+      - powder
+      - food
   citation:
     - cunningham-herbs
     - morgana-green-witch

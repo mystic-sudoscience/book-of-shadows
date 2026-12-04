@@ -55,7 +55,11 @@ lemon balm:
   medicinal:
     parts used: aerial parts
     key constituents:
-      - volatile oil with citral, caryophyllene oxide, linalool, and citronellal
+      - volatile oil
+      - citral
+      - caryophyllene oxide
+      - linalool
+      - citronellal
       - flavonoids
       - triterpenes
       - polyphenols
@@ -66,21 +70,27 @@ lemon balm:
       - increases sweating
       - carminative
       - antiviral
-      - nerve tonic
-      - calming
-      - digestive aid
+      - nervine
+      - digestive support
       - anti-inflammatory
-      - mild sedative
+      - sedative
     uses:
-      - anxiety and mild depression
-      - restlessness and irritability
-      - nervous palpitations
-      - nervous headaches
-      - indigestion, nausea, and bloating
+      - anxiety
+      - depression
+      - restlessness
+      - irritability
+      - palpitations
+      - tension headaches
+      - indigestion
+      - nausea
+      - bloating
       - cold sores
-      - shingles and chicken pox
-      - cuts and insect stings
-      - fevers and flu
+      - shingles
+      - chicken pox
+      - cuts and scrapes
+      - stings
+      - fevers
+      - flu
       - overactive thyroid
     preparations:
       - essential oil

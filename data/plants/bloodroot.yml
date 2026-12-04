@@ -13,26 +13,27 @@ bloodroot:
     - release attachments
     - strength
   toxicity:
+    humans: true
     notes:
-      - poison
+      - toxic
+      - may cause nausea and vomiting except in very small doses
+      - use only under professional supervision
       - avoid if pregnant
-      - may cause nausea, vomiting
-      - take only under professional supervision
-      - induces vomiting except in very small doses
-      - toxic in excess
-      - avoid if pregnant or nursing
+      - avoid if nursing
       - avoid with glaucoma
   medicinal:
     parts used: rhizome
     key constituents:
-      - isoquinoline alkaloids including sanguinarine and berberine
+      - isoquinoline alkaloids
+      - sanguinarine
+      - berberine
     key actions:
       - expectorant
       - antispasmodic
       - antiseptic
       - local anesthetic
     uses:
-      - chronic bronchitis
+      - bronchitis
       - asthma
       - whooping cough
       - sore throats

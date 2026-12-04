@@ -69,31 +69,39 @@ peppermint:
     pets: true
     notes:
       - do not give to children under 5
-      - take essential oil internally only on professional advice
+      - do not take essential oil internally except under professional supervision
       - essential oil not suitable for children under 12
   medicinal:
     parts used: aerial parts, leaves, essential oil
     key constituents:
-      - volatile oil including menthol and menthone
-      - flavonoids including luteolin and menthoside
+      - volatile oil
+      - menthol
+      - menthone
+      - flavonoids
+      - luteolin
+      - menthoside
       - phenolic acids
       - triterpenes
     key actions:
       - antispasmodic
-      - stimulates sweating
+      - increases sweating
       - antimicrobial
       - analgesic
       - carminative
     uses:
-      - gas and bloating
+      - gas
+      - bloating
       - nausea
-      - colic and cramps
+      - colic
+      - cramps
       - irritable bowel syndrome
       - diarrhea
-      - digestive headaches and migraines
+      - digestive headaches
+      - migraines
       - respiratory infections
       - digestive infections
-      - irritated skin and eczema
+      - inflamed skin
+      - eczema
       - neuralgia
     preparations:
       - lotion

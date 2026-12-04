@@ -44,25 +44,27 @@ allspice:
     - success
   toxicity:
     notes:
-      - do not take essential oil internally without professional guidance
+      - do not take essential oil internally except under professional supervision
       - avoid as a medicine if pregnant
   medicinal:
     parts used: berries, leaves, essential oil
     key constituents:
-      - volatile oil, mostly eugenol
+      - volatile oil
+      - eugenol
       - lignins
       - terpenoids
     key actions:
-      - digestive stimulant
+      - digestive support
       - carminative
       - antiseptic
       - analgesic
       - estrogenic
       - anti-inflammatory
-      - anti-fungal
-      - nausea relief
+      - antifungal
+      - antiemetic
     uses:
-      - flatulence and indigestion
+      - gas
+      - indigestion
       - diarrhea
       - menopausal symptoms
       - high blood pressure

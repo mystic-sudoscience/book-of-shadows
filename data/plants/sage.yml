@@ -85,10 +85,10 @@ sage:
     pets: false
     notes:
       - avoid if pregnant
-      - do not abuse, internally; not for long-term use
+      - not for long-term internal use
       - do not take internally in high doses
-      - avoid medicinal doses if pregnant or nursing
-      - avoid medicinal doses if epileptic
+      - avoid medicinal doses if nursing
+      - avoid medicinal doses with epilepsy
   holidays:
     - mabon
     - samhain
@@ -100,33 +100,38 @@ sage:
       - essential oil
       - diterpenes
       - triterpenes
-      - phenolic compounds including rosmarinic acid
+      - phenolic compounds
+      - rosmarinic acid
       - tannins
     key actions:
       - antiseptic
       - astringent
-      - clears mucus
-      - nerve tonic
+      - decongestant
+      - nervine
       - estrogenic
-      - sore throat
-      - diabetes support
+      - lowers blood sugar
       - stimulates appetite
-      - memory support
+      - cognitive support
     uses:
-      - sore throats and throat infections
-      - mouth ulcers and sore gums
-      - irregular or scanty periods
-      - hot flashes and night sweats
+      - sore throats
+      - throat infections
+      - mouth ulcers
+      - gingivitis
+      - irregular periods
+      - delayed periods
+      - hot flashes
+      - night sweats
       - reducing breast milk when weaning
-      - poor digestion
-      - memory
-      - high blood fats
+      - weak digestion
+      - improve memory
+      - high cholesterol
       - diarrhea
-      - bites and stings
+      - insect bites
+      - stings
     preparations:
       - infusion
       - tincture
-      - fresh leaves
+      - raw herb
   citation:
     - morgana-green-witch
     - cunningham-herbs

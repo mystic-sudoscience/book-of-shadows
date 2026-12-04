@@ -4,7 +4,7 @@ joe-pye weed:
     - respect
   toxicity:
     notes:
-      - not recommended for internal use
+      - do not take internally
       - avoid if nursing
       - do not use on broken skin
   medicinal:
@@ -16,10 +16,13 @@ joe-pye weed:
     key actions:
       - diuretic
     uses:
-      - kidney and bladder stones
-      - cystitis and urethritis
-      - prostate enlargement
-      - rheumatism and gout
+      - kidney stones
+      - bladder stones
+      - cystitis
+      - urethritis
+      - enlarged prostate
+      - rheumatism
+      - gout
   citation:
     - cunningham-herbs
     - chevallier-herbal-medicine

@@ -17,12 +17,14 @@ knotweed:
       - expels worms
       - stops bleeding
     uses:
-      - diarrhea and dysentery
+      - diarrhea
+      - dysentery
       - hemorrhoids
-      - worms
-      - bleeding wounds and nosebleeds
-      - heavy menstrual flow
-      - lung complaints
+      - intestinal parasites
+      - cuts and scrapes
+      - nosebleeds
+      - heavy menstrual bleeding
+      - chest complaints
       - painful urination
   citation:
     - cunningham-herbs

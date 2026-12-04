@@ -17,32 +17,35 @@ damiana:
   medicinal:
     parts used: leaves
     key constituents:
-      - volatile oil including caryophyllene, thymol, and cadinene
+      - volatile oil
+      - caryophyllene
+      - thymol
+      - cadinene
       - flavonoids
-      - hydroquinones including arbutin
+      - hydroquinones
+      - arbutin
       - tannins
     key actions:
       - tonic
-      - nerve tonic
-      - aphrodisiac
-      - mild stimulant
-      - mild antidepressant
-      - mild laxative
-      - mild diuretic
-      - headache relief
       - nervine
-      - mild sedative
+      - aphrodisiac
+      - stimulant
       - antidepressant
-      - constipation relief
-      - mood support
+      - laxative
+      - diuretic
+      - headache relief
+      - sedative
     uses:
-      - mild to moderate depression
+      - depression
       - nervous exhaustion
-      - anxiety with depression
-      - impotence and premature ejaculation
-      - painful or delayed periods
+      - anxiety
+      - impotence
+      - premature ejaculation
+      - period pain
+      - delayed periods
       - menstrual headaches
-      - cystitis and urethritis
+      - cystitis
+      - urethritis
       - constipation
     preparations:
       - tincture

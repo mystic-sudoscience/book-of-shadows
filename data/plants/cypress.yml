@@ -66,11 +66,14 @@ cypress:
   toxicity:
     notes:
       - avoid if pregnant
-      - do not take essential oil internally without professional supervision
+      - do not take essential oil internally except under professional supervision
   medicinal:
     parts used: cones, branches, essential oil
     key constituents:
-      - volatile oil with pinene, camphene, and cedrol
+      - volatile oil
+      - pinene
+      - camphene
+      - cedrol
       - tannins
     key actions:
       - astringent
@@ -80,12 +83,15 @@ cypress:
       - varicose veins
       - hemorrhoids
       - excessive foot sweating
-      - whooping cough and spasmodic coughs
-      - colds, flu, and sore throats
-      - rheumatic aches
+      - whooping cough
+      - coughs
+      - colds
+      - flu
+      - sore throats
+      - rheumatism
     preparations:
       - lotion
-      - footbath of cones
+      - bath
   citation:
     - cunningham-herbs
     - kynes-correspondences

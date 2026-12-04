@@ -7,7 +7,9 @@ benzoin:
   medicinal:
     parts used: gum
     key constituents:
-      - cinnamic, benzoic, and sumaresinolic acid esters
+      - cinnamic acid esters
+      - benzoic acid esters
+      - sumaresinolic acid esters
       - benzoic acid
       - benzaldehyde
       - vanillin
@@ -17,14 +19,16 @@ benzoin:
       - expectorant
       - antispasmodic
     uses:
-      - wounds and ulcers
-      - cramping
-      - urinary tract infection
+      - cuts and scrapes
+      - skin ulcers
+      - cramps
+      - urinary tract infections
       - sore throats
-      - head and chest colds
-      - asthma and bronchitis
+      - colds
+      - asthma
+      - bronchitis
     preparations:
-      - steam inhalation
+      - inhalation
   citation:
     - cunningham-herbs
     - chevallier-herbal-medicine

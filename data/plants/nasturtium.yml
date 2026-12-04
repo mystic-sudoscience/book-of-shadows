@@ -19,19 +19,20 @@ nasturtium:
   medicinal:
     parts used: flowers, leaves, seeds
     key constituents:
-      - glucosinolates including glucotropaeolin
+      - glucosinolates
+      - glucotropaeolin
       - sulphur glycosides
       - flavonoids
       - spilantolic acid
       - iodide
     key actions:
-      - antibiotic
+      - antibacterial
       - expectorant
-      - purgative
     uses:
-      - bacterial infections
-      - nasal and bronchial congestion
-      - bacterial cystitis
+      - infections
+      - nasal congestion
+      - congestion
+      - cystitis
     preparations:
       - infusion
       - wash

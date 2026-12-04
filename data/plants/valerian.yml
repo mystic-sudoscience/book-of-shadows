@@ -57,34 +57,37 @@ valerian:
     humans: false
     pets: false
     notes:
-      - do now drive while after consuming valerian
-      - can cause drowsiness
+      - do not drive after taking
+      - may cause drowsiness
       - do not take with sleep-inducing drugs
   medicinal:
     parts used: root, rhizome
     key constituents:
-      - volatile oil including bornyl acetate and beta-caryophyllene
+      - volatile oil
+      - bornyl acetate
+      - beta-caryophyllene
       - iridoids called valepotriates
       - alkaloids
     key actions:
       - sedative
       - relaxant
-      - relieves muscle spasms
+      - antispasmodic
       - relieves anxiety
       - lowers blood pressure
       - nervine
-      - sleep support
     uses:
       - insomnia
-      - chronic anxiety
+      - anxiety
       - stress
       - nervous exhaustion
-      - palpitations and panic
-      - shoulder and neck tension
-      - colic and irritable bowel syndrome
+      - palpitations
+      - panic attacks
+      - muscle tension
+      - colic
+      - irritable bowel syndrome
       - period pain
       - premenstrual syndrome
-      - high blood pressure from stress
+      - high blood pressure
     preparations:
       - tablets
       - capsules

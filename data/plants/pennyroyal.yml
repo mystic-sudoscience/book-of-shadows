@@ -49,34 +49,37 @@ pennyroyal:
     notes:
       - wear gloves when handling
       - avoid if pregnant
-      - the oil is poisonous
-      - essential oil is highly toxic
-      - do not use essential oil
-      - avoid if menstrual periods are heavy
+      - essential oil is highly toxic; do not use it
+      - avoid with heavy menstrual bleeding
   medicinal:
     parts used: aerial parts
     key constituents:
-      - volatile oil with pulegone, isopulegone, and menthol
+      - volatile oil
+      - pulegone
+      - isopulegone
+      - menthol
       - bitters
       - tannins
     key actions:
-      - digestive tonic
+      - digestive support
       - carminative
       - uterine stimulant
       - promotes menstruation
-      - digestive aid
       - headache relief
-      - eases menstrual cramps
+      - antispasmodic
       - antimicrobial
     uses:
-      - flatulence and colic
-      - intestinal worms
-      - headaches and digestive headaches
-      - minor respiratory infections
-      - fever
-      - nausea with headache
-      - itchiness
-      - rheumatism and gout
+      - gas
+      - colic
+      - intestinal parasites
+      - headaches
+      - digestive headaches
+      - respiratory infections
+      - fevers
+      - nausea
+      - itchy skin
+      - rheumatism
+      - gout
     preparations:
       - infusion
   holidays:

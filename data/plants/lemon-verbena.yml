@@ -13,23 +13,27 @@ lemon verbena:
   medicinal:
     parts used: leaves
     key constituents:
-      - volatile oil with citral, cineole, limonene, and geraniol
+      - volatile oil
+      - citral
+      - cineole
+      - limonene
+      - geraniol
       - mucilage
       - tannins
       - flavonoids
     key actions:
-      - gentle sedative
+      - sedative
       - carminative
-      - nerve tonic
-      - digestive support
       - nervine
-      - mild sedative
+      - digestive support
       - anti-inflammatory
-      - mood support
+      - antidepressant
     uses:
-      - abdominal discomfort
-      - gas and bloating
-      - low spirits and depression
+      - abdominal pain
+      - gas
+      - bloating
+      - low mood
+      - depression
   citation:
     - cunningham-herbs
     - chevallier-herbal-medicine

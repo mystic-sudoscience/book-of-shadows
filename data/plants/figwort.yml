@@ -11,20 +11,26 @@ figwort:
   medicinal:
     parts used: aerial parts
     key constituents:
-      - iridoids including aucubin, harpagoside, and acetyl harpagide
+      - iridoids
+      - aucubin
+      - harpagoside
+      - acetyl harpagide
       - flavonoids
       - cardioactive glycosides
       - phenolic acids
     key actions:
       - detoxifying
-      - mild diuretic
-      - antiarthritic
+      - diuretic
+      - antirheumatic
     uses:
-      - eczema and psoriasis
-      - burns and wounds
-      - hemorrhoids and ulcers
-      - swellings
-      - worms
+      - eczema
+      - psoriasis
+      - burns
+      - cuts and scrapes
+      - hemorrhoids
+      - skin ulcers
+      - swelling
+      - intestinal parasites
     preparations:
       - infusion
   citation:

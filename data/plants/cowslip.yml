@@ -55,12 +55,15 @@ cowslip:
       - sedative
       - antispasmodic
       - anti-inflammatory
-      - mild diuretic
+      - diuretic
     uses:
-      - chronic coughs
-      - chronic bronchitis and mucus congestion
-      - overactivity and sleeplessness in children
-      - asthma and allergies
+      - coughs
+      - bronchitis
+      - congestion
+      - hyperactivity
+      - insomnia
+      - asthma
+      - allergies
       - rheumatism
   citation:
     - morgana-green-witch

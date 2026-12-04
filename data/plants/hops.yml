@@ -11,28 +11,34 @@ hops:
   toxicity:
     notes:
       - may cause depression
-      - do not take if suffering from depression
+      - do not take with depression
   medicinal:
     parts used: strobiles
     key constituents:
-      - bitter principles including lupulin, humulon, lupulon, and valerianic acid
-      - volatile oil including humulene
+      - bitter principles
+      - lupulin
+      - humulon
+      - lupulon
+      - valerianic acid
+      - volatile oil
+      - humulene
       - flavonoids
       - polyphenolic tannins
       - estrogenic substances
     key actions:
       - sedative
-      - soporific
       - antispasmodic
-      - aromatic bitter
+      - bitter
     uses:
       - insomnia
-      - irritability and restlessness
-      - stress and anxiety
+      - irritability
+      - restlessness
+      - stress
+      - anxiety
       - tension headaches
       - asthma
       - period pain
-      - poor digestion
+      - weak digestion
       - colic
     preparations:
       - sachet

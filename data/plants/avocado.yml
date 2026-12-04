@@ -12,33 +12,39 @@ avocado:
   medicinal:
     parts used: leaves, bark, fruit, rind, seed oil
     key constituents:
-      - volatile oil with methylchavicol and alpha-pinene
+      - volatile oil
+      - methylchavicol
+      - alpha-pinene
       - flavonoids
       - tannins
       - unsaturated fats
       - protein
       - sesquiterpenes
-      - vitamins a, b1, and b2
+      - vitamin a
+      - vitamin b1
+      - vitamin b2
     key actions:
       - astringent
       - carminative
-      - relieves coughs
-      - promotes menstrual flow
+      - cough suppressant
+      - promotes menstruation
       - emollient
-      - eliminates worms
+      - expels worms
     uses:
-      - diarrhea and dysentery
-      - bloating and gas
+      - diarrhea
+      - dysentery
+      - bloating
+      - gas
       - coughs
       - gout
-      - worms
-      - wounds
-      - dry or flaking skin
-      - hair growth
+      - intestinal parasites
+      - cuts and scrapes
+      - dry skin
+      - hair loss
       - high cholesterol
     preparations:
       - decoction
-      - mashed pulp
+      - raw herb
       - oil
   citation:
     - cunningham-herbs

@@ -42,12 +42,16 @@ pepper:
     - strength
   toxicity:
     notes:
-      - do not take essential oil internally without professional supervision
+      - do not take essential oil internally except under professional supervision
   medicinal:
     parts used: fruit, essential oil
     key constituents:
-      - volatile oil with beta-bisabolene, camphene, and beta-caryophyllene
-      - alkaloids, especially piperine
+      - volatile oil
+      - beta-bisabolene
+      - camphene
+      - beta-caryophyllene
+      - alkaloids
+      - piperine
       - proteins
       - minerals
     key actions:
@@ -58,20 +62,22 @@ pepper:
       - warming
       - anti-inflammatory
       - supports circulation
-      - improves breathing
-      - pain relief
-      - diaphoretic
+      - respiratory support
+      - analgesic
+      - increases sweating
       - expectorant
       - carminative
       - antispasmodic
       - antioxidant
       - antimicrobial
     uses:
-      - nausea and stomachache
-      - flatulence and bloating
+      - nausea
+      - abdominal pain
+      - gas
+      - bloating
       - constipation
-      - lack of appetite
-      - rheumatic pain
+      - poor appetite
+      - rheumatism
       - back pain
       - toothache
     preparations:

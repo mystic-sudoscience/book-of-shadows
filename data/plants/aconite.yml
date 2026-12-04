@@ -36,8 +36,8 @@ aconite:
     humans: true
     pets: true
     notes:
-      - avoid touching with bare skin; always wear gloves when handling
       - highly toxic
+      - wear gloves when handling
       - use only under professional supervision
       - restricted in some countries
   holidays:
@@ -45,15 +45,16 @@ aconite:
   medicinal:
     parts used: root
     key constituents:
-      - terpenoid alkaloids, principally aconitine
+      - terpenoid alkaloids
+      - aconitine
     key actions:
       - analgesic
       - sedative
     uses:
-      - pain from bruises applied to unbroken skin
+      - bruises
       - neuralgia
       - asthma
-      - heart weakness
+      - heart failure
   citation:
     - morgana-green-witch
     - chevallier-herbal-medicine

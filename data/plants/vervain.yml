@@ -87,34 +87,41 @@ vervain:
     humans: true
     pets: true
     notes:
-      - "humans: nontoxic in small amounts"
+      - nontoxic to humans in small amounts
       - avoid if pregnant
-      - can cause vomiting in excess
+      - may cause vomiting in excess
   holidays:
     - summer solstice
   medicinal:
     parts used: aerial parts
     key constituents:
-      - bitter iridoids including verbenin and verbenalin
+      - bitter iridoids
+      - verbenin
+      - verbenalin
       - volatile oil
       - alkaloids
-      - triterpenes including beta-sitosterol
+      - triterpenes
+      - beta-sitosterol
       - flavonoids
     key actions:
       - nervine
       - tonic
-      - mild bitter
-      - mild antidepressant
+      - bitter
+      - antidepressant
     uses:
-      - nervous tension and anxiety
+      - nervous tension
+      - anxiety
       - nervous exhaustion
-      - poor digestion
+      - weak digestion
       - convalescence
-      - headaches and menstrual migraines
+      - headaches
+      - menstrual headaches
       - premenstrual syndrome
       - insomnia
-      - jaundice and gallstones
-      - flu and fevers
+      - jaundice
+      - gallstones
+      - flu
+      - fevers
     preparations:
       - infusion
       - tincture

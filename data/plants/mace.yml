@@ -6,8 +6,7 @@ mace:
     - mental power
   toxicity:
     notes:
-      - do not take internally in high doses; find several sources that have appropriate doses of this herb
-      - not recommended for internal use
+      - do not take internally above normal food amounts
       - take essential oil internally only under professional supervision
       - toxic in excess
       - avoid if pregnant
@@ -19,7 +18,8 @@ mace:
       - stimulant
       - carminative
     uses:
-      - gas and bloating
+      - gas
+      - bloating
       - digestive problems
     preparations:
       - powder

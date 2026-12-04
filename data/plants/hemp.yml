@@ -9,16 +9,19 @@ hemp:
     - visions
   toxicity:
     notes:
-      - controlled substance in many places
-      - check local laws
+      - controlled substance in many places; check local laws
   medicinal:
     parts used: flowering tops of female plants, seeds
     key constituents:
-      - cannabinoids including thc
+      - cannabinoids
+      - thc
       - flavonoids
       - volatile oil
       - alkaloids
-      - seed oil with linoleic, alpha-linolenic, and gamma-linolenic acids
+      - seed oil
+      - linoleic acid
+      - alpha-linolenic acid
+      - gamma-linolenic acid
     key actions:
       - analgesic
       - sedative
@@ -27,16 +30,17 @@ hemp:
       - antispasmodic
       - lowers blood pressure
     uses:
-      - chronic pain
-      - nausea during chemotherapy
-      - muscle spasm in multiple sclerosis
+      - pain
+      - nausea
+      - muscle spasms
       - glaucoma
       - asthma
-      - menstrual pain
-      - arthritis and rheumatism
+      - period pain
+      - arthritis
+      - rheumatism
       - insomnia
-      - loss of appetite
-      - constipation in the elderly
+      - poor appetite
+      - constipation
   citation:
     - cunningham-herbs
     - chevallier-herbal-medicine

@@ -42,24 +42,28 @@ myrtle:
     - youth
   toxicity:
     notes:
-      - may disturb some part of the digestive system if used internally
-      - do not take essential oil internally except with professional advice
+      - may upset digestion if taken internally
+      - do not take essential oil internally except under professional supervision
   medicinal:
     parts used: leaves, essential oil
     key constituents:
       - tannins
       - flavonoids
-      - volatile oil with alpha-pinene, cineole, and myrtenol
+      - volatile oil
+      - alpha-pinene
+      - cineole
+      - myrtenol
     key actions:
       - astringent
       - tonic
       - antiseptic
-      - reduces mucus
+      - decongestant
     uses:
-      - wounds and ulcers
-      - digestive disorders
-      - urinary disorders
-      - bronchial and lung infections
+      - cuts and scrapes
+      - skin ulcers
+      - digestive problems
+      - urinary problems
+      - chest infections
     preparations:
       - infusion
       - essential oil

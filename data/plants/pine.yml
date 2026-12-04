@@ -93,7 +93,8 @@ pine:
   medicinal:
     parts used: leaves, branches, stems, seeds, essential oil
     key constituents:
-      - volatile oil, mainly alpha-pinene
+      - volatile oil
+      - alpha-pinene
       - resin
       - bitter principles
     key actions:
@@ -106,8 +107,10 @@ pine:
       - respiratory support
     uses:
       - chest infections
-      - asthma and bronchitis
-      - arthritic and rheumatic problems
+      - asthma
+      - bronchitis
+      - arthritis
+      - rheumatism
       - gas
   holidays:
     - beltane

@@ -111,24 +111,28 @@ rose:
     humans: false
     pets: false
     notes:
-      - do not take essential oil internally without professional supervision
+      - do not take essential oil internally except under professional supervision
   medicinal:
     parts used: flowers, essential oil
     key constituents:
-      - volatile oil with geraniol, nerol, citronellol, and geranic acid
+      - volatile oil
+      - geraniol
+      - nerol
+      - citronellol
+      - geranic acid
     key actions:
-      - mildly sedative
+      - sedative
       - antidepressant
       - anti-inflammatory
       - astringent
       - antioxidant
-      - promotes relaxation
+      - relaxant
     uses:
       - depression
       - high cholesterol
-      - inflamed and sore eyes
+      - sore eyes
     preparations:
-      - rosewater
+      - hydrosol
       - essential oil
   holidays:
     - ostara

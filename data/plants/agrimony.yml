@@ -31,24 +31,28 @@ agrimony:
     key constituents:
       - tannins
       - coumarins
-      - flavonoids including luteolin
+      - flavonoids
+      - luteolin
       - polysaccharides
     key actions:
       - astringent
-      - mild bitter
+      - bitter
       - stops bleeding
       - anti-inflammatory
-      - calming
-      - supports digestive and nervous system
+      - relaxant
+      - digestive support
+      - nervine
     uses:
-      - wounds
+      - cuts and scrapes
       - diarrhea
       - weak digestion
       - cystitis
       - urinary incontinence
       - kidney stones
-      - sore throats and hoarseness
-      - rheumatism and osteoarthritis
+      - sore throats
+      - hoarseness
+      - rheumatism
+      - osteoarthritis
   citation:
     - morgana-green-witch
     - kynes-correspondences

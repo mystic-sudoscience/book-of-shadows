@@ -76,7 +76,6 @@ angelica:
       - may cause skin sensitivity
       - avoid if pregnant
       - may increase sensitivity to sunlight
-      - avoid as a medicine if pregnant
       - do not confuse with chinese angelica
   holidays:
     - beltane
@@ -86,26 +85,30 @@ angelica:
   medicinal:
     parts used: root, leaves, stems, seeds
     key constituents:
-      - volatile oil, mainly beta-phellandrene
+      - volatile oil
+      - beta-phellandrene
       - lactones
       - coumarins
     key actions:
-      - warming tonic
+      - warming
       - carminative
-      - circulatory stimulant
+      - supports circulation
       - expectorant
       - anti-inflammatory
-      - indigestion
-      - liver tonic
-      - reduce headaches and fevers
-      - improve circulation
-      - increase energy
+      - digestive support
+      - liver support
+      - headache relief
+      - reduces fever
+      - energizing
     uses:
-      - indigestion, gas, and colic
-      - stomach spasm
+      - indigestion
+      - gas
+      - colic
+      - abdominal cramps
       - poor circulation
       - buerger's disease
-      - bronchitis and chest conditions
+      - bronchitis
+      - chest complaints
   citation:
     - morgana-green-witch
     - cunningham-herbs

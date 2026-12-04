@@ -17,10 +17,12 @@ thistle, blessed:
     - also known as holy thistle.
   medicinal:
     key actions:
-      - supports colds and coughs
-      - reduces fevers
+      - cough suppressant
+      - reduces fever
       - antibacterial
-      - supports breast milk flow
+      - increases breast milk
+    uses:
+      - colds
   holidays:
     - yule
   citation:

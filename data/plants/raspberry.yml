@@ -37,30 +37,33 @@ raspberry:
     - release attachments
   toxicity:
     humans: false
-    pets: true
+    pets: false
     notes:
-      - "pets: berries are not toxic; those who are pregnant or breastfeeding should not ingest raspberry leaves"
-      - do not take medicinally in early pregnancy
+      - do not take leaves if pregnant
+      - do not take leaves if nursing
   medicinal:
     parts used: leaves, fruit
     key constituents:
-      - polyphenols, especially anthocyanins
+      - polyphenols
+      - anthocyanins
       - pectin
-      - fruit sugars and acids
+      - fruit sugars
+      - fruit acids
     key actions:
       - astringent
       - uterine tonic
       - antioxidant
       - anti-inflammatory
-      - relieves menstrual cramping
-      - supports reproductive health
+      - antispasmodic
+      - menstrual regulation
     uses:
       - preparing for childbirth
       - diarrhea
       - conjunctivitis
-      - mouth problems
-      - ulcers and wounds
-      - excessive vaginal discharge
+      - mouth infections
+      - skin ulcers
+      - cuts and scrapes
+      - vaginal discharge
     preparations:
       - decoction
       - eyewash

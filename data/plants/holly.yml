@@ -56,7 +56,7 @@ holly:
     humans: true
     pets: true
     notes:
-      - may cause nausea, vomiting
+      - may cause nausea and vomiting
   holidays:
     - lughnasadh
   citation:

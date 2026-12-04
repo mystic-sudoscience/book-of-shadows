@@ -16,10 +16,12 @@ eryngo:
     key actions:
       - diuretic
     uses:
-      - cystitis and urethritis
+      - cystitis
+      - urethritis
       - kidney stones
-      - enlarged or inflamed prostate
-      - chest problems
+      - enlarged prostate
+      - prostatitis
+      - chest complaints
   citation:
     - cunningham-herbs
     - chevallier-herbal-medicine

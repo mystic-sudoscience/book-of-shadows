@@ -43,7 +43,10 @@ coriander:
   medicinal:
     parts used: seeds, leaves, essential oil
     key constituents:
-      - volatile oil, mainly delta-linalool with alpha-pinene and terpinene
+      - volatile oil
+      - delta-linalool
+      - alpha-pinene
+      - terpinene
       - flavonoids
       - coumarins
       - phthalides
@@ -53,16 +56,19 @@ coriander:
       - antispasmodic
       - expectorant
     uses:
-      - flatulence and bloating
-      - gut cramps
+      - gas
+      - bloating
+      - abdominal cramps
       - nervous tension
       - bad breath
-      - coughs and bronchitis
-      - anxiety and sleep
-      - rheumatic pain
+      - coughs
+      - bronchitis
+      - anxiety
+      - insomnia
+      - rheumatism
     preparations:
       - infusion
-      - ground seed
+      - powder
   citation:
     - cunningham-herbs
     - kynes-correspondences

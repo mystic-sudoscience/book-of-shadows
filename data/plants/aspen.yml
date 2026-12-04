@@ -50,7 +50,9 @@ aspen:
   medicinal:
     parts used: bark
     key constituents:
-      - phenolic glycosides including salicin and populin
+      - phenolic glycosides
+      - salicin
+      - populin
       - tannins
     key actions:
       - anti-inflammatory
@@ -60,9 +62,11 @@ aspen:
       - antiseptic
       - tonic
     uses:
-      - arthritic and rheumatic pain
-      - fever
-      - anorexia and debility
+      - arthritis
+      - rheumatism
+      - fevers
+      - anorexia
+      - debility
       - diarrhea
       - irritable bowel syndrome
       - urinary tract infections

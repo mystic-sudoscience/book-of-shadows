@@ -42,10 +42,12 @@ cherry:
   medicinal:
     parts used: stems, fruit
     key constituents:
-      - phenols including salicylic acid
+      - phenols
+      - salicylic acid
       - tannins
       - anthocyanins
-      - flavonoids including quercetin
+      - flavonoids
+      - quercetin
       - carotenoids
       - vitamin c
       - melatonin
@@ -53,12 +55,13 @@ cherry:
       - diuretic
       - astringent
       - anti-inflammatory
-      - mild laxative
+      - laxative
     uses:
-      - cystitis and nephritis
+      - cystitis
+      - nephritis
       - urinary retention
       - gout
-      - arthritic problems
+      - arthritis
     preparations:
       - juice
   citation:

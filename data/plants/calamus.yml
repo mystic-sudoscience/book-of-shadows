@@ -13,35 +13,35 @@ calamus:
   toxicity:
     humans: true
     notes:
-      - poison
-      - several plants are sold under the name of calamus and two of those are very dangerous to take internally, so we must recommend not using calamus internally
-      - take only under professional supervision
-      - do not take for more than 1 month
+      - toxic, and several plants sold as calamus are very dangerous; do not take internally
       - restricted in some countries
   medicinal:
     parts used: rhizome
     key constituents:
-      - volatile oil with sesquiterpenes or asarone depending on variety
+      - volatile oil
+      - sesquiterpenes
+      - asarone
       - saponins
       - bitter principle acorin
       - mucilage
     key actions:
       - carminative
-      - relieves muscle spasm
+      - antispasmodic
       - antioxidant
       - anti-inflammatory
       - tonic
-      - stomach problems
-      - ulcers
-      - inflammation of the stomach lining
+      - digestive support
+      - antiulcer
     uses:
-      - poor digestion
-      - bloating and gas
+      - weak digestion
+      - bloating
+      - gas
       - colic
-      - stomach cramps
-      - headaches from weak digestion
-      - low appetite
+      - abdominal cramps
+      - digestive headaches
+      - poor appetite
       - nervous system tonic
+      - gastritis
     preparations:
       - decoction
       - tincture

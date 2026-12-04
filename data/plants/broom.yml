@@ -45,8 +45,8 @@ broom:
     humans: true
     pets: true
     notes:
-      - safe to handle but should not be ingested or applied to the skin
-      - take internally only under professional supervision
+      - safe to handle
+      - do not take internally or apply to the skin except under professional supervision
       - avoid if pregnant
       - do not take with high blood pressure
       - restricted in some countries
@@ -57,19 +57,24 @@ broom:
   medicinal:
     parts used: flowering tops
     key constituents:
-      - quinolizidine alkaloids including sparteine and lupanine
-      - phenethylamines including tyramine
-      - isoflavones including genistein
+      - quinolizidine alkaloids
+      - sparteine
+      - lupanine
+      - phenethylamines
+      - tyramine
+      - isoflavones
+      - genistein
       - flavonoids
       - volatile oil
-      - caffeic and p-coumaric acids
+      - caffeic acid
+      - p-coumaric acid
       - tannins
     key actions:
       - regulates heart rhythm
       - diuretic
       - uterine stimulant
     uses:
-      - fast or irregular heartbeat
+      - irregular heartbeat
       - fluid retention
       - blood loss after childbirth
   citation:

@@ -54,30 +54,40 @@ fennel:
   medicinal:
     parts used: seeds, essential oil
     key constituents:
-      - volatile oil mostly anethole with fenchone and methylchavicol
+      - volatile oil
+      - anethole
+      - fenchone
+      - methylchavicol
       - flavonoids
-      - coumarins including bergapten
+      - coumarins
+      - bergapten
       - sterols
     key actions:
       - carminative
       - antispasmodic
       - diuretic
       - anti-inflammatory
-      - mild expectorant
+      - expectorant
       - estrogenic
       - increases breast milk
     uses:
-      - bloating and gas
-      - stomach pain and spasm
-      - acidity and indigestion
+      - bloating
+      - gas
+      - abdominal pain
+      - abdominal cramps
+      - heartburn
+      - indigestion
       - poor appetite
       - kidney stones
       - cystitis
       - sore throats
-      - infant colic and teething
+      - infant colic
+      - teething
       - low breast milk
-      - sore eyes and conjunctivitis
-      - morning sickness and nausea
+      - sore eyes
+      - conjunctivitis
+      - morning sickness
+      - nausea
       - menopausal symptoms
     preparations:
       - infusion

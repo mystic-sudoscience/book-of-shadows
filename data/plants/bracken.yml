@@ -14,7 +14,7 @@ bracken:
     humans: true
     pets: true
     notes:
-      - not recommended for internal use
+      - do not take internally
   citation:
     - morgana-green-witch
     - cunningham-herbs

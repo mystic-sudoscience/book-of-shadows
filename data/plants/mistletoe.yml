@@ -83,9 +83,8 @@ mistletoe:
     pets: true
     notes:
       - wear gloves when handling
-      - highly toxic
-      - especially the berries
-      - take only under professional supervision
+      - highly toxic, especially the berries
+      - use only under professional supervision
   notes:
     - also known as all-heal.
   holidays:
@@ -105,7 +104,7 @@ mistletoe:
     key actions:
       - lowers blood pressure
       - sedative
-      - immune stimulant
+      - immune support
       - anti-inflammatory
       - antioxidant
       - antibacterial
@@ -118,7 +117,7 @@ mistletoe:
       - poor concentration
       - tinnitus
       - epilepsy
-      - hyperactivity in children
+      - hyperactivity
   citation:
     - morgana-green-witch
     - kynes-correspondences

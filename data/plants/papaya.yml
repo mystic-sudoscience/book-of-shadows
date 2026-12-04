@@ -16,28 +16,31 @@ papaya:
   medicinal:
     parts used: fruit, latex, leaves, flowers, seeds
     key constituents:
-      - proteolytic enzymes papain and chymopapain
+      - proteolytic enzymes
+      - papain
+      - chymopapain
       - alkaloid carpaine
     key actions:
-      - digestive
-      - mild laxative
+      - digestive support
+      - laxative
       - expels worms
-      - supports digestion
       - anti-inflammatory
       - antioxidant
-      - liver health
-      - blood sugar regulation
+      - liver support
+      - lowers blood sugar
     uses:
-      - poor digestion
-      - wounds and ulcers
-      - boils and warts
-      - worms
-      - inducing menstruation
-      - persistent diarrhea in children
+      - weak digestion
+      - cuts and scrapes
+      - skin ulcers
+      - boils
+      - warts
+      - intestinal parasites
+      - delayed periods
+      - diarrhea
     preparations:
-      - latex
-      - infusion of flowers
-      - decoction of ripe fruit
+      - sap
+      - infusion
+      - decoction
   citation:
     - cunningham-herbs
     - chevallier-herbal-medicine

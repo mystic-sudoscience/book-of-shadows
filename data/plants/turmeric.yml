@@ -3,31 +3,39 @@ turmeric:
     - purification
   toxicity:
     notes:
-      - take on professional advice if using blood-thinning medication or if gallstones are present
-      - occasionally causes skin rashes
+      - take on professional advice if using blood-thinning medication
+      - take on professional advice with gallstones
+      - may cause skin rashes
   medicinal:
     parts used: rhizome
     key constituents:
       - curcumin
-      - volatile oil including zingiberene and turmerone
+      - volatile oil
+      - zingiberene
+      - turmerone
       - bitter principles
       - resin
     key actions:
       - anti-inflammatory
       - lowers cholesterol
       - antimicrobial
-      - anti-platelet
+      - thins the blood
     uses:
-      - gastritis and acidity
-      - nausea and motion sickness
-      - jaundice and liver support
+      - gastritis
+      - heartburn
+      - nausea
+      - motion sickness
+      - jaundice
+      - liver support
       - arthritis
       - asthma
       - eczema
       - psoriasis
-      - athlete's foot and fungal infections
+      - athlete's foot
+      - fungal infections
       - high cholesterol
-      - reducing risk of stroke and heart attack
+      - reducing risk of stroke
+      - reducing risk of heart attack
     preparations:
       - decoction
       - powder

@@ -5,15 +5,19 @@ cinchona:
   toxicity:
     humans: true
     notes:
-      - take only under professional supervision
+      - use only under professional supervision
       - avoid if pregnant
       - excessive use can cause cinchonism
       - restricted in some countries
   medicinal:
     parts used: bark
     key constituents:
-      - alkaloids including quinine, quinidine, and cinchonamine
-      - bitter triterpenic glycosides including quinovin
+      - alkaloids
+      - quinine
+      - quinidine
+      - cinchonamine
+      - bitter triterpenic glycosides
+      - quinovin
       - tannins
       - quinic acid
     key actions:
@@ -21,7 +25,7 @@ cinchona:
       - reduces fever
       - antimalarial
       - tonic
-      - stimulates the appetite
+      - stimulates appetite
       - antispasmodic
       - astringent
       - antibacterial
@@ -29,7 +33,7 @@ cinchona:
       - malaria
       - fevers
       - weak digestion
-      - low appetite
+      - poor appetite
       - sore throats
       - cramps
       - arthritis

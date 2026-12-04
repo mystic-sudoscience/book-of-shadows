@@ -79,8 +79,8 @@ ash:
       - laxative
       - diuretic
     uses:
-      - fever
-      - mild constipation
+      - fevers
+      - constipation
   holidays:
     - beltane
     - ostara

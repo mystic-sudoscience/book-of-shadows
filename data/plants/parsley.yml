@@ -26,11 +26,16 @@ parsley:
   medicinal:
     parts used: leaves, root, seeds
     key constituents:
-      - volatile oil including myristicin and apiole
+      - volatile oil
+      - myristicin
+      - apiole
       - flavonoids
       - phthalides
-      - coumarins including bergapten
-      - vitamins a, c, and e
+      - coumarins
+      - bergapten
+      - vitamin a
+      - vitamin c
+      - vitamin e
       - iron
     key actions:
       - diuretic
@@ -40,16 +45,17 @@ parsley:
       - promotes menstruation
       - antigalactagogue
       - nutritive
-      - supports fluid regulation
       - lowers blood pressure
-      - supports digestion
+      - digestive support
     uses:
       - nutritional supplement
-      - gout, rheumatism, and arthritis
-      - flatulence
+      - gout
+      - rheumatism
+      - arthritis
+      - gas
       - cystitis
       - delayed periods
-      - menstrual pain
+      - period pain
   citation:
     - morgana-green-witch
     - cunningham-herbs

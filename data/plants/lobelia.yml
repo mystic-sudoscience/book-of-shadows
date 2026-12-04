@@ -14,36 +14,36 @@ lobelia:
   toxicity:
     humans: true
     notes:
-      - poison
+      - toxic
       - avoid if pregnant
-      - do not take internally in high doses; find several sources that have appropriate doses of this herb
-      - take only when prescribed by a medical herbalist or doctor
+      - do not take internally in high doses
+      - use only under professional supervision
       - do not eat the fresh plant
-      - excessive ingestion can be fatal
+      - may be fatal in excess
       - restricted in some countries
   notes:
     - also known as indian tobacco, pukeweed, gagroot.
   medicinal:
     parts used: aerial parts
     key constituents:
-      - piperidine alkaloids, principally lobeline
+      - piperidine alkaloids
+      - lobeline
       - carboxylic acids
     key actions:
       - respiratory stimulant
       - antispasmodic
       - expectorant
-      - induces vomiting
+      - emetic
       - increases sweating
-      - traditionally used to support respiratory conditions such as asthma
-      - bronchitis
-      - pneumonia
-      - and cough
+      - respiratory support
     uses:
-      - bronchial asthma
-      - chronic bronchitis
+      - asthma
+      - bronchitis
       - sprains
-      - back problems from muscle tension
+      - back pain
       - quitting smoking
+      - chest infections
+      - coughs
     preparations:
       - infusion
       - tincture

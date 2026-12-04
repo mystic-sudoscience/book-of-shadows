@@ -42,24 +42,27 @@ hibiscus:
   medicinal:
     parts used: calyx, flowers, leaves
     key constituents:
-      - flavonoids including anthocyanins
+      - flavonoids
+      - anthocyanins
     key actions:
       - cooling
-      - mildly sedative
+      - sedative
       - demulcent
       - lowers cholesterol
       - lowers blood pressure
       - antioxidant
-      - supports cardiovascular health
+      - cardiotonic
     uses:
-      - hot and feverish conditions
-      - colds and coughs
-      - chest problems
-      - poor appetite and digestion
+      - fevers
+      - colds
+      - coughs
+      - chest complaints
+      - poor appetite
+      - weak digestion
       - high cholesterol
       - high blood pressure
     preparations:
-      - tea
+      - infusion
   citation:
     - cunningham-herbs
     - kynes-correspondences

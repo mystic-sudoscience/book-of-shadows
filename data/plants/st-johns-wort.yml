@@ -68,11 +68,10 @@ st. john's wort:
     humans: true
     pets: true
     notes:
-      - toxic if ingested in large amounts
+      - toxic in large amounts
       - wear gloves when handling
-      - drug interactions are possible
-      - can cause sensitivity to sunlight
-      - may interact with prescribed medicines including blood thinners
+      - may increase sensitivity to sunlight
+      - may interact with prescribed medicines, including blood thinners
       - do not combine with other antidepressants
       - restricted in some countries
   holidays:
@@ -81,29 +80,37 @@ st. john's wort:
   medicinal:
     parts used: flowering tops
     key constituents:
-      - phloroglucinols including hyperforin
-      - polycyclic diones including hypericin
+      - phloroglucinols
+      - hyperforin
+      - polycyclic diones
+      - hypericin
       - flavonoids
     key actions:
       - antidepressant
-      - anxiolytic
+      - relieves anxiety
       - antiviral
       - wound healer
       - anti-inflammatory
-      - sleep support
-      - menopause relief
+      - sedative
+      - menopause support
       - headache relief
     uses:
-      - mild to moderate depression
+      - depression
       - nervous exhaustion
-      - anxiety and tension
+      - anxiety
+      - nervous tension
       - seasonal affective disorder
-      - low mood during menopause
-      - minor wounds and burns
-      - neuralgia, shingles, and sciatica
-      - cold sores and chicken pox
+      - menopausal symptoms
+      - cuts and scrapes
+      - burns
+      - neuralgia
+      - shingles
+      - sciatica
+      - cold sores
+      - chicken pox
       - back pain
-      - stiff joints and aching muscles
+      - joint pain
+      - muscle pain
     preparations:
       - infused oil
       - cream

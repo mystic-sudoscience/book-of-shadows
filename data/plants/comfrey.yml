@@ -49,9 +49,8 @@ comfrey:
     - wealth
   toxicity:
     notes:
-      - not recommended for internal use
+      - do not take internally except under professional supervision
       - do not use on dirty wounds
-      - take internally only under professional supervision
       - avoid if pregnant
       - avoid if nursing
       - restricted in some countries
@@ -64,7 +63,8 @@ comfrey:
       - allantoin
       - mucilage
       - triterpenoids
-      - phenolic acids including rosmarinic acid
+      - phenolic acids
+      - rosmarinic acid
       - asparagine
       - pyrrolizidine alkaloids
       - tannins
@@ -72,21 +72,21 @@ comfrey:
       - demulcent
       - astringent
       - anti-inflammatory
-      - heals wounds and bones
-      - reduces inflammation
-      - supports bone and tissue repair
-      - wound support
-      - soothes bruises and sprains
+      - wound healer
+      - tissue repair
+      - soothes bruises
+      - soothes sprains
     uses:
       - sprains
       - bruises
       - fractures
-      - wounds and abrasions
-      - stiff and aching joints
-      - acne and boils
+      - cuts and scrapes
+      - joint pain
+      - acne
+      - boils
       - inflamed skin
       - insect bites
-      - fungal skin infections
+      - fungal infections
     preparations:
       - infused oil
       - tincture

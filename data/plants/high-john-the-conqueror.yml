@@ -60,8 +60,9 @@ high john the conqueror:
     - love
     - power
   toxicity:
+    humans: true
     notes:
-      - poison
+      - toxic
   citation:
     - cunningham-herbs
     - kynes-correspondences

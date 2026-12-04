@@ -30,18 +30,22 @@ cumin:
   medicinal:
     parts used: seeds
     key constituents:
-      - volatile oil with aldehydes, pinene, and alpha-terpineol
+      - volatile oil
+      - aldehydes
+      - pinene
+      - alpha-terpineol
       - flavonoids
     key actions:
       - carminative
-      - digestive stimulant
+      - digestive support
       - increases breast milk
     uses:
-      - flatulence and bloating
-      - abdominal distension
+      - gas
+      - bloating
       - insomnia
-      - colds and fevers
-      - scorpion stings
+      - colds
+      - fevers
+      - stings
       - low breast milk
   citation:
     - cunningham-herbs

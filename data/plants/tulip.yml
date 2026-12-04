@@ -13,6 +13,6 @@ tulip:
     humans: true
     pets: true
     notes:
-      - bulbs toxic to humans, whereas flowers are nontoxic
+      - bulbs are toxic to humans; flowers are nontoxic
   citation:
     - morgana-green-witch

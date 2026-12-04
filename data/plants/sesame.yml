@@ -7,25 +7,30 @@ sesame:
   medicinal:
     parts used: seeds, seed oil, root
     key constituents:
-      - fixed oil, mainly polyunsaturated fats
+      - fixed oil
+      - polyunsaturated fats
       - protein
-      - lignans including sesamin and sesamolin
-      - vitamins b3 and e
+      - lignans
+      - sesamin
+      - sesamolin
+      - vitamin b3
+      - vitamin e
       - minerals
     key actions:
       - nutritive
-      - lubricating laxative
+      - laxative
       - increases breast milk
       - lowers cholesterol
     uses:
-      - dizziness and tinnitus
-      - blurred vision from anemia
-      - dry constipation
+      - dizziness
+      - tinnitus
+      - anemia
+      - constipation
       - low breast milk
       - high cholesterol
       - athlete's foot
     preparations:
-      - seed oil
+      - oil
   citation:
     - cunningham-herbs
     - chevallier-herbal-medicine

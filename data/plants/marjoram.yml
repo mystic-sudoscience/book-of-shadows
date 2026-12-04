@@ -73,9 +73,14 @@ marjoram:
   medicinal:
     parts used: aerial parts, essential oil
     key constituents:
-      - volatile oil with sabinene hydrate, sabinene, linalool, and carvacrol
+      - volatile oil
+      - sabinene hydrate
+      - sabinene
+      - linalool
+      - carvacrol
       - flavonoids
-      - caffeic and rosmarinic acid
+      - caffeic acid
+      - rosmarinic acid
       - triterpenoids
     key actions:
       - stimulant
@@ -87,7 +92,8 @@ marjoram:
       - digestive support
       - respiratory support
     uses:
-      - flatulence and colic
+      - gas
+      - colic
       - respiratory problems
       - anxiety
       - headaches

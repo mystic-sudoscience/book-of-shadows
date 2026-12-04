@@ -52,8 +52,8 @@ ginseng:
     - wishes
   toxicity:
     notes:
-      - do not exceed dose
-      - can cause insomnia and high blood pressure
+      - do not exceed recommended dose
+      - may cause insomnia and high blood pressure
       - take on professional advice if using blood-thinning medication
       - healthy young adults should not take for more than 6 weeks
       - avoid caffeine while taking
@@ -69,16 +69,18 @@ ginseng:
       - adaptogen
       - tonic
     uses:
-      - stress and fatigue
+      - stress
+      - fatigue
       - nervous exhaustion
-      - poor sleep
-      - maintaining vitality in old age
-      - impotence and erectile dysfunction
-      - menopausal hot flashes and low mood
+      - insomnia
+      - vitality
+      - impotence
+      - hot flashes
+      - low mood
       - immune support
     preparations:
       - capsules
-      - soup
+      - food
       - tablets
   holidays:
     - lughnasadh

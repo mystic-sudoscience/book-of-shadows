@@ -54,9 +54,8 @@ saffron:
     humans: false
     pets: true
     notes:
-      - do not take internally in high doses; find several sources that have appropriate doses of this herb
+      - do not take internally in high doses
       - avoid if pregnant
-      - avoid as a medicine if pregnant
       - toxic in excess
   holidays:
     - summer solstice
@@ -64,26 +63,28 @@ saffron:
     parts used: stigma
     key constituents:
       - crocins
-      - volatile oil including safranal
+      - volatile oil
+      - safranal
       - bitter substances
     key actions:
       - neuroprotective
       - antidepressant
       - antispasmodic
       - aphrodisiac
-      - stomach tonic
+      - digestive support
     uses:
-      - low mood and depression
+      - low mood
+      - depression
       - shock
-      - period cramps
+      - period pain
       - premenstrual syndrome
-      - sexual dysfunction
+      - impotence
       - macular degeneration
-      - memory and cognitive function
-      - stomach weakness
-      - skin disorders
+      - improve memory
+      - weak digestion
+      - skin conditions
     preparations:
-      - dried stigma
+      - raw herb
       - capsules
   citation:
     - morgana-green-witch

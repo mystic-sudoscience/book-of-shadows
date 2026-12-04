@@ -15,11 +15,13 @@ lemongrass:
     - remove obstacles
   toxicity:
     notes:
-      - do not take essential oil internally without professional supervision
+      - do not take essential oil internally except under professional supervision
   medicinal:
     parts used: leaves, essential oil
     key constituents:
-      - volatile oil with citral and citronellal
+      - volatile oil
+      - citral
+      - citronellal
     key actions:
       - antispasmodic
       - carminative
@@ -32,14 +34,16 @@ lemongrass:
       - nervine
     uses:
       - digestive problems
-      - cramping pains and flatulence
-      - fevers with congestion
-      - pain and arthritis
+      - cramps
+      - gas
+      - fevers
+      - pain
+      - arthritis
       - ringworm
     preparations:
-      - tea
+      - infusion
       - poultice
-      - paste of leaves
+      - paste
   citation:
     - cunningham-herbs
     - chevallier-herbal-medicine

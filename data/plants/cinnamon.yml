@@ -71,43 +71,45 @@ cinnamon:
     - lust
   toxicity:
     notes:
-      - do not abuse internally
+      - do not take internally in high doses
       - may cause allergic reaction in rare cases
       - excessive doses may cause low blood sugar
       - do not take essential oil internally
-      - avoid heavy consumption if pregnant
+      - avoid large amounts if pregnant
   medicinal:
     parts used: inner bark, essential oil
     key constituents:
-      - volatile oil with cinnamaldehyde and eugenol
-      - phenolics including procyanidins
+      - volatile oil
+      - cinnamaldehyde
+      - eugenol
+      - phenolics
+      - procyanidins
       - coumarins
       - mucilage
     key actions:
-      - warming stimulant
+      - stimulant
       - carminative
-      - antidiabetic
+      - lowers blood sugar
       - antimicrobial
       - antifungal
       - digestive support
-      - warming circulation
-      - gas and bloating relief
-      - nausea support
-      - motion sickness
-      - upset stomach
-      - gas and bloating
-      - digestion
+      - supports circulation
+      - antiemetic
     uses:
-      - colds and flu
+      - colds
+      - flu
       - poor circulation
       - oral thrush
       - convalescence
-      - period cramps
+      - period pain
       - polycystic ovary syndrome
       - insulin resistance
-      - nausea and indigestion
-      - flatulence
-      - colic and diarrhea
+      - nausea
+      - indigestion
+      - gas
+      - colic
+      - diarrhea
+      - motion sickness
     preparations:
       - infusion
       - tincture

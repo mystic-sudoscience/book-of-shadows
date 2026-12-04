@@ -5,25 +5,30 @@ yerba mate:
     - lust
   toxicity:
     notes:
-      - do not abuse, internally; not for long-term use
-      - do not take internally in high doses; find several sources that have appropriate doses of this herb
+      - not for long-term internal use
+      - do not take internally in high doses
   medicinal:
     parts used: leaves
     key constituents:
-      - xanthines including caffeine, theobromine, and theophylline
+      - xanthines
+      - caffeine
+      - theobromine
+      - theophylline
       - tannins
     key actions:
       - stimulant
-      - mild analgesic
+      - analgesic
       - diuretic
     uses:
       - fatigue
-      - headaches and migraine
-      - neuralgic and rheumatic pain
-      - mild depression
-      - diabetes
+      - headaches
+      - migraines
+      - neuralgia
+      - rheumatism
+      - depression
+      - type 2 diabetes
     preparations:
-      - tea
+      - infusion
   citation:
     - cunningham-herbs
     - chevallier-herbal-medicine

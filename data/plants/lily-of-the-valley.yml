@@ -37,14 +37,17 @@ lily of the valley:
     - peace
     - protection
   toxicity:
+    humans: true
     notes:
-      - poison
+      - toxic
       - use only under professional supervision
       - restricted in some countries
   medicinal:
     parts used: leaves, flowers
     key constituents:
-      - cardiac glycosides including convallotoxin and convalloside
+      - cardiac glycosides
+      - convallotoxin
+      - convalloside
       - flavonoid glycosides
     key actions:
       - cardiotonic

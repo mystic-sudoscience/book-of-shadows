@@ -13,7 +13,7 @@ beans:
     - samhain
   toxicity:
     notes:
-      - beans not used for food may be poisonous
+      - beans not meant for food may be toxic
   citation:
     - morgana-green-witch
     - cunningham-herbs

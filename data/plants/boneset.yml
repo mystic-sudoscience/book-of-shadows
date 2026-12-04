@@ -14,37 +14,37 @@ boneset:
     - healing
   toxicity:
     notes:
-      - not recommended for internal use
-      - do not use fresh; contains toxic compounds
+      - do not take internally
+      - fresh plant is toxic
   medicinal:
     parts used: aerial parts
     key constituents:
-      - sesquiterpene lactones including eupafolin
+      - sesquiterpene lactones
+      - eupafolin
       - polysaccharides
       - flavonoids
       - diterpenes
       - sterols
       - volatile oil
     key actions:
-      - immunostimulant
-      - promotes sweating
+      - immune support
+      - increases sweating
       - reduces fever
       - expectorant
       - tonic
       - laxative
-      - induce perspiration
-      - relieve fever
-      - relieve nausea
-      - mild anti-inflammatory
+      - antiemetic
+      - anti-inflammatory
     uses:
-      - common cold
-      - flu and fevers
-      - allergic rhinitis with mucus
-      - rheumatic illness
+      - colds
+      - flu
+      - fevers
+      - hay fever
+      - rheumatism
       - skin conditions
-      - worms
+      - intestinal parasites
     preparations:
-      - hot infusion
+      - infusion
   citation:
     - cunningham-herbs
     - chevallier-herbal-medicine

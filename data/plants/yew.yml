@@ -47,10 +47,9 @@ yew:
     humans: true
     pets: true
     notes:
-      - wear gloves when handling
-      - poison
       - extremely toxic
-      - do not take under any circumstances
+      - do not take internally under any circumstances
+      - wear gloves when handling
   holidays:
     - ostara
     - samhain

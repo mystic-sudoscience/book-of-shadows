@@ -29,17 +29,23 @@ strawberry:
     key constituents:
       - flavonoids
       - tannins
-      - volatile oil with methyl salicylate and borneol
+      - volatile oil
+      - methyl salicylate
+      - borneol
       - fruit acids
     key actions:
-      - mild astringent
+      - astringent
       - diuretic
       - cooling
     uses:
-      - diarrhea and dysentery
+      - diarrhea
+      - dysentery
       - sore throats
-      - minor burns and grazes
-      - gout, arthritis, and rheumatism
+      - burns
+      - cuts and scrapes
+      - gout
+      - arthritis
+      - rheumatism
     preparations:
       - gargle
       - lotion

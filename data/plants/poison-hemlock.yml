@@ -13,9 +13,9 @@ poison hemlock:
     humans: true
     pets: true
     notes:
-      - all parts are deadly poison if ingested
-      - the plant will also burn your skin if touched
-      - if you must handle it, wear gloves and long sleeves
+      - all parts are deadly if ingested
+      - burns the skin on contact
+      - wear gloves and long sleeves when handling
       - do not take internally
       - use externally only under professional supervision
       - restricted in many countries

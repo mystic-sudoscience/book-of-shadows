@@ -74,8 +74,7 @@ rowan:
     humans: false
     pets: false
     notes:
-      - seeds are toxic
-      - remove before use
+      - seeds are toxic; remove before use
   holidays:
     - beltane
     - imbolc
@@ -85,7 +84,8 @@ rowan:
     key constituents:
       - tannins
       - sorbitol
-      - malic and sorbic acids
+      - malic acid
+      - sorbic acid
       - sugars
       - vitamin c
     key actions:
@@ -94,9 +94,9 @@ rowan:
       - diarrhea
       - hemorrhoids
       - sore throats
-      - excessive vaginal discharge
+      - vaginal discharge
     preparations:
-      - jam
+      - food
       - infusion
   citation:
     - morgana-green-witch

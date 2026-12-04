@@ -57,34 +57,40 @@ nutmeg:
     - psychic ability
   toxicity:
     notes:
-      - do not take internally in high doses; find several sources that have appropriate doses of this herb
-      - not recommended for internal use
+      - do not take internally above normal food amounts
       - take essential oil internally only under professional supervision
       - toxic and hallucinogenic in excess
       - avoid if pregnant
   medicinal:
     parts used: seed kernel, fixed oil, essential oil
     key constituents:
-      - volatile oil including pinenes, terpinenes, myristicin, elemicin, and safrole
+      - volatile oil
+      - pinenes
+      - terpinenes
+      - myristicin
+      - elemicin
+      - safrole
       - fixed oil known as nutmeg butter
     key actions:
       - carminative
-      - relieves muscle spasms
-      - prevents vomiting
-      - stimulant
       - antispasmodic
+      - antiemetic
+      - stimulant
       - digestive support
       - anti-inflammatory
     uses:
       - gastroenteritis
-      - nausea, vomiting, and diarrhea
-      - low appetite
-      - sleep problems
+      - nausea
+      - vomiting
+      - diarrhea
+      - poor appetite
+      - insomnia
       - aphrodisiac
-      - rheumatic conditions
-      - eczema and ringworm
+      - rheumatism
+      - eczema
+      - ringworm
     preparations:
-      - grated nutmeg
+      - powder
       - infusion
       - essential oil
       - ointment

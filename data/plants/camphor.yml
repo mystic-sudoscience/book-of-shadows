@@ -7,14 +7,17 @@ camphor:
     - divination
   toxicity:
     notes:
-      - not recommended for internal use
-      - do not use in the faces of small children
       - do not take internally
+      - do not use on the faces of small children
       - restricted in some countries
   medicinal:
     parts used: stems, root, wood, leaves, twigs, volatile oil
     key constituents:
-      - volatile oil with camphor, safrole, eugenol, and terpineol
+      - volatile oil
+      - camphor
+      - safrole
+      - eugenol
+      - terpineol
       - lignans
     key actions:
       - antiseptic
@@ -23,15 +26,17 @@ camphor:
       - stimulant
       - antispasmodic
     uses:
-      - arthritic and rheumatic pain
+      - arthritis
+      - rheumatism
       - neuralgia
       - back pain
       - cold sores
       - chilblains
-      - bronchitis and chest infections
+      - bronchitis
+      - chest infections
     preparations:
-      - liniment
-      - chest rub
+      - lotion
+      - ointment
   citation:
     - cunningham-herbs
     - chevallier-herbal-medicine

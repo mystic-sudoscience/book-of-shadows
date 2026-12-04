@@ -14,8 +14,12 @@ rhubarb:
   medicinal:
     parts used: rhizome
     key constituents:
-      - anthraquinones including rhein, aloe-emodin, and emodin
-      - flavonoids including catechin
+      - anthraquinones
+      - rhein
+      - aloe-emodin
+      - emodin
+      - flavonoids
+      - catechin
       - phenolic acids
       - tannins
       - calcium oxalate
@@ -26,11 +30,12 @@ rhubarb:
       - stops bleeding
       - antibacterial
     uses:
-      - occasional constipation
+      - constipation
       - diarrhea
-      - low appetite
+      - poor appetite
       - mouth ulcers
-      - burns and boils
+      - burns
+      - boils
     preparations:
       - decoction
       - tablets

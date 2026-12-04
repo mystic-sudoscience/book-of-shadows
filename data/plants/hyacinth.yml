@@ -40,7 +40,7 @@ hyacinth:
     - stress
   toxicity:
     notes:
-      - not recommended for internal use
+      - do not take internally
   citation:
     - cunningham-herbs
     - kynes-correspondences

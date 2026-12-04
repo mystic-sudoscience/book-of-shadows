@@ -35,25 +35,28 @@ horehound:
     humans: true
     pets: true
     notes:
-      - "humans: nontoxic in small amounts"
+      - nontoxic to humans in small amounts
       - avoid if pregnant
   medicinal:
     parts used: leaves
     key constituents:
-      - diterpenes including marrubiin and marrubenol
+      - diterpenes
+      - marrubiin
+      - marrubenol
       - tannins
       - volatile oil
     key actions:
       - expectorant
-      - bitter tonic
-      - normalizes heart rhythm
-      - digestive stimulant
-      - mild cardiac support
+      - bitter
+      - regulates heart rhythm
+      - digestive support
+      - cardiotonic
     uses:
       - wheeziness
-      - bronchitis and bronchiectasis
-      - bronchial asthma
-      - non-productive coughs
+      - bronchitis
+      - bronchiectasis
+      - asthma
+      - dry coughs
       - whooping cough
       - poor appetite
       - type 2 diabetes

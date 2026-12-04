@@ -14,13 +14,13 @@ squill:
     pets: true
     notes:
       - wear gloves when handling
-      - poison
+      - toxic
       - use only under professional supervision
-      - toxic in excess
   medicinal:
     parts used: bulb
     key constituents:
-      - cardiac glycosides including scillaren a
+      - cardiac glycosides
+      - scillaren a
       - flavonoids
       - stigmasterol
       - anthocyanidins
@@ -31,7 +31,7 @@ squill:
       - cardiotonic
       - expectorant
     uses:
-      - water retention
+      - fluid retention
       - heart failure
       - coughs
   citation:

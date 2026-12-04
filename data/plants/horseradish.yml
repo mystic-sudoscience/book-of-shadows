@@ -8,35 +8,38 @@ horseradish:
   toxicity:
     notes:
       - may cause kidney problems
-      - may cause gastric mucosa inflammation
-      - avoid if a child under 4
-      - not recommended for internal use above normal food use levels
-      - overuse may irritate the gastrointestinal tract
+      - overuse may irritate the stomach and intestines
+      - not suitable for children under 4
+      - do not take internally above normal food amounts
       - avoid with low thyroid function
       - poultice may cause blistering
   medicinal:
     parts used: root, leaves
     key constituents:
-      - glucosinolates, mainly sinigrin
+      - glucosinolates
+      - sinigrin
       - flavonoids
       - asparagine
       - resin
       - vitamin c
     key actions:
-      - digestive stimulant
+      - digestive support
       - diuretic
-      - promotes sweating
+      - increases sweating
       - expectorant
-      - mild antibiotic
+      - antibacterial
     uses:
-      - poor appetite and digestion
-      - fevers, colds, and flu
+      - poor appetite
+      - weak digestion
+      - fevers
+      - colds
+      - flu
       - respiratory infections
       - urinary tract infections
       - hay fever
       - chilblains
     preparations:
-      - fresh grated root
+      - raw herb
       - poultice
   citation:
     - cunningham-herbs

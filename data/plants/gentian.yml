@@ -13,30 +13,31 @@ gentian:
   toxicity:
     notes:
       - may cause ulcers
-      - may disturb some part of the digestive system if used internally
+      - may upset digestion if taken internally
       - do not take with acid indigestion or a peptic ulcer
   medicinal:
     parts used: root
     key constituents:
-      - bitter principles including gentiopicroside and amarogentin
+      - bitter principles
+      - gentiopicroside
+      - amarogentin
       - gentianose
       - inulin
       - phenolic acids
     key actions:
       - bitter
-      - digestive stimulant
-      - eases stomach pain
-      - bitter tonic
-      - appetite enhancer
+      - digestive support
+      - stimulates appetite
     uses:
       - weak digestion
       - poor appetite
-      - gas and bloating
+      - gas
+      - bloating
       - indigestion
       - nutrient absorption
-      - iron-deficiency anemia
+      - anemia
       - heavy menstrual bleeding
-      - fever
+      - fevers
     preparations:
       - tincture
       - decoction

@@ -49,25 +49,30 @@ betony, wood:
   medicinal:
     parts used: aerial parts
     key constituents:
-      - alkaloids including stachydrine and betonicine
+      - alkaloids
+      - stachydrine
+      - betonicine
       - phenolic compounds
       - betaine
       - choline
       - tannins
     key actions:
-      - mild sedative
+      - sedative
       - astringent
-      - mild bitter
+      - bitter
       - tonic
       - nervine
       - digestive support
       - anti-inflammatory
     uses:
-      - headaches and facial pain
-      - nervous stress and tension
-      - premenstrual complaints
-      - poor memory
-      - sinus headaches and congestion
+      - headaches
+      - neuralgia
+      - stress
+      - nervous tension
+      - premenstrual syndrome
+      - improve memory
+      - sinus headaches
+      - congestion
       - nosebleeds
   holidays:
     - midsummer's eve

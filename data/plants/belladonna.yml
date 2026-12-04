@@ -23,25 +23,28 @@ belladonna:
     humans: true
     pets: true
     notes:
-      - highly poisonous
-      - take only if prescribed by a medical herbalist or doctor
+      - highly toxic
+      - use only under professional supervision
       - can be fatal at the wrong dose
   medicinal:
     parts used: leaves, root
     key constituents:
-      - tropane alkaloids including hyoscyamine and atropine
+      - tropane alkaloids
+      - hyoscyamine
+      - atropine
       - flavonoids
       - coumarins
-      - volatile bases including nicotine
+      - volatile bases
+      - nicotine
     key actions:
-      - smooth muscle antispasmodic
+      - antispasmodic
       - narcotic
       - reduces sweating
       - sedative
     uses:
-      - intestinal colic
+      - colic
       - peptic ulcers
-      - urinary spasms
+      - painful urination
       - parkinson's disease
       - anesthetic in conventional medicine
     preparations:

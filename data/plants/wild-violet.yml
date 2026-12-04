@@ -72,23 +72,24 @@ wild violet:
   medicinal:
     parts used: flowers, leaves, root
     key constituents:
-      - phenolic glycosides including gaultherin
+      - phenolic glycosides
+      - gaultherin
       - saponins
       - flavonoids
       - alkaloid odoratine
       - mucilage
     key actions:
-      - gentle expectorant
-      - demulcent
-      - promotes light sweating
       - expectorant
-      - mild laxative
+      - demulcent
+      - increases sweating
+      - laxative
       - anti-inflammatory
-      - soporific
+      - sedative
     uses:
       - coughs
-      - chest colds and congestion
-      - dry irritable cough
+      - colds
+      - congestion
+      - dry coughs
       - insomnia
     preparations:
       - infusion

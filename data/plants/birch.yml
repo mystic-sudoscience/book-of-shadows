@@ -56,20 +56,24 @@ birch:
       - saponins
       - flavonoids
       - tannin
-      - volatile oil including methyl salicylate
+      - volatile oil
+      - methyl salicylate
     key actions:
       - diuretic
       - antiseptic
     uses:
-      - kidney and bladder stones
-      - rheumatism and gout
+      - kidney stones
+      - bladder stones
+      - rheumatism
+      - gout
       - fluid retention
-      - eczema and psoriasis
-      - chronic skin problems
+      - eczema
+      - psoriasis
+      - skin conditions
     preparations:
-      - infusion of leaves
-      - decoction of bark
-      - infused oil of bark
+      - infusion
+      - decoction
+      - infused oil
   citation:
     - cunningham-herbs
     - kynes-correspondences

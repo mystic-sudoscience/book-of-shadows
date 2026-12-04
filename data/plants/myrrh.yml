@@ -69,9 +69,13 @@ myrrh:
   medicinal:
     parts used: gum resin
     key constituents:
-      - gum with acidic polysaccharides
+      - gum
+      - acidic polysaccharides
       - resin
-      - volatile oil including heerabolene, eugenol, and furanosesquiterpenes
+      - volatile oil
+      - heerabolene
+      - eugenol
+      - furanosesquiterpenes
     key actions:
       - antiseptic
       - astringent
@@ -84,15 +88,17 @@ myrrh:
       - antioxidant
     uses:
       - sore throats
-      - mouth ulcers and canker sores
-      - gingivitis and sore gums
+      - mouth ulcers
+      - gingivitis
       - oral thrush
       - digestive infections
-      - gastric ulcers
-      - irregular or painful menstruation
-      - acne and boils
-      - pressure sores
-      - parasitic infections such as liver flukes
+      - peptic ulcers
+      - irregular periods
+      - period pain
+      - acne
+      - boils
+      - skin ulcers
+      - intestinal parasites
     preparations:
       - tincture
       - mouthwash

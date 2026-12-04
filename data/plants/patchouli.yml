@@ -76,18 +76,20 @@ patchouli:
   medicinal:
     parts used: young leaves, shoots, essential oil
     key constituents:
-      - volatile oil, mainly patchoulol and bulnesene
+      - volatile oil
+      - patchoulol
+      - bulnesene
     key actions:
       - aphrodisiac
       - antidepressant
       - antiseptic
       - stimulant
-      - enhances mental clarity
-      - emotional stabilizer
+      - cognitive support
     uses:
       - headaches
-      - fever
-      - eczema and acne
+      - fevers
+      - eczema
+      - acne
       - skin tone
       - varicose veins
       - hemorrhoids
