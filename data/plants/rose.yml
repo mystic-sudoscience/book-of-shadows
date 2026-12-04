@@ -109,7 +109,9 @@ rose:
     - sex magic
   toxicity:
     humans: false
-    pets: false
+    dogs: false
+    cats: false
+    horses: false
     notes:
       - do not take essential oil internally except under professional supervision
   medicinal:
@@ -143,3 +145,4 @@ rose:
     - chevallier-herbal-medicine
     - riteofritual-apothecary
     - johnson-mystical-stitches
+    - aspca-plants

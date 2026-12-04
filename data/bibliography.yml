@@ -6,6 +6,13 @@ awesomeon20-herbs:
   url: awesomeon20.com
   accessed: 2026-11-23
   citation: Renee. “Herbs in Witchcraft.” Awesome On 20, awesomeon20.com. Accessed 23 Nov. 2026.
+aspca-plants:
+  title: Toxic and Non-Toxic Plant List
+  website: ASPCA Animal Poison Control
+  publisher: American Society for the Prevention of Cruelty to Animals
+  url: www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants
+  accessed: 2026-12-04
+  citation: Toxic and Non-Toxic Plant List. ASPCA Animal Poison Control, American Society for the Prevention of Cruelty to Animals, www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants. Accessed 4 Dec. 2026.
 chevallier-herbal-medicine:
   author:
     last: Chevallier
@@ -16,6 +23,13 @@ chevallier-herbal-medicine:
   year: 2016
   isbn: 978-1-4654-4981-8
   citation: Chevallier, Andrew. Encyclopedia of Herbal Medicine. 3rd American ed., DK Publishing, 2016.
+csu-poisonous-plants:
+  title: Guide to Poisonous Plants
+  website: Guide to Poisonous Plants
+  publisher: College of Veterinary Medicine and Biomedical Sciences, Colorado State University
+  url: poisonousplants.cvmbs.colostate.edu
+  accessed: 2026-12-04
+  citation: Guide to Poisonous Plants. College of Veterinary Medicine and Biomedical Sciences, Colorado State University, poisonousplants.cvmbs.colostate.edu. Accessed 4 Dec. 2026.
 cunningham-herbs:
   author:
     last: Cunningham
@@ -59,6 +73,13 @@ kynes-correspondences:
   publisher: Llewellyn Publications
   year: 2013
   citation: Kynes, Sandra. Llewellyn’s Complete Book of Correspondences. Llewellyn Publications, 2013.
+merck-vet-manual:
+  title: Merck Veterinary Manual
+  website: Merck Veterinary Manual
+  publisher: Merck & Co., Inc.
+  url: www.merckvetmanual.com
+  accessed: 2026-12-04
+  citation: Merck Veterinary Manual. Merck & Co., Inc., www.merckvetmanual.com. Accessed 4 Dec. 2026.
 morgana-green-witch:
   author:
     last: Morgana
@@ -67,6 +88,20 @@ morgana-green-witch:
   publisher: Sourcebooks, Inc.
   year: 2024
   citation: Morgana, Rowan. The Green Witch’s Herb and Plant Encyclopedia. Sourcebooks, Inc., 2024.
+nccih-herbs:
+  title: Herbs at a Glance
+  website: National Center for Complementary and Integrative Health
+  publisher: U.S. Department of Health and Human Services, National Institutes of Health
+  url: www.nccih.nih.gov
+  accessed: 2026-12-04
+  citation: National Center for Complementary and Integrative Health. U.S. Department of Health and Human Services, National Institutes of Health, www.nccih.nih.gov. Accessed 4 Dec. 2026.
+pubchem:
+  title: PubChem
+  website: PubChem
+  publisher: National Center for Biotechnology Information, National Library of Medicine
+  url: pubchem.ncbi.nlm.nih.gov
+  accessed: 2026-12-04
+  citation: PubChem. National Center for Biotechnology Information, National Library of Medicine, pubchem.ncbi.nlm.nih.gov. Accessed 4 Dec. 2026.
 riteofritual-apothecary:
   author:
     last: Rite of Ritual

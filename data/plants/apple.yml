@@ -93,7 +93,12 @@ apple:
     - lughnasadh
     - samhain
     - yule
+  toxicity:
+    dogs: true
+    cats: true
+    horses: true
   citation:
     - cunningham-herbs
     - kynes-correspondences
     - johnson-mystical-stitches
+    - aspca-plants

@@ -38,11 +38,13 @@ passionflower:
     - spiritual balance
   toxicity:
     humans: false
-    pets: true
+    dogs: true
+    cats: true
     notes:
       - passiflora incarnata is nontoxic to humans in small amounts; other species are toxic
       - may cause drowsiness
       - avoid large amounts if pregnant
+      - contains cyanogenic glycosides, which are toxic in large amounts
   medicinal:
     parts used: aerial parts
     key constituents:
@@ -78,3 +80,4 @@ passionflower:
     - kynes-correspondences
     - chevallier-herbal-medicine
     - riteofritual-apothecary
+    - csu-poisonous-plants

@@ -22,7 +22,8 @@ grape:
     - transformation
   toxicity:
     humans: false
-    pets: true
+    dogs: true
+    cats: true
   holidays:
     - mabon
   medicinal:

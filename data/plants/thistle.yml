@@ -45,7 +45,8 @@ thistle:
     - strength
   toxicity:
     humans: false
-    pets: false
+    dogs: false
+    cats: false
   holidays:
     - mabon
   citation:

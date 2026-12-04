@@ -43,13 +43,19 @@ broom:
     - stimulation
   toxicity:
     humans: true
-    pets: true
+    dogs: true
+    cats: true
+    horses: true
+    livestock: true
     notes:
       - safe to handle
       - do not take internally or apply to the skin except under professional supervision
       - avoid if pregnant
       - do not take with high blood pressure
-      - restricted in some countries
+      - poisoning has been reported in people, horses and livestock
+      - contains quinolizidine alkaloids, sparteine and lupanine, which are toxic in large amounts
+      - contains tyramine, which can interact with medicines
+      - contains quinolizidine alkaloids, sparteine and lupanine, which are toxic to horses and livestock
   notes:
     - also known as gorse. planet and element listed as mars, fire in cunninghams encyclopedia.
   holidays:
@@ -82,3 +88,5 @@ broom:
     - cunningham-herbs
     - kynes-correspondences
     - chevallier-herbal-medicine
+    - csu-poisonous-plants
+    - pubchem

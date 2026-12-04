@@ -11,7 +11,8 @@ moss:
     - money
   toxicity:
     humans: false
-    pets: false
+    dogs: false
+    cats: false
   citation:
     - morgana-green-witch
     - cunningham-herbs

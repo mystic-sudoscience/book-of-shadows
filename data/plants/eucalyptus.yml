@@ -11,6 +11,9 @@ eucalyptus:
     - purification
     - vitality
   toxicity:
+    dogs: true
+    cats: true
+    horses: true
     notes:
       - may cause liver problems
       - may cause inflammatory diseases of bile ducts
@@ -57,3 +60,4 @@ eucalyptus:
     - cunningham-herbs
     - chevallier-herbal-medicine
     - riteofritual-apothecary
+    - aspca-plants

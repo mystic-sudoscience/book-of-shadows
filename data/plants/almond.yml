@@ -6,5 +6,10 @@ almond:
     - money
     - prosperity
     - wisdom
+  toxicity:
+    livestock: true
+    notes:
+      - leaves, stems and seeds contain cyanide-forming compounds; wilted leaves are the most toxic
   citation:
     - cunningham-herbs
+    - csu-poisonous-plants

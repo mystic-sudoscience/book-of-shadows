@@ -12,6 +12,10 @@ tarragon:
     - luck
     - protection
     - provide comfort
+  toxicity:
+    dogs: true
+    cats: true
+    horses: true
   medicinal:
     key actions:
       - digestive support
@@ -21,3 +25,4 @@ tarragon:
       - oral health support
   citation:
     - riteofritual-apothecary
+    - aspca-plants

@@ -13,6 +13,9 @@ lobelia:
     - dream work
   toxicity:
     humans: true
+    dogs: true
+    cats: true
+    horses: true
     notes:
       - toxic
       - avoid if pregnant
@@ -20,7 +23,7 @@ lobelia:
       - use only under professional supervision
       - do not eat the fresh plant
       - may be fatal in excess
-      - restricted in some countries
+      - contains lobeline, which is toxic
   notes:
     - also known as indian tobacco, pukeweed, gagroot.
   medicinal:
@@ -52,3 +55,5 @@ lobelia:
     - cunningham-herbs
     - chevallier-herbal-medicine
     - riteofritual-apothecary
+    - pubchem
+    - aspca-plants

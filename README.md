@@ -24,6 +24,7 @@ A community-maintained collection of correspondences (plants, crystals, colors, 
 | [data/zodiac.yml](data/zodiac.yml)             | The twelve zodiac signs and their properties                                                                 |
 | [data/chakras.yml](data/chakras.yml)           | The seven chakras: color, location, meaning, and signs of blockage                                           |
 | [data/colors.yml](data/colors.yml)             | Colors and their shades (dark blue, royal blue, ...) with their properties                                   |
+| [data/compounds.yml](data/compounds.yml)       | Safety of plant constituents for people and animals, used for plant `toxicity` notes                      |
 | [data/bibliography.yml](data/bibliography.yml) | Every source, keyed by a short id that entries reference in `citation`                                     |
 | [load_db.py](scripts/load_db.py)               | Loads the data into PostgreSQL, with links between entries resolved                                          |
 | [export_json.py](scripts/export_json.py)       | Exports the data, with links resolved, as one JSON file                                                      |
@@ -72,7 +73,9 @@ aconite:
     - protection
   toxicity:
     humans: true
-    pets: true
+    dogs: true
+    cats: true
+    horses: true
     notes:
       - always wear gloves when handling
   holidays:
@@ -89,7 +92,7 @@ Only `parts used`, `planet`, `element`, `properties`, and `citation` are typical
 
 Safety is important. Record it in `toxicity`:
 
-- `humans` and `pets` are booleans: `true` if the plant is toxic to that group, `false` if it is nontoxic. Omit a key if your source does not say.
+- `humans`, `dogs`, `cats`, `horses`, `livestock`, and `birds` are booleans: `true` if the plant is toxic to that group, `false` if it is nontoxic. Omit a key if your source does not say. `livestock` covers cattle, sheep, goats, and pigs; `birds` covers pet birds and poultry.
 - `notes` elaborates on details such as whether small amounts can be consumed, whether gloves should be worn, skin irritation, or pregnancy cautions.
 
 Use the plant's regular `notes` for anything that is not about safety.
@@ -114,7 +117,7 @@ Medicinal (herbalism) information goes under `medicinal`, just before `citation`
 ```
 
 - `parts used` is a comma-separated string, like the top-level one, but lists the parts used medicinally.
-- `key constituents`, `key actions`, and `uses` are lists of short, lowercase phrases. They are free text and are not checked against `intentions.py`.
+- `key constituents`, `key actions`, and `uses` are lists of short, lowercase phrases. They are checked against the vocabularies in [apothecary_validation.py](scripts/apothecary_validation.py), not `intentions.py`.
 - `preparations` lists the forms the plant is prepared in (`infusion`, `tincture`, `poultice`, ...).
 - Leave out any field the source does not cover, and leave out doses. Safety cautions still belong in `toxicity`.
 
@@ -345,6 +348,37 @@ root:
 
 `meaning` and `signs of blockage` are free text. Every item in `properties` must be in [intentions.py](scripts/intentions.py). Chakras keep their body order (root to crown) rather than alphabetical order, and plants refer to them by these names (`third eye`, not `third-eye` or `brow`).
 
+### Compounds (`compounds.yml`)
+
+```yaml
+bergapten:
+  humans:
+    - photosensitizer
+    - carcinogen
+    - allergen
+  compound only:
+    - allergen
+    - carcinogen
+  not significant in:
+    - bee balm
+    - fennel
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/2355
+  citation:
+    - pubchem
+```
+
+Each compound is named exactly as it appears in plants' `key constituents` and is listed in `CONSTITUENTS` in [apothecary_validation.py](scripts/apothecary_validation.py). Compounds are in alphabetical order.
+
+- `humans`, `dogs`, `cats`, `horses`, `livestock`, and `birds` list the hazards for that group: `toxic`, `toxic in high doses`, `irritant`, `allergen`, `photosensitizer`, `carcinogen`, or `drug interaction`. Leave out a group with nothing recorded.
+- Hazards describe the pure compound. These fields say how much of that carries over to the plants:
+  - `plant warning: false` means the hazard comes only from the isolated compound or essential oil, so plants get no note for it.
+  - `compound only` lists the hazards that apply only to the isolated compound.
+  - `not significant in` lists plants that hold too little of the compound for it to matter.
+- `sources` links the exact pages the hazards come from; `citation` lists their bibliography ids.
+
+A plant's `toxicity` describes the whole plant in ordinary use (handling, eating, a tea or tincture), not concentrated extracts. Notes drawn from a compound read "contains X, which ...". Booleans for dogs, cats, and horses follow the ASPCA plant lists where the species matches.
+
 ## Validating your changes
 
 Install the dependencies in a virtual environment, then lint with [yamllint](https://yamllint.readthedocs.io/) (rules in [.yamllint](.yamllint)):
@@ -356,6 +390,8 @@ yamllint --strict -c .yamllint data
 ```
 
 yamllint checks syntax, 2-space indentation, trailing spaces, a final newline, spacing after colons, and duplicate keys (which YAML parsers otherwise silently overwrite).
+
+`python scripts/apothecary_validation.py` checks [data/compounds.yml](data/compounds.yml): categories, groups, field names, order, citations, and that every plant in `not significant in` lists the compound.
 
 ### Pre-commit
 

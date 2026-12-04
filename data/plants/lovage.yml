@@ -20,12 +20,16 @@ lovage:
     - sexual passion
   toxicity:
     humans: false
-    pets: true
+    dogs: true
+    cats: true
+    horses: true
     notes:
       - avoid if pregnant
       - may cause kidney problems
       - do not take with kidney disease
       - may increase sensitivity to sunlight
+      - contains psoralen, which can irritate the skin and eyes
+      - contains bergapten and psoralen, which can increase sensitivity to sunlight
   notes:
     - suggestion - place in bath
   medicinal:
@@ -62,3 +66,5 @@ lovage:
     - cunningham-herbs
     - kynes-correspondences
     - chevallier-herbal-medicine
+    - pubchem
+    - aspca-plants

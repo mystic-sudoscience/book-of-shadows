@@ -36,7 +36,8 @@ poplar:
     - wealth
   toxicity:
     humans: false
-    pets: false
+    dogs: false
+    cats: false
   holidays:
     - beltane
   citation:

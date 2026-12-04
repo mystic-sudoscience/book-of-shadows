@@ -33,7 +33,8 @@ horehound:
     - wishes
   toxicity:
     humans: true
-    pets: true
+    dogs: true
+    cats: true
     notes:
       - nontoxic to humans in small amounts
       - avoid if pregnant

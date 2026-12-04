@@ -39,7 +39,8 @@ hazel:
     - wishes
   toxicity:
     humans: false
-    pets: false
+    dogs: false
+    cats: false
   citation:
     - morgana-green-witch
     - kynes-correspondences

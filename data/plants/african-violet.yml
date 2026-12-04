@@ -10,6 +10,9 @@ african violet:
     - protection
   toxicity:
     humans: false
-    pets: false
+    dogs: false
+    cats: false
+    horses: false
   citation:
     - morgana-green-witch
+    - aspca-plants

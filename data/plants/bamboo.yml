@@ -31,7 +31,12 @@ bamboo:
     - protection
     - strength
     - wishes
+  toxicity:
+    dogs: false
+    cats: false
+    horses: false
   citation:
     - cunningham-herbs
     - kynes-correspondences
     - johnson-mystical-stitches
+    - aspca-plants

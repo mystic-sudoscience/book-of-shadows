@@ -5,10 +5,13 @@ may apple:
     - money
   toxicity:
     humans: true
+    livestock: true
     notes:
       - toxic
       - do not take internally
-      - restricted in most countries
+      - most toxic at flowering; ripe fruit has little toxicity
+      - toxin is absorbed through intact skin
   citation:
     - cunningham-herbs
     - chevallier-herbal-medicine
+    - csu-poisonous-plants

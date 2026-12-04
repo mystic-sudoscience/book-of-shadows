@@ -80,7 +80,8 @@ mistletoe:
     - negativity
   toxicity:
     humans: true
-    pets: true
+    dogs: true
+    cats: true
     notes:
       - wear gloves when handling
       - highly toxic, especially the berries

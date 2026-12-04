@@ -21,12 +21,19 @@ foxglove:
     - release
   toxicity:
     humans: true
-    pets: true
+    dogs: true
+    cats: true
+    horses: true
+    livestock: true
     notes:
       - highly toxic
       - potentially fatal in overdose
       - use only under professional supervision
       - restricted
+      - all parts are toxic, even when dried
+      - contains cardiac glycosides, digoxin, digitoxin and lanatosides, which are toxic
+      - contains cardiac glycosides, digoxin and digitoxin, which can interact with medicines
+      - contains cardiac glycosides, digoxin, digitoxin and lanatosides, which are toxic to dogs, cats, horses and livestock
   holidays:
     - summer solstice
   medicinal:
@@ -50,3 +57,7 @@ foxglove:
     - cunningham-herbs
     - kynes-correspondences
     - chevallier-herbal-medicine
+    - csu-poisonous-plants
+    - merck-vet-manual
+    - pubchem
+    - aspca-plants

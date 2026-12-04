@@ -48,7 +48,8 @@ ivy:
     - security
   toxicity:
     humans: true
-    pets: true
+    dogs: true
+    cats: true
     notes:
       - fresh leaves can irritate the skin
   medicinal:

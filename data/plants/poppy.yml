@@ -52,7 +52,8 @@ poppy:
     - wealth
   toxicity:
     humans: false
-    pets: true
+    dogs: true
+    cats: true
   medicinal:
     key actions:
       - sedative

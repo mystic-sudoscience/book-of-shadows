@@ -21,11 +21,17 @@ belladonna:
     - astral travel
   toxicity:
     humans: true
-    pets: true
+    dogs: true
+    cats: true
+    horses: true
+    livestock: true
+    birds: true
     notes:
       - highly toxic
       - use only under professional supervision
       - can be fatal at the wrong dose
+      - contains tropane alkaloids, hyoscyamine and atropine, which are toxic
+      - contains tropane alkaloids, hyoscyamine and atropine, which are toxic to horses, livestock and birds
   medicinal:
     parts used: leaves, root
     key constituents:
@@ -54,3 +60,5 @@ belladonna:
     - cunningham-herbs
     - kynes-correspondences
     - chevallier-herbal-medicine
+    - csu-poisonous-plants
+    - pubchem

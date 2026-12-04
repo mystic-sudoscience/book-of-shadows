@@ -11,8 +11,15 @@ rhododendron:
     - secrets
   toxicity:
     humans: true
-    pets: true
+    dogs: true
+    cats: true
+    horses: true
+    livestock: true
     notes:
       - safe to handle without gloves
+      - all parts are toxic, including the nectar
+      - honey made from its nectar (mad honey) is toxic
   citation:
     - morgana-green-witch
+    - csu-poisonous-plants
+    - aspca-plants

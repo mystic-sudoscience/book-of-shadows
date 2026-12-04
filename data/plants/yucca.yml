@@ -9,6 +9,10 @@ yucca:
     - clarity
     - remove obstacles
     - grounding
+  toxicity:
+    dogs: true
+    cats: true
+    horses: true
   medicinal:
     key actions:
       - emollient
@@ -17,3 +21,4 @@ yucca:
   citation:
     - cunningham-herbs
     - riteofritual-apothecary
+    - aspca-plants

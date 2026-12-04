@@ -45,12 +45,15 @@ pennyroyal:
     - strength
   toxicity:
     humans: true
-    pets: true
+    dogs: true
+    cats: true
     notes:
       - wear gloves when handling
       - avoid if pregnant
       - essential oil is highly toxic; do not use it
       - avoid with heavy menstrual bleeding
+      - contains pulegone and isopulegone, which are toxic
+      - contains pulegone, which is toxic to dogs and cats
   medicinal:
     parts used: aerial parts
     key constituents:
@@ -90,3 +93,5 @@ pennyroyal:
     - kynes-correspondences
     - chevallier-herbal-medicine
     - riteofritual-apothecary
+    - merck-vet-manual
+    - pubchem

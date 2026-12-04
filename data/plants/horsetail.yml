@@ -9,12 +9,16 @@ horsetail:
     - fertility
   toxicity:
     humans: false
-    pets: false
+    dogs: false
+    cats: false
+    horses: true
+    livestock: true
     notes:
       - may cause renal disorders
       - may cause cardiac dysfunction
       - breaks down vitamin b1
       - take long term only with a b vitamin supplement
+      - all species should be considered toxic to animals, especially when dried in hay
   medicinal:
     parts used: aerial parts
     key constituents:
@@ -50,3 +54,4 @@ horsetail:
     - morgana-green-witch
     - cunningham-herbs
     - chevallier-herbal-medicine
+    - csu-poisonous-plants

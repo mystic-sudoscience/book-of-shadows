@@ -11,11 +11,17 @@ squill:
     - break hexes
   toxicity:
     humans: true
-    pets: true
+    dogs: true
+    cats: true
+    horses: true
+    livestock: true
     notes:
       - wear gloves when handling
       - toxic
       - use only under professional supervision
+      - contains cardiac glycosides and scillaren a, which are toxic
+      - contains cardiac glycosides, which can interact with medicines
+      - contains cardiac glycosides, which are toxic to dogs, cats, horses and livestock
   medicinal:
     parts used: bulb
     key constituents:
@@ -38,3 +44,6 @@ squill:
     - morgana-green-witch
     - cunningham-herbs
     - chevallier-herbal-medicine
+    - csu-poisonous-plants
+    - merck-vet-manual
+    - pubchem

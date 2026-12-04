@@ -15,6 +15,7 @@ elecampane:
       - avoid if nursing
       - do not take internally in high doses
       - may cause skin reactions
+      - contains sesquiterpene lactones and alantolactone, which can cause allergic skin reactions
   notes:
     - also known as elfwort, elfdock.
   medicinal:
@@ -54,3 +55,4 @@ elecampane:
     - cunningham-herbs
     - chevallier-herbal-medicine
     - riteofritual-apothecary
+    - pubchem

@@ -34,12 +34,18 @@ datura:
   chakra: crown
   toxicity:
     humans: true
-    pets: true
+    dogs: true
+    cats: true
+    horses: true
+    livestock: true
+    birds: true
     notes:
       - extremely toxic; do not eat
       - may irritate sensitive skin on contact
       - use only under professional supervision
-      - restricted in most countries
+      - all parts are toxic, especially the seeds
+      - contains tropane alkaloids, hyoscyamine and hyoscine, which are toxic
+      - contains tropane alkaloids, hyoscyamine and hyoscine, which are toxic to horses, livestock and birds
   medicinal:
     parts used: leaves, flowering tops, seeds
     key constituents:
@@ -66,3 +72,4 @@ datura:
     - cunningham-herbs
     - chevallier-herbal-medicine
     - kynes-correspondences
+    - csu-poisonous-plants

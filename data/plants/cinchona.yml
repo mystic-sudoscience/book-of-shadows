@@ -8,7 +8,9 @@ cinchona:
       - use only under professional supervision
       - avoid if pregnant
       - excessive use can cause cinchonism
-      - restricted in some countries
+      - contains quinidine, which is toxic
+      - contains quinine, which is toxic in large amounts
+      - contains quinine and quinidine, which can interact with medicines
   medicinal:
     parts used: bark
     key constituents:
@@ -44,3 +46,4 @@ cinchona:
   citation:
     - cunningham-herbs
     - chevallier-herbal-medicine
+    - pubchem

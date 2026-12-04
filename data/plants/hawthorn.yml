@@ -71,7 +71,9 @@ hawthorn:
     - relationships
   toxicity:
     humans: false
-    pets: true
+    dogs: false
+    cats: false
+    horses: false
     notes:
       - edible if seeds removed
       - nontoxic to pets in small amounts
@@ -114,3 +116,4 @@ hawthorn:
     - kynes-correspondences
     - chevallier-herbal-medicine
     - riteofritual-apothecary
+    - aspca-plants

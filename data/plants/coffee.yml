@@ -29,7 +29,8 @@ coffee:
     - happiness
   toxicity:
     humans: false
-    pets: true
+    dogs: true
+    cats: true
     notes:
       - safe for humans in moderation; too much caffeine can cause anxiety or trouble sleeping
       - limit caffeine if pregnant

@@ -39,7 +39,8 @@ spikenard:
     - well-being
   toxicity:
     humans: false
-    pets: false
+    dogs: false
+    cats: false
     notes:
       - avoid if pregnant
   citation:

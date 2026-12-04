@@ -10,6 +10,7 @@ senna:
       - do not give to children under 12
       - do not take for more than 10 days at a time
       - do not take with colitis
+      - contains sennosides, which are toxic in large amounts
   medicinal:
     parts used: leaves, pods
     key constituents:
@@ -33,3 +34,4 @@ senna:
   citation:
     - cunningham-herbs
     - chevallier-herbal-medicine
+    - pubchem

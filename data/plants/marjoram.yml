@@ -66,7 +66,8 @@ marjoram:
     - security
   toxicity:
     humans: false
-    pets: true
+    dogs: true
+    cats: true
     notes:
       - avoid as a medicine if pregnant
       - do not take essential oil internally
@@ -103,3 +104,4 @@ marjoram:
     - kynes-correspondences
     - chevallier-herbal-medicine
     - riteofritual-apothecary
+    - aspca-plants

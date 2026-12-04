@@ -16,7 +16,8 @@ lady's mantle:
     - spirituality
   toxicity:
     humans: false
-    pets: false
+    dogs: false
+    cats: false
     notes:
       - avoid if pregnant
   medicinal:

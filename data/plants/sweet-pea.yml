@@ -11,10 +11,13 @@ sweet pea:
     - chastity
   toxicity:
     humans: true
-    pets: true
+    dogs: true
+    cats: true
+    horses: true
     notes:
       - safe to handle without gloves
       - do not take internally
   citation:
     - morgana-green-witch
     - cunningham-herbs
+    - aspca-plants

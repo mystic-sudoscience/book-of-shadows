@@ -23,6 +23,7 @@ buckthorn:
       - fresh bark is violently purgative
       - use only bark dried and stored for at least two years
       - berries may be harmful if eaten
+      - contains frangulin, which is toxic in large amounts
   medicinal:
     parts used: dried bark
     key constituents:
@@ -45,3 +46,4 @@ buckthorn:
     - cunningham-herbs
     - chevallier-herbal-medicine
     - riteofritual-apothecary
+    - pubchem

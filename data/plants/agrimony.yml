@@ -23,7 +23,8 @@ agrimony:
     - sleep
   toxicity:
     humans: false
-    pets: true
+    dogs: true
+    cats: true
   notes:
     - also known as fairy's wand.
   medicinal:

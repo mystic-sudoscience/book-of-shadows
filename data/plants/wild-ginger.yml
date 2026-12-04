@@ -11,7 +11,8 @@ wild ginger:
     - fertility
   toxicity:
     humans: true
-    pets: true
+    dogs: true
+    cats: true
     notes:
       - mildly toxic to humans
   citation:

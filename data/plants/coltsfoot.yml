@@ -30,6 +30,9 @@ coltsfoot:
     - protection
     - psychic ability
   toxicity:
+    humans: true
+    horses: true
+    livestock: true
     notes:
       - avoid if pregnant
       - avoid if nursing
@@ -37,8 +40,9 @@ coltsfoot:
       - do not use the flowers
       - do not take leaves for more than 3 to 4 weeks at a time
       - not suitable for children under 6
-      - restricted in some countries
       - contains alkaloids that can cause liver damage in large amounts
+      - contains pyrrolizidine alkaloids, which are toxic
+      - contains pyrrolizidine alkaloids, which are toxic to horses and livestock
   medicinal:
     parts used: leaves, flowers
     key constituents:
@@ -71,3 +75,5 @@ coltsfoot:
     - kynes-correspondences
     - chevallier-herbal-medicine
     - riteofritual-apothecary
+    - merck-vet-manual
+    - nccih-herbs

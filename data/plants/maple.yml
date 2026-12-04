@@ -30,7 +30,11 @@ maple:
     - love
     - money
     - prosperity
+  toxicity:
+    notes:
+      - wilted or dried red maple leaves and bark are toxic to horses
   citation:
     - cunningham-herbs
     - kynes-correspondences
     - johnson-mystical-stitches
+    - csu-poisonous-plants

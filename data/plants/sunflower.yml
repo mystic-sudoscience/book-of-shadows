@@ -49,7 +49,10 @@ sunflower:
     - wishes
   toxicity:
     humans: false
-    pets: false
+    dogs: false
+    cats: false
+    horses: false
   citation:
     - morgana-green-witch
     - kynes-correspondences
+    - aspca-plants

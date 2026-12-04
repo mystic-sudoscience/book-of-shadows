@@ -14,6 +14,9 @@ lemon:
     - clarity
     - break hexes
   toxicity:
+    dogs: true
+    cats: true
+    horses: true
     notes:
       - do not take essential oil internally except under professional supervision
   medicinal:
@@ -67,3 +70,4 @@ lemon:
     - cunningham-herbs
     - chevallier-herbal-medicine
     - riteofritual-apothecary
+    - aspca-plants

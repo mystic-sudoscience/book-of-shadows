@@ -51,9 +51,13 @@ iris:
     - purification
     - wisdom
   toxicity:
+    dogs: true
+    cats: true
+    horses: true
     notes:
       - some species should not be used internally
   citation:
     - cunningham-herbs
     - kynes-correspondences
     - johnson-mystical-stitches
+    - aspca-plants

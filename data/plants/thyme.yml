@@ -63,7 +63,9 @@ thyme:
     - sleep
   toxicity:
     humans: false
-    pets: false
+    dogs: false
+    cats: false
+    horses: false
     notes:
       - do not take essential oil internally
       - do not use essential oil externally if pregnant
@@ -118,3 +120,4 @@ thyme:
     - kynes-correspondences
     - chevallier-herbal-medicine
     - riteofritual-apothecary
+    - aspca-plants

@@ -21,7 +21,8 @@ columbine:
     - self-improvement
   toxicity:
     humans: true
-    pets: true
+    dogs: true
+    cats: true
   citation:
     - morgana-green-witch
     - kynes-correspondences

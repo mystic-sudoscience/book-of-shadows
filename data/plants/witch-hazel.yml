@@ -37,7 +37,8 @@ witch hazel:
     - witches/witchcraft
   toxicity:
     humans: false
-    pets: true
+    dogs: true
+    cats: true
     notes:
       - take internally only under professional supervision
   holidays:

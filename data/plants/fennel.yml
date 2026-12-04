@@ -47,6 +47,9 @@ fennel:
     - strength
   notes: null
   toxicity:
+    dogs: false
+    cats: false
+    horses: false
     notes:
       - seeds are potentially toxic
       - do not exceed recommended dose
@@ -99,3 +102,4 @@ fennel:
     - morgana-green-witch
     - kynes-correspondences
     - chevallier-herbal-medicine
+    - aspca-plants

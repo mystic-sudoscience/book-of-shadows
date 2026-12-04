@@ -12,7 +12,8 @@ pansy:
     - rain magic
   toxicity:
     humans: false
-    pets: false
+    dogs: false
+    cats: false
   medicinal:
     parts used: aerial parts
     key constituents:

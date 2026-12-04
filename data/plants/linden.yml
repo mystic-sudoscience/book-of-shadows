@@ -44,6 +44,10 @@ linden:
     - protection
     - sleep
     - support
+  toxicity:
+    dogs: false
+    cats: false
+    horses: false
   medicinal:
     parts used: flowers, bracts
     key constituents:
@@ -83,3 +87,4 @@ linden:
     - kynes-correspondences
     - chevallier-herbal-medicine
     - riteofritual-apothecary
+    - aspca-plants

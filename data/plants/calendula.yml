@@ -75,7 +75,8 @@ calendula:
     - psychic ability
   toxicity:
     humans: false
-    pets: false
+    dogs: false
+    cats: false
     notes:
       - may cause allergic reaction in rare cases
   notes:

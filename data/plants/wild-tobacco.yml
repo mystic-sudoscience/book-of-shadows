@@ -10,8 +10,14 @@ wild tobacco:
     - purification
   toxicity:
     humans: true
-    pets: true
+    dogs: true
+    cats: true
+    horses: true
+    livestock: true
+    birds: true
     notes:
       - wear gloves when handling
+      - all parts contain nicotine and related alkaloids, which are toxic to all animals
   citation:
     - morgana-green-witch
+    - csu-poisonous-plants

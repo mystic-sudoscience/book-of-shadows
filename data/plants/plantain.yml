@@ -15,7 +15,8 @@ plantain:
     - grounding
   toxicity:
     humans: false
-    pets: false
+    dogs: false
+    cats: false
   medicinal:
     parts used: leaves
     key constituents:

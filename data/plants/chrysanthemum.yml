@@ -20,10 +20,13 @@ chrysanthemum:
     - vitality
   toxicity:
     humans: true
-    pets: true
+    dogs: true
+    cats: true
+    horses: true
     notes:
       - toxic
       - may cause allergic reaction in rare cases
+      - contains sesquiterpene lactones, which can cause allergic skin reactions
   holidays:
     - mabon
     - samhain
@@ -72,3 +75,5 @@ chrysanthemum:
     - kynes-correspondences
     - chevallier-herbal-medicine
     - riteofritual-apothecary
+    - pubchem
+    - aspca-plants

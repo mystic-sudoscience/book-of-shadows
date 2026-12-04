@@ -7,8 +7,12 @@ avocado:
     - lust
     - beauty
   toxicity:
+    horses: true
+    livestock: true
+    birds: true
     notes:
       - do not use leaves or bark if pregnant
+      - unripe fruit, leaves, stems, bark and seeds are toxic to birds, rabbits, horses and livestock
   medicinal:
     parts used: leaves, bark, fruit, rind, seed oil
     key constituents:
@@ -49,3 +53,5 @@ avocado:
   citation:
     - cunningham-herbs
     - chevallier-herbal-medicine
+    - csu-poisonous-plants
+    - aspca-plants

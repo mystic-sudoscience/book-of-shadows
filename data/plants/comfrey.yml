@@ -48,13 +48,17 @@ comfrey:
     - travel
     - wealth
   toxicity:
+    humans: true
+    horses: true
+    livestock: true
     notes:
       - do not take internally except under professional supervision
       - do not use on dirty wounds
       - avoid if pregnant
       - avoid if nursing
-      - restricted in some countries
       - contains pyrrolizidine alkaloids that may cause liver damage if taken internally
+      - contains pyrrolizidine alkaloids, which are toxic
+      - contains pyrrolizidine alkaloids, which are toxic to horses and livestock
   notes:
     - used to heal broken skin
   medicinal:
@@ -98,3 +102,5 @@ comfrey:
     - kynes-correspondences
     - chevallier-herbal-medicine
     - riteofritual-apothecary
+    - merck-vet-manual
+    - nccih-herbs

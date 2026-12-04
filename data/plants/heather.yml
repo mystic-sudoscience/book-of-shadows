@@ -61,7 +61,8 @@ heather:
     - trust
   toxicity:
     humans: false
-    pets: false
+    dogs: false
+    cats: false
   holidays:
     - samhain
     - summer solstice

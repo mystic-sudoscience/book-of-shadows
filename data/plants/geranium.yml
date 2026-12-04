@@ -58,6 +58,11 @@ geranium:
     - spirituality
   holidays:
     - walpurgis
+  toxicity:
+    dogs: true
+    cats: true
+    horses: true
   citation:
     - cunningham-herbs
     - kynes-correspondences
+    - aspca-plants

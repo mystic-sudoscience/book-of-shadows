@@ -11,10 +11,14 @@ purslane:
     - attract luck
   toxicity:
     humans: false
-    pets: true
+    dogs: true
+    cats: true
+    horses: true
+    livestock: true
     notes:
       - avoid if pregnant
       - may cause kidney stones
+      - contains up to 9% oxalates; can cause oxalate poisoning in livestock
   medicinal:
     parts used: aerial parts
     key constituents:
@@ -47,3 +51,5 @@ purslane:
     - morgana-green-witch
     - cunningham-herbs
     - chevallier-herbal-medicine
+    - csu-poisonous-plants
+    - aspca-plants

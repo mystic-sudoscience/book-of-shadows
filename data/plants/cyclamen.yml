@@ -13,10 +13,13 @@ cyclamen:
     - happiness
   toxicity:
     humans: true
-    pets: true
+    dogs: true
+    cats: true
+    horses: true
     notes:
       - may cause skin irritation
       - do not take internally in high doses
   citation:
     - morgana-green-witch
     - cunningham-herbs
+    - aspca-plants

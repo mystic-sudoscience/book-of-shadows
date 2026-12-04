@@ -17,6 +17,11 @@ horse chestnut:
     - wealth
   toxicity:
     humans: true
+    dogs: true
+    cats: true
+    horses: true
+    livestock: true
+    birds: true
     notes:
       - toxic
       - take only on professional advice
@@ -24,6 +29,7 @@ horse chestnut:
       - not suitable for children
       - do not apply to broken or ulcerated skin
       - may interact with blood-thinning drugs
+      - seeds, leaves and young sprouts are toxic to people and animals
   notes:
     - also called buckeye
   medicinal:
@@ -65,3 +71,5 @@ horse chestnut:
     - kynes-correspondences
     - chevallier-herbal-medicine
     - riteofritual-apothecary
+    - csu-poisonous-plants
+    - aspca-plants

@@ -16,12 +16,18 @@ hydrangea:
     - psychic growth
   toxicity:
     humans: true
-    pets: true
+    dogs: true
+    cats: true
+    horses: true
+    livestock: true
     notes:
       - wear gloves when handling
       - do not take internally except under professional supervision
       - avoid if pregnant
       - avoid if nursing
+      - contains the cyanogenic glycoside hydrangein, which is toxic in large amounts
+      - contains the cyanogenic glycoside hydrangein, which is toxic to livestock
+      - contains the cyanogenic glycoside hydrangein, which is toxic to horses in large amounts
   notes:
     - also known as wild hydrangea, seven barks.
   medicinal:
@@ -47,3 +53,5 @@ hydrangea:
     - cunningham-herbs
     - chevallier-herbal-medicine
     - riteofritual-apothecary
+    - csu-poisonous-plants
+    - aspca-plants

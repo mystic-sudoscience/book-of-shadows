@@ -33,7 +33,8 @@ sweet woodruff:
     - success
   toxicity:
     humans: true
-    pets: false
+    dogs: false
+    cats: false
     notes:
       - nontoxic to humans in small amounts
       - excessive doses can cause internal bleeding

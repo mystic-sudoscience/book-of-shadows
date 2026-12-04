@@ -19,6 +19,9 @@ cornflower:
     - stimulate intuition
   notes:
     - also known as bachelor's buttons.
+  toxicity:
+    dogs: false
+    cats: false
   medicinal:
     key actions:
       - eye support
@@ -27,3 +30,4 @@ cornflower:
   citation:
     - cunningham-herbs
     - riteofritual-apothecary
+    - aspca-plants

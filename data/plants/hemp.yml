@@ -8,8 +8,13 @@ hemp:
     - mindfulness
     - visions
   toxicity:
+    dogs: true
+    cats: true
     notes:
       - controlled substance in many places; check local laws
+      - contains thc, which is toxic in large amounts
+      - contains thc, which can interact with medicines
+      - contains cannabinoids and thc, which are toxic to dogs and cats
   medicinal:
     parts used: flowering tops of female plants, seeds
     key constituents:
@@ -44,3 +49,5 @@ hemp:
   citation:
     - cunningham-herbs
     - chevallier-herbal-medicine
+    - merck-vet-manual
+    - pubchem

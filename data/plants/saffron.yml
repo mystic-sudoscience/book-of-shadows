@@ -52,11 +52,13 @@ saffron:
     - wealth
   toxicity:
     humans: false
-    pets: true
+    dogs: true
+    cats: true
     notes:
       - do not take internally in high doses
       - avoid if pregnant
       - toxic in excess
+      - contains safranal, which is toxic in large amounts
   holidays:
     - summer solstice
   medicinal:
@@ -91,3 +93,4 @@ saffron:
     - cunningham-herbs
     - kynes-correspondences
     - chevallier-herbal-medicine
+    - pubchem

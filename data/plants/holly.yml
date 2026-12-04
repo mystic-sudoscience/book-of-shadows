@@ -54,7 +54,9 @@ holly:
     - protection
   toxicity:
     humans: true
-    pets: true
+    dogs: true
+    cats: true
+    horses: true
     notes:
       - may cause nausea and vomiting
   holidays:
@@ -63,3 +65,4 @@ holly:
     - morgana-green-witch
     - cunningham-herbs
     - kynes-correspondences
+    - aspca-plants

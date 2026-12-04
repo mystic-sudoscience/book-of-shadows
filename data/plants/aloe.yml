@@ -39,13 +39,16 @@ aloe:
     - success
   toxicity:
     humans: false
-    pets: true
+    dogs: true
+    cats: true
+    horses: true
     notes:
       - mildly to moderately toxic to pets
       - do not apply bitter aloes to the skin
       - avoid internally if pregnant or nursing
       - do not take internally with hemorrhoids or kidney disease
       - bitter aloes restricted in some countries
+      - contains aloin, which is toxic in large amounts
   medicinal:
     parts used: leaves, gel, dried leaf sap
     key constituents:
@@ -83,3 +86,5 @@ aloe:
     - morgana-green-witch
     - kynes-correspondences
     - chevallier-herbal-medicine
+    - pubchem
+    - aspca-plants

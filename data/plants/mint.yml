@@ -13,6 +13,9 @@ mint:
     - protection
   toxicity:
     humans: false
-    pets: true
+    dogs: true
+    cats: true
+    horses: true
   citation:
     - morgana-green-witch
+    - aspca-plants

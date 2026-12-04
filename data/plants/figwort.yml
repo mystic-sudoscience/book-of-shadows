@@ -8,6 +8,7 @@ figwort:
     notes:
       - may cause ventricular tachycardia
       - do not take with a heart condition
+      - contains cardioactive glycosides, which can interact with medicines
   medicinal:
     parts used: aerial parts
     key constituents:
@@ -36,3 +37,5 @@ figwort:
   citation:
     - cunningham-herbs
     - chevallier-herbal-medicine
+    - csu-poisonous-plants
+    - merck-vet-manual

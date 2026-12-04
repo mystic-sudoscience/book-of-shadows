@@ -53,7 +53,9 @@ carnation:
     - relationships
   toxicity:
     humans: false
-    pets: true
+    dogs: true
+    cats: true
+    horses: true
     notes:
       - may cause severe skin allergies or dermatitis
       - may upset digestion if taken internally
@@ -61,3 +63,4 @@ carnation:
     - morgana-green-witch
     - cunningham-herbs
     - kynes-correspondences
+    - aspca-plants

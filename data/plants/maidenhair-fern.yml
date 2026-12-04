@@ -12,7 +12,8 @@ maidenhair fern:
     - rain magic
   toxicity:
     humans: false
-    pets: false
+    dogs: false
+    cats: false
     notes:
       - avoid if pregnant
       - do not take internally in high doses

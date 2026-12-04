@@ -45,11 +45,16 @@ yew:
     - spirits
   toxicity:
     humans: true
-    pets: true
+    dogs: true
+    cats: true
+    horses: true
+    livestock: true
+    birds: true
     notes:
       - extremely toxic
       - do not take internally under any circumstances
       - wear gloves when handling
+      - all parts except the red flesh around the seed are toxic, even when dried; leaves are most toxic in winter
   holidays:
     - ostara
     - samhain
@@ -59,3 +64,5 @@ yew:
     - cunningham-herbs
     - kynes-correspondences
     - chevallier-herbal-medicine
+    - csu-poisonous-plants
+    - aspca-plants

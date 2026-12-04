@@ -36,7 +36,8 @@ meadowsweet:
     - peace
   toxicity:
     humans: false
-    pets: false
+    dogs: false
+    cats: false
     notes:
       - do not take if allergic to aspirin
   holidays:

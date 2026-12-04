@@ -5,6 +5,9 @@ blue flag:
     - money
   toxicity:
     humans: true
+    dogs: true
+    cats: true
+    horses: true
     notes:
       - toxic
       - avoid if pregnant
@@ -36,3 +39,4 @@ blue flag:
   citation:
     - cunningham-herbs
     - chevallier-herbal-medicine
+    - aspca-plants

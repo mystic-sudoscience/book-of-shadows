@@ -23,7 +23,9 @@ strawberry:
     - visions
   toxicity:
     humans: false
-    pets: false
+    dogs: false
+    cats: false
+    horses: false
   medicinal:
     parts used: leaves, fruit
     key constituents:
@@ -53,3 +55,4 @@ strawberry:
     - morgana-green-witch
     - kynes-correspondences
     - chevallier-herbal-medicine
+    - aspca-plants

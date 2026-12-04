@@ -72,7 +72,8 @@ honeysuckle:
     - psychic ability
   toxicity:
     humans: false
-    pets: true
+    dogs: true
+    cats: true
     notes:
       - do not eat the berries, which are thought to be toxic
   holidays:

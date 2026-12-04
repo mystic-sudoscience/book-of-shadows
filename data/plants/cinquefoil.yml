@@ -74,9 +74,12 @@ cinquefoil:
     - security
   toxicity:
     humans: false
-    pets: false
+    dogs: false
+    cats: false
+    horses: false
   holidays:
     - beltane
   citation:
     - morgana-green-witch
     - kynes-correspondences
+    - aspca-plants

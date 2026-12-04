@@ -6,5 +6,10 @@ cucumber:
     - purity
     - healing
     - chastity
+  toxicity:
+    dogs: false
+    cats: false
+    horses: false
   citation:
     - cunningham-herbs
+    - aspca-plants

@@ -38,6 +38,7 @@ feverfew:
       - eating fresh leaves may cause mouth ulcers
       - do not take with blood-thinning drugs
       - may cause allergic reaction in rare cases
+      - contains sesquiterpene lactones and parthenolide, which can cause allergic skin reactions
   notes: null
   medicinal:
     parts used: aerial parts, leaves
@@ -75,3 +76,4 @@ feverfew:
     - kynes-correspondences
     - chevallier-herbal-medicine
     - riteofritual-apothecary
+    - pubchem

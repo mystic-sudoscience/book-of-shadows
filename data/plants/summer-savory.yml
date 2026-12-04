@@ -10,6 +10,7 @@ summer savory:
     - love
   toxicity:
     humans: false
-    pets: false
+    dogs: false
+    cats: false
   citation:
     - morgana-green-witch

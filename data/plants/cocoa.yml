@@ -40,7 +40,8 @@ cocoa:
     - healing
   toxicity:
     humans: false
-    pets: true
+    dogs: true
+    cats: true
     notes:
       - generally safe for humans as food; contains caffeine and theobromine
       - consult a professional before using medicinally

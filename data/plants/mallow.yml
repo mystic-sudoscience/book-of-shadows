@@ -12,7 +12,8 @@ mallow:
     - exorcism
   toxicity:
     humans: false
-    pets: true
+    dogs: true
+    cats: true
   holidays:
     - beltane
   medicinal:

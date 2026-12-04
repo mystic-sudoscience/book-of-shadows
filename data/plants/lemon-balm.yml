@@ -49,7 +49,9 @@ lemon balm:
     - success
   toxicity:
     humans: false
-    pets: false
+    dogs: false
+    cats: false
+    horses: false
     notes:
       - do not take essential oil internally except under professional supervision
   medicinal:
@@ -104,3 +106,4 @@ lemon balm:
     - kynes-correspondences
     - chevallier-herbal-medicine
     - riteofritual-apothecary
+    - aspca-plants

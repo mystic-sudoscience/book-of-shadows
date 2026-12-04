@@ -15,7 +15,9 @@ nasturtium:
     - creativity
   toxicity:
     humans: false
-    pets: false
+    dogs: false
+    cats: false
+    horses: false
   medicinal:
     parts used: flowers, leaves, seeds
     key constituents:
@@ -39,3 +41,4 @@ nasturtium:
   citation:
     - morgana-green-witch
     - chevallier-herbal-medicine
+    - aspca-plants

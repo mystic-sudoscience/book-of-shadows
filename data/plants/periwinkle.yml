@@ -37,13 +37,15 @@ periwinkle:
     - protection
   toxicity:
     humans: true
-    pets: true
+    dogs: true
+    cats: true
     notes:
       - safe to handle without gloves
       - toxic
       - may cause low blood pressure
       - may cause constipation
       - avoid if pregnant
+      - contains vincamine, which is toxic in large amounts
   medicinal:
     parts used: leaves
     key constituents:
@@ -73,3 +75,4 @@ periwinkle:
     - cunningham-herbs
     - kynes-correspondences
     - chevallier-herbal-medicine
+    - pubchem

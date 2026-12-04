@@ -38,12 +38,15 @@ borage:
     - soothe mind
   toxicity:
     humans: false
-    pets: true
+    dogs: true
+    cats: true
+    horses: true
+    livestock: true
     notes:
       - contains pyrrolizidine alkaloids
       - do not take internally
-      - restricted in some countries
       - seed oil is exempt from these cautions
+      - contains pyrrolizidine alkaloids, which are toxic to horses and livestock
   holidays:
     - summer solstice
   medicinal:
@@ -74,3 +77,6 @@ borage:
     - kynes-correspondences
     - chevallier-herbal-medicine
     - johnson-mystical-stitches
+    - merck-vet-manual
+    - nccih-herbs
+    - aspca-plants

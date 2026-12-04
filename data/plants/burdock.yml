@@ -20,8 +20,14 @@ burdock:
     - protection
     - purification
   toxicity:
+    humans: false
+    dogs: false
+    cats: false
+    horses: false
+    livestock: false
     notes:
       - very rarely causes contact dermatitis
+      - not toxic, but the spiny burs can injure animals' eyes and coats
   medicinal:
     parts used: root, seeds, leaves
     key constituents:
@@ -61,3 +67,4 @@ burdock:
     - kynes-correspondences
     - chevallier-herbal-medicine
     - riteofritual-apothecary
+    - csu-poisonous-plants

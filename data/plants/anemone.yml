@@ -29,10 +29,14 @@ anemone:
     - loss
     - protection
   toxicity:
+    horses: true
+    livestock: true
     notes:
       - fresh plant is toxic
       - do not take internally except under professional supervision
       - avoid if pregnant
+      - contains protoanemonin, which can irritate the skin and eyes
+      - contains protoanemonin, which is toxic to horses and livestock
   medicinal:
     parts used: dried aerial parts
     key constituents:
@@ -57,3 +61,4 @@ anemone:
     - cunningham-herbs
     - kynes-correspondences
     - chevallier-herbal-medicine
+    - csu-poisonous-plants

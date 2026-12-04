@@ -61,6 +61,7 @@ nutmeg:
       - take essential oil internally only under professional supervision
       - toxic and hallucinogenic in excess
       - avoid if pregnant
+      - contains myristicin and safrole, which are toxic in large amounts
   medicinal:
     parts used: seed kernel, fixed oil, essential oil
     key constituents:
@@ -99,3 +100,4 @@ nutmeg:
     - kynes-correspondences
     - chevallier-herbal-medicine
     - riteofritual-apothecary
+    - pubchem

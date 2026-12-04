@@ -2093,3 +2093,73 @@ ACTION_TO_PREPARATION_MAP = {
     "steam inhalation (cough relief)": ["inhalation"],
     "steam inhalation": ["inhalation"],
 }
+
+
+# --- Constituent safety -------------------------------------------------------
+#
+# The safety breakdown for individual constituents lives in data/compounds.yml.
+# Each compound lists, per group, the SAFETY_CATEGORIES that apply to it.
+# Constituents not listed there have no concern recorded yet (not the same as
+# "proven safe"). PubChem tags follow the compound's GHS hazard classes (majority
+# of notifiers) and IARC classification: they describe the pure compound, so a
+# plant that contains it is usually far less hazardous. These fields say how far
+# a compound's hazards carry over to the plants that contain it:
+#   plant warning: false     the hazard comes from the isolated compound or the
+#                            essential oil only; plants get no note for it
+#   compound only: [...]     these categories are for the isolated compound only
+#   not significant in: [...] plants that hold too little of it to matter
+
+SAFETY_CATEGORIES = ["toxic", "toxic in high doses", "irritant", "allergen", "photosensitizer", "carcinogen", "drug interaction"]
+SAFETY_GROUPS = ["humans", "dogs", "cats", "horses", "livestock", "birds"]
+COMPOUND_FIELDS = SAFETY_GROUPS + ["plant warning", "compound only", "not significant in", "notes", "sources", "citation"]
+
+
+def read_compounds():
+    """{compound: entry} from data/compounds.yml."""
+    from data_files import read_collection
+    return read_collection("compounds")
+
+
+def check_compounds():
+    """Problems in data/compounds.yml, as a list of messages."""
+    from data_files import read_collection
+    compounds = read_compounds()
+    plants = read_collection("plants")
+    sources = set(read_collection("bibliography"))
+    errors = []
+    if list(compounds) != sorted(compounds):
+        errors.append("compounds.yml: compounds must be in alphabetical order")
+    for name, entry in compounds.items():
+        where = f"compounds.yml: {name}"
+        entry = entry or {}
+        if name not in CONSTITUENTS:
+            errors.append(f"{where}: not in CONSTITUENTS")
+        errors += [f"{where}: unknown field '{k}'" for k in entry if k not in COMPOUND_FIELDS]
+        used = set()
+        for group in SAFETY_GROUPS:
+            for cat in entry.get(group) or []:
+                if cat not in SAFETY_CATEGORIES:
+                    errors.append(f"{where}: unknown category '{cat}' for {group}")
+                used.add(cat)
+        if not used:
+            errors.append(f"{where}: no category for any group")
+        if entry.get("plant warning", True) not in (True, False):
+            errors.append(f"{where}: plant warning must be true or false")
+        errors += [f"{where}: compound only '{c}' is not one of its categories" for c in entry.get("compound only") or [] if c not in used]
+        for plant in entry.get("not significant in") or []:
+            cons = ((plants.get(plant) or {}).get("medicinal") or {}).get("key constituents") or []
+            if name not in cons:
+                errors.append(f"{where}: not significant in '{plant}', but that plant does not list it")
+        if not entry.get("sources"):
+            errors.append(f"{where}: no sources")
+        errors += [f"{where}: citation '{c}' is not in bibliography.yml" for c in entry.get("citation") or [] if c not in sources]
+        if not entry.get("citation"):
+            errors.append(f"{where}: no citation")
+    return errors
+
+
+if __name__ == "__main__":
+    import sys
+    problems = check_compounds()
+    print("\n".join(problems) or "compounds.yml is valid.")
+    sys.exit(1 if problems else 0)

@@ -56,7 +56,10 @@ nettle:
     - strength
   toxicity:
     humans: false
-    pets: false
+    dogs: false
+    cats: false
+    notes:
+      - contains histamine, which can irritate the skin and eyes
   notes:
     - also known as stinging nettle.
   medicinal:
@@ -116,3 +119,4 @@ nettle:
     - kynes-correspondences
     - chevallier-herbal-medicine
     - riteofritual-apothecary
+    - pubchem

@@ -48,7 +48,9 @@ gardenia:
     - true love
   toxicity:
     humans: false
-    pets: true
+    dogs: true
+    cats: true
+    horses: true
     notes:
       - avoid with diarrhea
       - do not take with prescribed blood pressure medication
@@ -75,3 +77,4 @@ gardenia:
     - morgana-green-witch
     - kynes-correspondences
     - chevallier-herbal-medicine
+    - aspca-plants

@@ -68,7 +68,12 @@ white oak:
     - protection
   toxicity:
     humans: false
-    pets: false
+    dogs: false
+    cats: false
+    horses: true
+    livestock: true
+    notes:
+      - leaves, bark and acorns are toxic to horses and livestock, especially opening buds and green acorns
   holidays:
     - beltane
     - lughnasadh
@@ -80,3 +85,4 @@ white oak:
   citation:
     - morgana-green-witch
     - kynes-correspondences
+    - csu-poisonous-plants

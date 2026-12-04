@@ -70,7 +70,9 @@ lavender:
     - purification
   toxicity:
     humans: false
-    pets: true
+    dogs: true
+    cats: true
+    horses: true
     notes:
       - nontoxic to pets in small amounts
       - do not take essential oil internally except under professional supervision
@@ -129,3 +131,4 @@ lavender:
     - kynes-correspondences
     - chevallier-herbal-medicine
     - riteofritual-apothecary
+    - aspca-plants

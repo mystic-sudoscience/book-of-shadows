@@ -70,12 +70,16 @@ elderberry:
     - witches/witchcraft
   toxicity:
     humans: true
-    pets: true
+    dogs: true
+    cats: true
+    livestock: true
     notes:
       - only the berries are safe for humans to eat if they are cooked
       - do not eat unripe berries
       - avoid if pregnant
       - avoid if nursing
+      - all parts except the ripe berries are toxic, especially wilted leaves and new growth
+      - remove the hard seeds from ripe berries
   medicinal:
     parts used: flowering tops, berries
     key constituents:
@@ -128,3 +132,4 @@ elderberry:
     - chevallier-herbal-medicine
     - riteofritual-apothecary
     - kynes-correspondences
+    - csu-poisonous-plants

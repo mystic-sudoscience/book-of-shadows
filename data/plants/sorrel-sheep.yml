@@ -13,6 +13,9 @@ sorrel, sheep:
     - well-being
   notes:
     - also known as red sorrel, sour weed.
+  toxicity:
+    notes:
+      - contains oxalates; large amounts are toxic, especially to grazing livestock
   medicinal:
     key actions:
       - digestive support
@@ -22,3 +25,4 @@ sorrel, sheep:
       - immune support
   citation:
     - riteofritual-apothecary
+    - csu-poisonous-plants

@@ -35,8 +35,13 @@ walnut:
   notes:
     - per cunningham, causes infertility (kynes lists it for fertility)
   toxicity:
+    dogs: true
+    horses: true
     notes:
       - not for long-term internal use
+      - moldy fallen walnuts are toxic to dogs and can cause seizures
+      - black walnut wood shavings cause laminitis in horses
   citation:
     - cunningham-herbs
     - kynes-correspondences
+    - csu-poisonous-plants

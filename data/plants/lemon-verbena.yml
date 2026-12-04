@@ -10,6 +10,10 @@ lemon verbena:
     - luck
     - clarity
     - amplification
+  toxicity:
+    dogs: true
+    cats: true
+    horses: true
   medicinal:
     parts used: leaves
     key constituents:
@@ -38,3 +42,4 @@ lemon verbena:
     - cunningham-herbs
     - chevallier-herbal-medicine
     - riteofritual-apothecary
+    - aspca-plants

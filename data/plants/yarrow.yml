@@ -71,12 +71,15 @@ yarrow:
     - psychic ability
   toxicity:
     humans: true
-    pets: true
+    dogs: true
+    cats: true
+    horses: true
     notes:
       - mildly toxic to humans
       - avoid if pregnant
       - may cause severe skin allergies or dermatitis
       - use essential oil only under professional supervision
+      - contains sesquiterpene lactones, which can cause allergic skin reactions
   notes:
     - also known as soldier's woundwort.
   medicinal:
@@ -133,3 +136,5 @@ yarrow:
     - chevallier-herbal-medicine
     - riteofritual-apothecary
     - johnson-mystical-stitches
+    - pubchem
+    - aspca-plants

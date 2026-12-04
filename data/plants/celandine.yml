@@ -12,7 +12,7 @@ celandine:
       - toxic
       - use only under professional supervision
       - may cause liver damage in rare cases
-      - restricted in some countries
+      - contains chelidonine, which is toxic in large amounts
   medicinal:
     parts used: aerial parts, latex
     key constituents:
@@ -41,3 +41,5 @@ celandine:
   citation:
     - cunningham-herbs
     - chevallier-herbal-medicine
+    - csu-poisonous-plants
+    - pubchem

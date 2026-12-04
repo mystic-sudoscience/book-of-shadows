@@ -10,7 +10,8 @@ bleeding heart:
     - divination
   toxicity:
     humans: true
-    pets: true
+    dogs: true
+    cats: true
     notes:
       - highly toxic
       - do not take internally

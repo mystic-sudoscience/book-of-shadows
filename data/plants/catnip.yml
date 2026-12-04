@@ -46,6 +46,7 @@ catnip:
     - psychic ability
     - sleep
   toxicity:
+    cats: true
     notes:
       - avoid if pregnant
   holidays:
@@ -84,3 +85,4 @@ catnip:
     - kynes-correspondences
     - chevallier-herbal-medicine
     - riteofritual-apothecary
+    - aspca-plants

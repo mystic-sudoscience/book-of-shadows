@@ -72,7 +72,8 @@ rowan:
     - psychic ability
   toxicity:
     humans: false
-    pets: false
+    dogs: false
+    cats: false
     notes:
       - seeds are toxic; remove before use
   holidays:

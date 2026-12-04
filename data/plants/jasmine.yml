@@ -81,7 +81,9 @@ jasmine:
     - psychic ability
   toxicity:
     humans: false
-    pets: false
+    dogs: false
+    cats: false
+    horses: false
     notes:
       - do not take essential oil internally
   medicinal:
@@ -109,3 +111,4 @@ jasmine:
     - morgana-green-witch
     - kynes-correspondences
     - chevallier-herbal-medicine
+    - aspca-plants

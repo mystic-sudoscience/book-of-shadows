@@ -43,10 +43,13 @@ peony:
     - success
   toxicity:
     humans: true
-    pets: true
+    dogs: true
+    cats: true
+    horses: true
     notes:
       - safe to handle without gloves
   citation:
     - morgana-green-witch
     - kynes-correspondences
     - johnson-mystical-stitches
+    - aspca-plants

@@ -52,7 +52,8 @@ rue:
     - well-being
   toxicity:
     humans: true
-    pets: true
+    dogs: true
+    cats: true
     notes:
       - toxic if ingested
       - wear gloves when handling
@@ -61,6 +62,7 @@ rue:
       - may cause kidney problems
       - avoid if using blood-thinning medications
       - may increase sensitivity to sunlight
+      - contains furanocoumarins and bergapten, which can increase sensitivity to sunlight
   medicinal:
     parts used: aerial parts
     key constituents:
@@ -87,3 +89,4 @@ rue:
     - cunningham-herbs
     - kynes-correspondences
     - chevallier-herbal-medicine
+    - pubchem

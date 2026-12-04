@@ -29,7 +29,8 @@ carrot:
     - grounding
   toxicity:
     humans: false
-    pets: false
+    dogs: false
+    cats: false
     notes:
       - safe for humans as food
       - avoid carrot seed tea if pregnant or trying to conceive

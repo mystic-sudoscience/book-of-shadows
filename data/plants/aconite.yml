@@ -34,12 +34,17 @@ aconite:
     - witches/witchcraft
   toxicity:
     humans: true
-    pets: true
+    dogs: true
+    cats: true
+    horses: true
+    livestock: true
     notes:
-      - highly toxic
+      - all parts are toxic, especially the roots, seeds and leaves before flowering
+      - root has been mistaken for wild horseradish
       - wear gloves when handling
       - use only under professional supervision
-      - restricted in some countries
+      - contains aconitine, which is toxic
+      - contains aconitine, which is toxic to horses and livestock
   holidays:
     - samhain
   medicinal:
@@ -59,3 +64,5 @@ aconite:
     - morgana-green-witch
     - chevallier-herbal-medicine
     - kynes-correspondences
+    - csu-poisonous-plants
+    - pubchem

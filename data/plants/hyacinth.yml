@@ -39,8 +39,12 @@ hyacinth:
     - spiritual protection
     - stress
   toxicity:
+    dogs: true
+    cats: true
+    horses: true
     notes:
       - do not take internally
   citation:
     - cunningham-herbs
     - kynes-correspondences
+    - aspca-plants

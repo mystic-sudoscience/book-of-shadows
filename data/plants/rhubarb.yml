@@ -5,12 +5,17 @@ rhubarb:
     - protection
     - fidelity
   toxicity:
+    dogs: true
+    cats: true
+    horses: true
     notes:
       - avoid if pregnant
       - avoid if nursing
       - do not take during menstruation
       - do not take if prone to gout or kidney stones
       - not suitable for children
+      - contains calcium oxalate, which can irritate the skin and eyes
+      - contains calcium oxalate, which can irritate the mouth and skin of dogs and cats
   medicinal:
     parts used: rhizome
     key constituents:
@@ -43,3 +48,6 @@ rhubarb:
   citation:
     - cunningham-herbs
     - chevallier-herbal-medicine
+    - csu-poisonous-plants
+    - merck-vet-manual
+    - aspca-plants

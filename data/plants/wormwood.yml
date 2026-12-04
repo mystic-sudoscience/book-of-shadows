@@ -60,7 +60,8 @@ wormwood:
     - psychic ability
   toxicity:
     humans: true
-    pets: true
+    dogs: true
+    cats: true
     notes:
       - wear gloves when handling
       - toxic
@@ -69,6 +70,7 @@ wormwood:
       - not for long-term internal use
       - toxic in excess; take only small doses
       - use only under professional supervision
+      - contains thujone, which is toxic in large amounts
   holidays:
     - samhain
   medicinal:
@@ -110,3 +112,4 @@ wormwood:
     - kynes-correspondences
     - chevallier-herbal-medicine
     - riteofritual-apothecary
+    - pubchem

@@ -64,7 +64,8 @@ wild violet:
     - sexuality
   toxicity:
     humans: false
-    pets: false
+    dogs: false
+    cats: false
   notes:
     - also known as blue violet.
   holidays:

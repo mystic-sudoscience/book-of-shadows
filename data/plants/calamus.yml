@@ -14,7 +14,7 @@ calamus:
     humans: true
     notes:
       - toxic, and several plants sold as calamus are very dangerous; do not take internally
-      - restricted in some countries
+      - contains asarone, which is toxic in large amounts
   medicinal:
     parts used: rhizome
     key constituents:
@@ -50,3 +50,4 @@ calamus:
     - cunningham-herbs
     - chevallier-herbal-medicine
     - riteofritual-apothecary
+    - pubchem

@@ -12,9 +12,12 @@ hellebore:
     - exorcism
   toxicity:
     humans: true
-    pets: true
+    dogs: true
+    cats: true
+    horses: true
     notes:
       - all parts are deadly if ingested
       - wear gloves when handling
   citation:
     - morgana-green-witch
+    - aspca-plants

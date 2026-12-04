@@ -22,6 +22,8 @@ licorice:
       - not for long-term internal use
       - do not take internally in high doses
       - avoid large doses with high blood pressure
+      - contains glycyrrhizin, which is toxic in large amounts
+      - contains glycyrrhizin, which can interact with medicines
   medicinal:
     parts used: root
     key constituents:
@@ -68,3 +70,5 @@ licorice:
     - cunningham-herbs
     - chevallier-herbal-medicine
     - riteofritual-apothecary
+    - nccih-herbs
+    - pubchem

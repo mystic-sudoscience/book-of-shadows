@@ -20,7 +20,7 @@ from data_files import collection_names, read_collection
 CHILD_KEYS = ("varieties", "shades", "months")
 
 # Files in data/ that describe the data rather than hold items.
-NOT_ITEMS = {"bibliography", "intention_groups"}
+NOT_ITEMS = {"bibliography", "compounds", "intention_groups"}
 
 # Keys handled separately rather than kept as plain fields.
 SPECIAL_KEYS = {"properties", "core properties", "citation", "correspondences", *CHILD_KEYS}

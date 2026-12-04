@@ -7,5 +7,10 @@ fleabane:
     - purity
     - exorcism
     - chastity
+  toxicity:
+    dogs: true
+    cats: true
+    horses: true
   citation:
     - cunningham-herbs
+    - aspca-plants

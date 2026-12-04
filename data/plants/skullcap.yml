@@ -20,7 +20,8 @@ skullcap:
     - stress
   toxicity:
     humans: false
-    pets: false
+    dogs: false
+    cats: false
     notes:
       - best taken under professional supervision
   holidays:

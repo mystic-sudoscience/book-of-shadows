@@ -55,7 +55,8 @@ valerian:
     - stress
   toxicity:
     humans: false
-    pets: false
+    dogs: false
+    cats: false
     notes:
       - do not drive after taking
       - may cause drowsiness

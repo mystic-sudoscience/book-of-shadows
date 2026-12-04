@@ -12,6 +12,9 @@ caraway:
     - protection
     - protection from theft
   toxicity:
+    dogs: true
+    cats: true
+    horses: true
     notes:
       - do not take essential oil internally except under professional supervision
   medicinal:
@@ -49,3 +52,4 @@ caraway:
   citation:
     - morgana-green-witch
     - chevallier-herbal-medicine
+    - aspca-plants

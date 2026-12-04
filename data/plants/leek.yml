@@ -5,5 +5,14 @@ leek:
     - love
     - protection
     - break hexes
+  toxicity:
+    dogs: true
+    cats: true
+    horses: true
+    livestock: true
+    notes:
+      - toxic to cats and dogs, causing anemia; akita and shiba dogs are especially sensitive
   citation:
     - cunningham-herbs
+    - csu-poisonous-plants
+    - aspca-plants

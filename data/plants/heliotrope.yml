@@ -53,7 +53,9 @@ heliotrope:
     - wealth
   toxicity:
     humans: true
-    pets: true
+    dogs: true
+    cats: true
+    horses: true
     notes:
       - toxic
   holidays:
@@ -62,3 +64,4 @@ heliotrope:
     - morgana-green-witch
     - cunningham-herbs
     - kynes-correspondences
+    - aspca-plants

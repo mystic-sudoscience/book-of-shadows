@@ -11,7 +11,11 @@ poison hemlock:
     - astral travel
   toxicity:
     humans: true
-    pets: true
+    dogs: true
+    cats: true
+    horses: true
+    livestock: true
+    birds: true
     notes:
       - all parts are deadly if ingested
       - burns the skin on contact
@@ -19,7 +23,10 @@ poison hemlock:
       - do not take internally
       - use externally only under professional supervision
       - restricted in many countries
+      - most toxic during early growth
   citation:
     - morgana-green-witch
     - cunningham-herbs
     - chevallier-herbal-medicine
+    - csu-poisonous-plants
+    - aspca-plants

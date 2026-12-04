@@ -66,14 +66,20 @@ st. john's wort:
     - stimulation
   toxicity:
     humans: true
-    pets: true
+    dogs: true
+    cats: true
+    horses: true
+    livestock: true
     notes:
       - toxic in large amounts
       - wear gloves when handling
       - may increase sensitivity to sunlight
       - may interact with prescribed medicines, including blood thinners
       - do not combine with other antidepressants
-      - restricted in some countries
+      - toxic to cattle, sheep and horses, causing severe sun sensitivity
+      - contains hypericin, which can increase sensitivity to sunlight
+      - contains hyperforin, which can interact with medicines
+      - contains hypericin, which can cause sun sensitivity in horses and livestock
   holidays:
     - midsummer's eve
     - summer solstice
@@ -122,3 +128,6 @@ st. john's wort:
     - kynes-correspondences
     - chevallier-herbal-medicine
     - riteofritual-apothecary
+    - csu-poisonous-plants
+    - nccih-herbs
+    - aspca-plants

@@ -1,0 +1,1226 @@
+# Safety of compounds named in plants' `key constituents`. See the Compounds section of README.md.
+aconitine:
+  humans:
+    - toxic
+  horses:
+    - toxic
+  livestock:
+    - toxic
+  notes:
+    - roots, seeds and young leaves hold the most
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/245005
+    - https://poisonousplants.cvmbs.colostate.edu/plant/1
+  citation:
+    - csu-poisonous-plants
+    - pubchem
+alantolactone:
+  humans:
+    - allergen
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/72724
+  citation:
+    - pubchem
+allicin:
+  humans:
+    - irritant
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/65036
+  citation:
+    - pubchem
+aloe-emodin:
+  humans:
+    - irritant
+  plant warning: false
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/10207
+  citation:
+    - pubchem
+aloin:
+  humans:
+    - toxic in high doses
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/9866696
+  citation:
+    - pubchem
+alpha-bisabolol:
+  humans:
+    - allergen
+  plant warning: false
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/1549992
+  citation:
+    - pubchem
+alpha-phellandrene:
+  humans:
+    - allergen
+  plant warning: false
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/7460
+  citation:
+    - pubchem
+alpha-pinene:
+  humans:
+    - toxic in high doses
+    - irritant
+    - allergen
+  plant warning: false
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/6654
+  citation:
+    - pubchem
+alpha-terpinene:
+  humans:
+    - toxic in high doses
+    - allergen
+  plant warning: false
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/7462
+  citation:
+    - pubchem
+amygdalin in seeds:
+  humans:
+    - toxic in high doses
+  horses:
+    - toxic in high doses
+  livestock:
+    - toxic
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/656516
+    - https://poisonousplants.cvmbs.colostate.edu/plant/29
+  citation:
+    - csu-poisonous-plants
+    - pubchem
+anethole:
+  humans:
+    - allergen
+  plant warning: false
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/637563
+  citation:
+    - pubchem
+asarone:
+  humans:
+    - toxic in high doses
+  not significant in:
+    - queen anne's lace
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/636822
+  citation:
+    - pubchem
+atropine:
+  humans:
+    - toxic
+  horses:
+    - toxic
+  livestock:
+    - toxic
+  birds:
+    - toxic
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/174174
+    - https://poisonousplants.cvmbs.colostate.edu/plant/7
+  citation:
+    - csu-poisonous-plants
+    - pubchem
+benzaldehyde:
+  humans:
+    - toxic in high doses
+    - irritant
+    - allergen
+  plant warning: false
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/240
+  citation:
+    - pubchem
+benzyl acetate:
+  humans:
+    - irritant
+  plant warning: false
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/8785
+  citation:
+    - pubchem
+benzyl alcohol:
+  humans:
+    - toxic in high doses
+    - irritant
+    - allergen
+  plant warning: false
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/244
+  citation:
+    - pubchem
+bergapten:
+  humans:
+    - photosensitizer
+    - carcinogen
+    - allergen
+  compound only:
+    - allergen
+    - carcinogen
+  not significant in:
+    - bee balm
+    - fennel
+  notes:
+    - iarc group 2a with uva light
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/2355
+  citation:
+    - pubchem
+beta-caryophyllene:
+  humans:
+    - allergen
+  plant warning: false
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/5281515
+  citation:
+    - pubchem
+caffeine:
+  humans:
+    - toxic in high doses
+    - drug interaction
+  dogs:
+    - toxic
+  cats:
+    - toxic
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/2519
+    - https://www.merckvetmanual.com/toxicology/food-hazards/chocolate-toxicosis-in-animals
+  citation:
+    - merck-vet-manual
+    - pubchem
+calcium oxalate:
+  humans:
+    - irritant
+  dogs:
+    - irritant
+  cats:
+    - irritant
+  notes:
+    - needle-like crystals cause mouth pain and swelling, and skin irritation when handled
+  sources:
+    - https://poisonousplants.cvmbs.colostate.edu/plant/116
+    - https://www.merckvetmanual.com/toxicology/poisonous-plants/houseplants-and-ornamentals-toxic-to-animals
+  citation:
+    - csu-poisonous-plants
+    - merck-vet-manual
+camphene:
+  humans:
+    - irritant
+  plant warning: false
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/6616
+  citation:
+    - pubchem
+camphor:
+  humans:
+    - toxic in high doses
+    - irritant
+    - allergen
+  compound only:
+    - allergen
+  not significant in:
+    - feverfew
+    - hyssop
+    - rosemary
+    - yarrow
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/2537
+  citation:
+    - pubchem
+canadine:
+  humans:
+    - toxic in high doses
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/34458
+  citation:
+    - pubchem
+cannabinoids:
+  dogs:
+    - toxic
+  cats:
+    - toxic
+  sources:
+    - https://www.merckvetmanual.com/toxicology/toxicoses-from-human-recreational-drugs/toxicosis-in-dogs-and-cats-from-tetrahydrocannabinol-thc
+  citation:
+    - merck-vet-manual
+capsaicin:
+  humans:
+    - irritant
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/1548943
+  citation:
+    - pubchem
+cardiac glycosides:
+  humans:
+    - toxic
+    - drug interaction
+  dogs:
+    - toxic
+  cats:
+    - toxic
+  horses:
+    - toxic
+  livestock:
+    - toxic
+  notes:
+    - all animals are susceptible; plants stay toxic when dried
+  sources:
+    - https://poisonousplants.cvmbs.colostate.edu/plant/59
+    - https://www.merckvetmanual.com/toxicology/poisonous-plants/houseplants-and-ornamentals-toxic-to-animals
+  citation:
+    - csu-poisonous-plants
+    - merck-vet-manual
+cardioactive glycosides:
+  humans:
+    - toxic
+    - drug interaction
+  dogs:
+    - toxic
+  cats:
+    - toxic
+  horses:
+    - toxic
+  livestock:
+    - toxic
+  sources:
+    - https://poisonousplants.cvmbs.colostate.edu/plant/59
+    - https://www.merckvetmanual.com/toxicology/poisonous-plants/houseplants-and-ornamentals-toxic-to-animals
+  citation:
+    - csu-poisonous-plants
+    - merck-vet-manual
+carvacrol:
+  humans:
+    - toxic in high doses
+    - irritant
+    - allergen
+  cats:
+    - toxic
+  plant warning: false
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/10364
+    - https://www.merckvetmanual.com/toxicology/toxicoses-from-household-hazards/toxicoses-from-essential-oils-in-animals
+  citation:
+    - merck-vet-manual
+    - pubchem
+carvone:
+  humans:
+    - toxic in high doses
+    - allergen
+  plant warning: false
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/7439
+  citation:
+    - pubchem
+chelidonine:
+  humans:
+    - toxic in high doses
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/197810
+  citation:
+    - pubchem
+cineole:
+  humans:
+    - allergen
+  plant warning: false
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/2758
+  citation:
+    - pubchem
+cinnamaldehyde:
+  humans:
+    - irritant
+    - allergen
+  plant warning: false
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/637511
+  citation:
+    - pubchem
+citral:
+  humans:
+    - irritant
+    - allergen
+  plant warning: false
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/638011
+  citation:
+    - pubchem
+citronellal:
+  humans:
+    - irritant
+    - allergen
+  plant warning: false
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/7794
+  citation:
+    - pubchem
+citronellol:
+  humans:
+    - irritant
+    - allergen
+  plant warning: false
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/8842
+  citation:
+    - pubchem
+convalloside:
+  humans:
+    - toxic
+  dogs:
+    - toxic
+  cats:
+    - toxic
+  horses:
+    - toxic
+  livestock:
+    - toxic
+  sources:
+    - https://poisonousplants.cvmbs.colostate.edu/plant/123
+  citation:
+    - csu-poisonous-plants
+convallotoxin:
+  humans:
+    - toxic
+  dogs:
+    - toxic
+  cats:
+    - toxic
+  horses:
+    - toxic
+  livestock:
+    - toxic
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/441852
+    - https://poisonousplants.cvmbs.colostate.edu/plant/123
+  citation:
+    - csu-poisonous-plants
+    - pubchem
+cyanogenic glycoside hydrangein:
+  humans:
+    - toxic in high doses
+  horses:
+    - toxic in high doses
+  livestock:
+    - toxic
+  sources:
+    - https://poisonousplants.cvmbs.colostate.edu/plant/29
+  citation:
+    - csu-poisonous-plants
+cyanogenic glycosides:
+  humans:
+    - toxic in high doses
+  horses:
+    - toxic in high doses
+  livestock:
+    - toxic
+  notes:
+    - wilted leaves are the most toxic; ruminants are most at risk
+  sources:
+    - https://poisonousplants.cvmbs.colostate.edu/plant/29
+    - https://poisonousplants.cvmbs.colostate.edu/plant/34
+  citation:
+    - csu-poisonous-plants
+digitoxin:
+  humans:
+    - toxic
+    - drug interaction
+  dogs:
+    - toxic
+  cats:
+    - toxic
+  horses:
+    - toxic
+  livestock:
+    - toxic
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/441207
+    - https://poisonousplants.cvmbs.colostate.edu/plant/59
+  citation:
+    - csu-poisonous-plants
+    - pubchem
+digoxin:
+  humans:
+    - toxic
+    - drug interaction
+    - carcinogen
+  dogs:
+    - toxic
+  cats:
+    - toxic
+  horses:
+    - toxic
+  livestock:
+    - toxic
+  compound only:
+    - carcinogen
+  notes:
+    - iarc group 2b (possibly carcinogenic)
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/2724385
+    - https://poisonousplants.cvmbs.colostate.edu/plant/59
+  citation:
+    - csu-poisonous-plants
+    - pubchem
+disulphides:
+  dogs:
+    - toxic
+  cats:
+    - toxic
+  horses:
+    - toxic
+  livestock:
+    - toxic
+  plant warning: false
+  notes:
+    - onion and garlic disulfides destroy red blood cells; cats and cattle are most sensitive
+  sources:
+    - https://poisonousplants.cvmbs.colostate.edu/plant/86
+  citation:
+    - csu-poisonous-plants
+elemicin:
+  humans:
+    - irritant
+    - allergen
+  plant warning: false
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/10248
+  citation:
+    - pubchem
+emodin:
+  humans:
+    - irritant
+  plant warning: false
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/3220
+  citation:
+    - pubchem
+eugenol:
+  humans:
+    - toxic in high doses
+    - irritant
+    - allergen
+  cats:
+    - toxic
+  plant warning: false
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/3314
+    - https://www.merckvetmanual.com/toxicology/toxicoses-from-household-hazards/toxicoses-from-essential-oils-in-animals
+  citation:
+    - merck-vet-manual
+    - pubchem
+frangulin:
+  humans:
+    - toxic in high doses
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/135454
+  citation:
+    - pubchem
+furanocoumarins:
+  humans:
+    - photosensitizer
+  not significant in:
+    - anise
+    - caraway
+    - prickly ash
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/6199
+    - https://pubchem.ncbi.nlm.nih.gov/compound/2355
+  citation:
+    - pubchem
+geraniol:
+  humans:
+    - irritant
+    - allergen
+  plant warning: false
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/637566
+  citation:
+    - pubchem
+glycyrrhizin:
+  humans:
+    - toxic in high doses
+    - drug interaction
+  notes:
+    - large or long-term use can cause irregular heartbeat
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/14982
+    - https://www.nccih.nih.gov/health/licorice-root
+  citation:
+    - nccih-herbs
+    - pubchem
+histamine:
+  humans:
+    - irritant
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/774
+  citation:
+    - pubchem
+humulene:
+  humans:
+    - irritant
+  plant warning: false
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/5281520
+  citation:
+    - pubchem
+hydrastine:
+  humans:
+    - toxic in high doses
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/197835
+  citation:
+    - pubchem
+hyoscine:
+  humans:
+    - toxic
+  horses:
+    - toxic
+  livestock:
+    - toxic
+  birds:
+    - toxic
+  sources:
+    - https://poisonousplants.cvmbs.colostate.edu/plant/7
+    - https://poisonousplants.cvmbs.colostate.edu/plant/6
+  citation:
+    - csu-poisonous-plants
+hyoscyamine:
+  humans:
+    - toxic
+  horses:
+    - toxic
+  livestock:
+    - toxic
+  birds:
+    - toxic
+  sources:
+    - https://poisonousplants.cvmbs.colostate.edu/plant/7
+    - https://poisonousplants.cvmbs.colostate.edu/plant/6
+  citation:
+    - csu-poisonous-plants
+hyperforin:
+  humans:
+    - drug interaction
+  notes:
+    - speeds the breakdown of many medicines, including birth control, warfarin and digoxin
+  sources:
+    - https://www.nccih.nih.gov/health/st-johns-wort
+  citation:
+    - nccih-herbs
+hypericin:
+  humans:
+    - photosensitizer
+  horses:
+    - photosensitizer
+  livestock:
+    - photosensitizer
+  sources:
+    - https://poisonousplants.cvmbs.colostate.edu/plant/43
+  citation:
+    - csu-poisonous-plants
+isopulegone:
+  humans:
+    - toxic
+    - carcinogen
+  compound only:
+    - carcinogen
+  notes:
+    - suspected carcinogen
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/10534862
+  citation:
+    - pubchem
+kava lactones:
+  humans:
+    - toxic in high doses
+  notes:
+    - can harm the liver
+  sources:
+    - https://www.nccih.nih.gov/health/providers/digest/herb-drug-interactions-science
+  citation:
+    - nccih-herbs
+kawain:
+  humans:
+    - toxic in high doses
+  notes:
+    - can harm the liver
+  sources:
+    - https://www.nccih.nih.gov/health/providers/digest/herb-drug-interactions-science
+  citation:
+    - nccih-herbs
+lanatosides:
+  humans:
+    - toxic
+  dogs:
+    - toxic
+  cats:
+    - toxic
+  horses:
+    - toxic
+  livestock:
+    - toxic
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/656630
+    - https://poisonousplants.cvmbs.colostate.edu/plant/59
+  citation:
+    - csu-poisonous-plants
+    - pubchem
+limonene:
+  humans:
+    - irritant
+    - allergen
+  plant warning: false
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/22311
+  citation:
+    - pubchem
+linalool:
+  humans:
+    - irritant
+    - allergen
+  plant warning: false
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/6549
+  citation:
+    - pubchem
+linalyl acetate:
+  humans:
+    - irritant
+    - allergen
+  plant warning: false
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/8294
+  citation:
+    - pubchem
+lobeline:
+  humans:
+    - toxic
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/101616
+  citation:
+    - pubchem
+lupanine:
+  humans:
+    - toxic in high doses
+  horses:
+    - toxic
+  livestock:
+    - toxic
+  sources:
+    - https://poisonousplants.cvmbs.colostate.edu/plant/149
+  citation:
+    - csu-poisonous-plants
+menthol:
+  humans:
+    - irritant
+  plant warning: false
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/1254
+  citation:
+    - pubchem
+menthone:
+  humans:
+    - irritant
+    - allergen
+  plant warning: false
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/26447
+  citation:
+    - pubchem
+methyl cinnamate:
+  humans:
+    - allergen
+  plant warning: false
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/637520
+  citation:
+    - pubchem
+methyl salicylate:
+  humans:
+    - toxic in high doses
+    - irritant
+    - allergen
+  dogs:
+    - toxic in high doses
+  cats:
+    - toxic
+  plant warning: false
+  notes:
+    - wintergreen and birch oils cause aspirin poisoning in pets
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/4133
+    - https://www.merckvetmanual.com/toxicology/toxicoses-from-human-analgesics/toxicoses-from-human-analgesics-in-animals
+  citation:
+    - merck-vet-manual
+    - pubchem
+methylchavicol:
+  humans:
+    - carcinogen
+    - toxic in high doses
+    - allergen
+  plant warning: false
+  notes:
+    - also called estragole; suspected carcinogen
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/8815
+  citation:
+    - pubchem
+myrcene:
+  humans:
+    - carcinogen
+    - irritant
+  plant warning: false
+  notes:
+    - iarc group 2b
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/31253
+  citation:
+    - pubchem
+myristicin:
+  humans:
+    - toxic in high doses
+  not significant in:
+    - parsley
+  notes:
+    - behind nutmeg's hallucinogenic effects in excess
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/4276
+  citation:
+    - pubchem
+nerol:
+  humans:
+    - irritant
+    - allergen
+  plant warning: false
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/643820
+  citation:
+    - pubchem
+nicotine:
+  humans:
+    - toxic
+    - irritant
+  dogs:
+    - toxic
+  cats:
+    - toxic
+  horses:
+    - toxic
+  livestock:
+    - toxic
+  birds:
+    - toxic
+  plant warning: false
+  notes:
+    - absorbed through the skin and lungs as well as by mouth
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/89594
+    - https://poisonousplants.cvmbs.colostate.edu/plant/67
+  citation:
+    - csu-poisonous-plants
+    - pubchem
+oxalates:
+  dogs:
+    - toxic in high doses
+  cats:
+    - toxic in high doses
+  horses:
+    - toxic in high doses
+  livestock:
+    - toxic in high doses
+  notes:
+    - soluble oxalates lower blood calcium and can damage the kidneys
+  sources:
+    - https://poisonousplants.cvmbs.colostate.edu/plant/83
+    - https://www.merckvetmanual.com/toxicology/poisonous-plants/houseplants-and-ornamentals-toxic-to-animals
+  citation:
+    - csu-poisonous-plants
+    - merck-vet-manual
+parthenolide:
+  humans:
+    - allergen
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/6473881
+  citation:
+    - pubchem
+phenols:
+  cats:
+    - toxic
+  plant warning: false
+  notes:
+    - cats lack the enzyme to clear phenolic compounds
+  sources:
+    - https://www.merckvetmanual.com/toxicology/toxicoses-from-household-hazards/toxicoses-from-essential-oils-in-animals
+  citation:
+    - merck-vet-manual
+protoanemonin which forms anemonin on drying:
+  humans:
+    - irritant
+  horses:
+    - toxic
+  livestock:
+    - toxic
+  notes:
+    - blisters the mouth; the dried plant is nontoxic
+  sources:
+    - https://poisonousplants.cvmbs.colostate.edu/plant/88
+  citation:
+    - csu-poisonous-plants
+psoralen:
+  humans:
+    - photosensitizer
+    - irritant
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/6199
+  citation:
+    - pubchem
+pulegone:
+  humans:
+    - toxic
+    - carcinogen
+  dogs:
+    - toxic
+  cats:
+    - toxic
+  compound only:
+    - carcinogen
+  not significant in:
+    - buchu
+  notes:
+    - iarc group 2b; pennyroyal oil has killed pets
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/442495
+    - https://www.merckvetmanual.com/toxicology/toxicoses-from-household-hazards/toxicoses-from-essential-oils-in-animals
+  citation:
+    - merck-vet-manual
+    - pubchem
+pyrrolizidine alkaloids:
+  humans:
+    - toxic
+  horses:
+    - toxic
+  livestock:
+    - toxic
+  notes:
+    - damage the liver, often slowly over long-term use
+  sources:
+    - https://www.merckvetmanual.com/toxicology/pyrrolizidine-alkaloidosis/pyrrolizidine-alkaloidosis-in-animals
+    - https://www.nccih.nih.gov/health/providers/digest/herb-drug-interactions-science
+  citation:
+    - merck-vet-manual
+    - nccih-herbs
+quinidine:
+  humans:
+    - toxic
+    - photosensitizer
+    - drug interaction
+  compound only:
+    - photosensitizer
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/441074
+  citation:
+    - pubchem
+quinine:
+  humans:
+    - toxic in high doses
+    - allergen
+    - drug interaction
+  compound only:
+    - allergen
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/3034034
+  citation:
+    - pubchem
+quinolizidine alkaloids:
+  humans:
+    - toxic in high doses
+  horses:
+    - toxic
+  livestock:
+    - toxic
+  sources:
+    - https://poisonousplants.cvmbs.colostate.edu/plant/149
+  citation:
+    - csu-poisonous-plants
+rhein:
+  humans:
+    - irritant
+  plant warning: false
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/10168
+  citation:
+    - pubchem
+sabinene:
+  humans:
+    - toxic in high doses
+  plant warning: false
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/18818
+  citation:
+    - pubchem
+safranal:
+  humans:
+    - toxic in high doses
+    - irritant
+    - allergen
+  compound only:
+    - irritant
+    - allergen
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/61041
+  citation:
+    - pubchem
+safrole:
+  humans:
+    - carcinogen
+    - toxic in high doses
+  compound only:
+    - carcinogen
+  notes:
+    - iarc group 2b
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/5144
+  citation:
+    - pubchem
+salicin:
+  humans:
+    - allergen
+  plant warning: false
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/439503
+  citation:
+    - pubchem
+salicylaldehyde:
+  humans:
+    - toxic in high doses
+    - irritant
+    - allergen
+  plant warning: false
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/6998
+  citation:
+    - pubchem
+salicylates:
+  dogs:
+    - toxic in high doses
+  cats:
+    - toxic
+  plant warning: false
+  sources:
+    - https://www.merckvetmanual.com/toxicology/toxicoses-from-human-analgesics/toxicoses-from-human-analgesics-in-animals
+  citation:
+    - merck-vet-manual
+salicylic acid:
+  humans:
+    - toxic in high doses
+    - irritant
+    - allergen
+  dogs:
+    - toxic in high doses
+  cats:
+    - toxic
+  plant warning: false
+  notes:
+    - cats take about 40 hours to clear salicylates, dogs about 7
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/338
+    - https://www.merckvetmanual.com/toxicology/toxicoses-from-human-analgesics/toxicoses-from-human-analgesics-in-animals
+  citation:
+    - merck-vet-manual
+    - pubchem
+scillaren a:
+  humans:
+    - toxic
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/441870
+  citation:
+    - pubchem
+sennosides:
+  humans:
+    - toxic in high doses
+    - allergen
+  compound only:
+    - allergen
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/73111
+  citation:
+    - pubchem
+sesquiterpene lactone:
+  humans:
+    - allergen
+  not significant in:
+    - mugwort
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/6473881
+    - https://pubchem.ncbi.nlm.nih.gov/compound/72724
+  citation:
+    - pubchem
+sesquiterpene lactones:
+  humans:
+    - allergen
+  not significant in:
+    - boneset
+    - chicory
+    - dandelion
+    - galangal
+    - wormwood
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/6473881
+    - https://pubchem.ncbi.nlm.nih.gov/compound/72724
+  citation:
+    - pubchem
+sparteine:
+  humans:
+    - toxic in high doses
+  horses:
+    - toxic
+  livestock:
+    - toxic
+  not significant in:
+    - celandine
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/644020
+    - https://poisonousplants.cvmbs.colostate.edu/plant/149
+  citation:
+    - csu-poisonous-plants
+    - pubchem
+tannin:
+  horses:
+    - toxic in high doses
+  livestock:
+    - toxic in high doses
+  plant warning: false
+  sources:
+    - https://poisonousplants.cvmbs.colostate.edu/plant/5
+  citation:
+    - csu-poisonous-plants
+tannins:
+  horses:
+    - toxic in high doses
+  livestock:
+    - toxic in high doses
+  plant warning: false
+  notes:
+    - oak buds and green acorns are the classic cause
+  sources:
+    - https://poisonousplants.cvmbs.colostate.edu/plant/5
+  citation:
+    - csu-poisonous-plants
+terpineol:
+  humans:
+    - irritant
+  plant warning: false
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/17100
+  citation:
+    - pubchem
+thc:
+  humans:
+    - toxic in high doses
+    - drug interaction
+  dogs:
+    - toxic
+  cats:
+    - toxic
+  notes:
+    - poisoning in pets is rarely fatal; signs pass in 1 to 3 days
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/16078
+    - https://www.merckvetmanual.com/toxicology/toxicoses-from-human-recreational-drugs/toxicosis-in-dogs-and-cats-from-tetrahydrocannabinol-thc
+  citation:
+    - merck-vet-manual
+    - pubchem
+theobromine:
+  humans:
+    - toxic in high doses
+  dogs:
+    - toxic
+  cats:
+    - toxic
+  notes:
+    - dogs clear it slowly; dark chocolate and cocoa powder hold the most
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/5429
+    - https://www.merckvetmanual.com/toxicology/food-hazards/chocolate-toxicosis-in-animals
+  citation:
+    - merck-vet-manual
+    - pubchem
+theophylline:
+  humans:
+    - toxic in high doses
+    - drug interaction
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/2153
+  citation:
+    - pubchem
+thujone:
+  humans:
+    - toxic in high doses
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/261491
+  citation:
+    - pubchem
+thymol:
+  humans:
+    - toxic in high doses
+    - irritant
+    - allergen
+  cats:
+    - toxic
+  plant warning: false
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/6989
+    - https://www.merckvetmanual.com/toxicology/toxicoses-from-household-hazards/toxicoses-from-essential-oils-in-animals
+  citation:
+    - merck-vet-manual
+    - pubchem
+tropane alkaloids:
+  humans:
+    - toxic
+  horses:
+    - toxic
+  livestock:
+    - toxic
+  birds:
+    - toxic
+  notes:
+    - seeds hold the most
+  sources:
+    - https://poisonousplants.cvmbs.colostate.edu/plant/7
+    - https://poisonousplants.cvmbs.colostate.edu/plant/6
+  citation:
+    - csu-poisonous-plants
+tyramine:
+  humans:
+    - drug interaction
+  notes:
+    - dangerous with maoi antidepressants
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/5610
+  citation:
+    - pubchem
+umbelliferone:
+  humans:
+    - irritant
+  plant warning: false
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/5281426
+  citation:
+    - pubchem
+vincamine:
+  humans:
+    - toxic in high doses
+  sources:
+    - https://pubchem.ncbi.nlm.nih.gov/compound/15376
+  citation:
+    - pubchem
+xanthines:
+  dogs:
+    - toxic
+  cats:
+    - toxic
+  sources:
+    - https://www.merckvetmanual.com/toxicology/food-hazards/chocolate-toxicosis-in-animals
+  citation:
+    - merck-vet-manual

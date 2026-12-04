@@ -29,6 +29,9 @@ clover, red:
     - money
     - prosperity
     - protection
+  toxicity:
+    notes:
+      - clover infected with black-patch fungus causes heavy drooling in horses
   medicinal:
     key actions:
       - lymphatic support
@@ -37,3 +40,4 @@ clover, red:
     - riteofritual-apothecary
     - johnson-mystical-stitches
     - kynes-correspondences
+    - csu-poisonous-plants

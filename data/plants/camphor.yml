@@ -9,7 +9,9 @@ camphor:
     notes:
       - do not take internally
       - do not use on the faces of small children
-      - restricted in some countries
+      - contains camphor and safrole, which are toxic in large amounts
+      - contains camphor, which can irritate the skin and eyes
+      - contains camphor, which can cause allergic skin reactions
   medicinal:
     parts used: stems, root, wood, leaves, twigs, volatile oil
     key constituents:
@@ -40,3 +42,4 @@ camphor:
   citation:
     - cunningham-herbs
     - chevallier-herbal-medicine
+    - pubchem

@@ -55,6 +55,9 @@ dill:
     - security
     - willpower
   toxicity:
+    dogs: false
+    cats: false
+    horses: false
     notes:
       - do not take essential oil internally except under professional supervision
   notes: null
@@ -97,3 +100,4 @@ dill:
     - kynes-correspondences
     - chevallier-herbal-medicine
     - riteofritual-apothecary
+    - aspca-plants

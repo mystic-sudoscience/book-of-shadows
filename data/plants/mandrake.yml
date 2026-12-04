@@ -55,13 +55,13 @@ mandrake:
     - prosperity
   toxicity:
     humans: true
-    pets: true
+    dogs: true
+    cats: true
     notes:
       - wear gloves when handling
       - toxic
       - do not take internally
       - use externally only under professional supervision
-      - restricted in some countries
   medicinal:
     key actions:
       - emetic

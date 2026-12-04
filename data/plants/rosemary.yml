@@ -81,7 +81,9 @@ rosemary:
     - negativity
   toxicity:
     humans: false
-    pets: true
+    dogs: false
+    cats: false
+    horses: false
     notes:
       - do not take internally in high doses
       - avoid if pregnant
@@ -140,3 +142,4 @@ rosemary:
     - chevallier-herbal-medicine
     - riteofritual-apothecary
     - johnson-mystical-stitches
+    - aspca-plants

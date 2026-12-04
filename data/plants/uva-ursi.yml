@@ -15,7 +15,8 @@ uva ursi:
     - spiritual connections
   toxicity:
     humans: true
-    pets: true
+    dogs: true
+    cats: true
     notes:
       - nontoxic in small amounts
       - avoid if pregnant

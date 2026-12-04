@@ -11,8 +11,11 @@ tulip:
     - protection
   toxicity:
     humans: true
-    pets: true
+    dogs: true
+    cats: true
+    horses: true
     notes:
       - bulbs are toxic to humans; flowers are nontoxic
   citation:
     - morgana-green-witch
+    - aspca-plants

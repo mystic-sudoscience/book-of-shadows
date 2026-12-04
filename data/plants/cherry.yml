@@ -37,8 +37,14 @@ cherry:
     - rebirth/renewal
     - romance
   toxicity:
+    dogs: true
+    cats: true
+    horses: true
+    livestock: true
     notes:
       - seeds are toxic and should not be eaten
+      - leaves, stems and seeds contain cyanide-forming compounds; wilted leaves are the most toxic
+      - ripe fruit flesh is safe
   medicinal:
     parts used: stems, fruit
     key constituents:
@@ -68,3 +74,5 @@ cherry:
     - cunningham-herbs
     - kynes-correspondences
     - chevallier-herbal-medicine
+    - csu-poisonous-plants
+    - aspca-plants

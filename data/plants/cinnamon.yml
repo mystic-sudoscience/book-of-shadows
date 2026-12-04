@@ -70,6 +70,9 @@ cinnamon:
     - justice
     - lust
   toxicity:
+    dogs: false
+    cats: false
+    horses: false
     notes:
       - do not take internally in high doses
       - may cause allergic reaction in rare cases
@@ -121,3 +124,4 @@ cinnamon:
     - kynes-correspondences
     - chevallier-herbal-medicine
     - riteofritual-apothecary
+    - aspca-plants

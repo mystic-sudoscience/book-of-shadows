@@ -45,7 +45,8 @@ mustard:
     - success
   toxicity:
     humans: false
-    pets: true
+    dogs: true
+    cats: true
   medicinal:
     key actions:
       - digestive support

@@ -18,11 +18,14 @@ parsley:
     - purification
   toxicity:
     humans: false
-    pets: true
+    dogs: true
+    cats: true
+    horses: true
     notes:
       - do not take internally in high doses
       - excessive quantities of seeds are toxic
       - do not take seeds if pregnant or with kidney disease
+      - contains bergapten, which can increase sensitivity to sunlight
   medicinal:
     parts used: leaves, root, seeds
     key constituents:
@@ -61,3 +64,5 @@ parsley:
     - cunningham-herbs
     - chevallier-herbal-medicine
     - riteofritual-apothecary
+    - pubchem
+    - aspca-plants

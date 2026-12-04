@@ -68,7 +68,8 @@ lilac:
     - prophecy
   toxicity:
     humans: false
-    pets: true
+    dogs: true
+    cats: true
     notes:
       - nontoxic to pets in small amounts
   holidays:

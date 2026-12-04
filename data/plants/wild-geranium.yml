@@ -12,7 +12,8 @@ wild geranium:
     - protection
   toxicity:
     humans: false
-    pets: false
+    dogs: false
+    cats: false
     notes:
       - take for only a few weeks at a time
   medicinal:

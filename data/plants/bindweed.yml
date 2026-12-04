@@ -9,10 +9,14 @@ bindweed:
     - bind
   toxicity:
     humans: true
-    pets: true
+    dogs: true
+    cats: true
+    horses: true
     notes:
       - leaves are nontoxic to humans but seeds are toxic
+      - toxic to horses, especially the seeds; long-term grazing causes colic
   notes:
     - morning glory
   citation:
     - morgana-green-witch
+    - csu-poisonous-plants

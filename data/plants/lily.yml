@@ -46,10 +46,15 @@ lily:
     - youth
   toxicity:
     humans: true
-    pets: true
+    dogs: false
+    cats: true
+    horses: false
     notes:
       - extremely toxic to cats
       - wear gloves when handling
+      - all parts are toxic to cats, especially the flowers; eating two leaves can be fatal
+      - day lilies are also toxic to cats
+      - not toxic to dogs
   holidays:
     - ostara
   citation:
@@ -57,3 +62,5 @@ lily:
     - cunningham-herbs
     - kynes-correspondences
     - johnson-mystical-stitches
+    - csu-poisonous-plants
+    - aspca-plants

@@ -9,6 +9,7 @@ hops:
     - psychic growth
     - sleep
   toxicity:
+    dogs: true
     notes:
       - may cause depression
       - do not take with depression
@@ -50,3 +51,4 @@ hops:
     - cunningham-herbs
     - chevallier-herbal-medicine
     - riteofritual-apothecary
+    - aspca-plants

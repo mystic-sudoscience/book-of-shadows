@@ -70,7 +70,8 @@ mullein:
     - unity
   toxicity:
     humans: false
-    pets: false
+    dogs: false
+    cats: false
   medicinal:
     parts used: leaves, flowers
     key constituents:

@@ -37,9 +37,12 @@ flax:
     - imbolc
     - samhain
   toxicity:
+    livestock: true
     notes:
       - take seeds with plenty of liquid
       - do not use immature seeds, which may be toxic
+      - all parts contain cyanide-forming compounds; raw linseed meal and oil can be toxic in large amounts
+      - plants can accumulate nitrates
   medicinal:
     parts used: seeds, oil
     key constituents:
@@ -78,3 +81,4 @@ flax:
     - morgana-green-witch
     - kynes-correspondences
     - chevallier-herbal-medicine
+    - csu-poisonous-plants

@@ -64,6 +64,9 @@ chamomile:
     - purification
     - sleep
   toxicity:
+    dogs: true
+    cats: true
+    horses: true
     notes:
       - fresh plant can cause dermatitis
       - do not take essential oil internally except under professional supervision
@@ -127,3 +130,4 @@ chamomile:
     - kynes-correspondences
     - chevallier-herbal-medicine
     - riteofritual-apothecary
+    - aspca-plants

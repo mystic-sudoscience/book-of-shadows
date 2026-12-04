@@ -10,9 +10,12 @@ spurge:
     - protection
   toxicity:
     humans: true
-    pets: true
+    dogs: true
+    cats: true
     notes:
       - wear gloves when handling
       - sap is irritating to the skin
+      - milky sap may blister the skin
   citation:
     - morgana-green-witch
+    - csu-poisonous-plants

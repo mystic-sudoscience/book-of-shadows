@@ -37,7 +37,8 @@ raspberry:
     - release attachments
   toxicity:
     humans: false
-    pets: false
+    dogs: false
+    cats: false
     notes:
       - do not take leaves if pregnant
       - do not take leaves if nursing

@@ -85,11 +85,13 @@ pine:
     - negativity
   toxicity:
     humans: true
-    pets: true
+    dogs: true
+    cats: true
     notes:
       - mildly toxic
       - do not use if prone to allergic skin reactions
       - do not take essential oil internally except under professional supervision
+      - needles and bark of ponderosa, lodgepole and some other pines can cause abortion in cattle
   medicinal:
     parts used: leaves, branches, stems, seeds, essential oil
     key constituents:
@@ -122,3 +124,4 @@ pine:
     - chevallier-herbal-medicine
     - riteofritual-apothecary
     - johnson-mystical-stitches
+    - csu-poisonous-plants

@@ -82,7 +82,9 @@ sage:
     - purification
   toxicity:
     humans: false
-    pets: false
+    dogs: false
+    cats: false
+    horses: false
     notes:
       - avoid if pregnant
       - not for long-term internal use
@@ -139,3 +141,4 @@ sage:
     - chevallier-herbal-medicine
     - riteofritual-apothecary
     - johnson-mystical-stitches
+    - aspca-plants

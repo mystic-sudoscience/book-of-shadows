@@ -3,5 +3,10 @@ alyssum:
   properties:
     - protection
     - anger
+  toxicity:
+    dogs: false
+    cats: false
+    horses: false
   citation:
     - cunningham-herbs
+    - aspca-plants

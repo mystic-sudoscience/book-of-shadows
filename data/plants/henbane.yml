@@ -22,12 +22,17 @@ henbane:
     - astral travel
   toxicity:
     humans: true
-    pets: true
+    dogs: true
+    cats: true
+    horses: true
+    livestock: true
+    birds: true
     notes:
       - all parts are deadly if ingested
       - wear gloves when handling
       - use only under professional supervision
-      - restricted in some countries
+      - contains tropane alkaloids, hyoscyamine and hyoscine, which are toxic
+      - contains tropane alkaloids, hyoscyamine and hyoscine, which are toxic to horses, livestock and birds
   medicinal:
     parts used: leaves, flowering tops
     key constituents:
@@ -57,3 +62,4 @@ henbane:
     - cunningham-herbs
     - kynes-correspondences
     - chevallier-herbal-medicine
+    - csu-poisonous-plants

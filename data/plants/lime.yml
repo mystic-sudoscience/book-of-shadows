@@ -5,5 +5,10 @@ lime:
     - love
     - healing
     - protection
+  toxicity:
+    dogs: true
+    cats: true
+    horses: true
   citation:
     - cunningham-herbs
+    - aspca-plants

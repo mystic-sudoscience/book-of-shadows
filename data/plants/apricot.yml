@@ -5,8 +5,15 @@ apricot:
   properties:
     - love
   toxicity:
+    dogs: true
+    cats: true
+    horses: true
+    livestock: true
     notes:
-      - seeds are highly toxic and should not be eaten
+      - leaves, stems and seeds contain cyanide-forming compounds; wilted leaves are the most toxic
+      - contains amygdalin (in the seeds), which is toxic in large amounts
+      - contains amygdalin (in the seeds), which is toxic to livestock
+      - contains amygdalin (in the seeds), which is toxic to horses in large amounts
   medicinal:
     parts used: fruit, seeds, bark
     key constituents:
@@ -30,3 +37,6 @@ apricot:
   citation:
     - cunningham-herbs
     - chevallier-herbal-medicine
+    - csu-poisonous-plants
+    - pubchem
+    - aspca-plants

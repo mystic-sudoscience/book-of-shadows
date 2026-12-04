@@ -10,7 +10,8 @@ queen anne's lace:
     - beauty
   toxicity:
     humans: false
-    pets: false
+    dogs: false
+    cats: false
     notes:
       - not toxic, but has toxic lookalikes such as poison hemlock; identify with certainty before use
       - may cause mild skin irritation

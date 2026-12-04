@@ -58,11 +58,16 @@ garlic:
     - well-being
   toxicity:
     humans: false
-    pets: true
+    dogs: true
+    cats: true
+    horses: true
+    livestock: true
     notes:
       - avoid if nursing
       - consult a practitioner before giving as medicine to children under 12
       - take on professional advice if using blood-thinning medication
+      - toxic to cats and dogs, causing anemia; akita and shiba dogs are especially sensitive
+      - contains allicin, which can irritate the skin and eyes
   medicinal:
     parts used: bulb, cloves
     key constituents:
@@ -114,3 +119,6 @@ garlic:
     - cunningham-herbs
     - kynes-correspondences
     - chevallier-herbal-medicine
+    - csu-poisonous-plants
+    - pubchem
+    - aspca-plants

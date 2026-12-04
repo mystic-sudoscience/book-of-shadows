@@ -69,7 +69,8 @@ willow:
     - magic
   toxicity:
     humans: false
-    pets: false
+    dogs: false
+    cats: false
     notes:
       - do not take if allergic to aspirin
       - avoid if pregnant
