@@ -66,22 +66,22 @@ bear:
     - protective power
     - spiritual growth
   correspondences:
-    colors:
+    color:
       - black
-    deities:
+    deity:
       - artemis
       - artio
       - brigid
       - diana
-    directions:
+    direction:
       - north
-    elements:
+    element:
       - earth
-    holidays:
-      - yule
-    planets:
+    holiday:
+      - winter solstice
+    planet:
       - moon
-    seasons:
+    season:
       - spring
       - summer
     zodiac:

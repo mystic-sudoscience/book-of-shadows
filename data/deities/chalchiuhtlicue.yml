@@ -20,24 +20,23 @@ chalchiuhtlicue:
     - general weather
     - protection of newborns
   correspondences:
-    animals:
+    imagery:
       - frog
+      - mushroom
+      - scallop
       - snake
-    colors:
+    color:
       - blue
       - white
-    crystals:
+    crystal:
       - jade
       - turquoise
-    directions:
+    direction:
       - east
-    elements:
-      - water :ec - mexico)
-    plants:
+    element:
+      - water
+    plant:
       - amaranth
-      - mushroom
       - reed
-    sea:
-      - scallop
   citation:
     - kynes-correspondences

@@ -4,8 +4,8 @@ cedar:
   parts used: leaves, bark
   planet: sun
   element: fire
-  moon phase: waning
-  zodiac sign: sagittarius, leo
+  moon: waning
+  zodiac: sagittarius, leo
   chakra: solar plexus, root, sacral, third eye, crown
   properties:
     - afterlife
@@ -91,11 +91,11 @@ cedar:
       - avoid if pregnant
       - do not take essential oil internally except under professional supervision
       - for external or ritual use only; some species are toxic
-  holidays:
+  holiday:
     - beltane
     - imbolc
-    - mabon
-    - yule
+    - autumn equinox
+    - winter solstice
   medicinal:
     parts used: leaves, wood, essential oil
     key constituents:

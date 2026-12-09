@@ -50,8 +50,8 @@ cattle:
         - funeral rites
         - physical needs
       correspondences:
-        deities:
-          - )uno
+        deity:
+          - juno
           - anat
           - aphrodite
           - banba
@@ -69,15 +69,15 @@ cattle:
           - maeve
           - manannan
           - nut
-          - them orrigan
-        elements:
+          - morrigan
+        element:
           - water
-        holidays:
+        holiday:
           - beltane
           - samhain
         moon:
           - full
-        planets:
+        planet:
           - earth
     ox:
       energy:
@@ -93,7 +93,7 @@ cattle:
       notes:
         - controlled power
       correspondences:
-        deities:
+        deity:
           - apollo
           - artemis
           - athena
@@ -104,7 +104,7 @@ cattle:
           - ptah
           - selene
           - set
-        seasons:
+        season:
           - winter
         zodiac:
           - pisces
@@ -112,5 +112,9 @@ cattle:
     white bull:
       properties:
         - moon magic
+    calf:
+      correspondences:
+        holiday:
+          - lughnasadh
   citation:
     - kynes-correspondences

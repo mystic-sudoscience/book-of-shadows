@@ -37,12 +37,12 @@ blue jay:
     - develop and use skills appropriately
     - use power wisely
   correspondences:
-    deities:
+    deity:
       - gaia
       - mars
-    elements:
+    element:
       - earth
-    planets:
+    planet:
       - mercury
   citation:
     - kynes-correspondences

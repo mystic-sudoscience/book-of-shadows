@@ -4,8 +4,8 @@ sweet woodruff:
   parts used: stems, leaves, flowers
   planet: mars
   element: fire
-  moon phase: waxing
-  zodiac sign: aries
+  moon: waxing
+  zodiac: aries
   chakra: solar plexus
   properties:
     - balance
@@ -41,7 +41,7 @@ sweet woodruff:
       - excessive doses can cause internal bleeding
       - do not use with medication for circulatory problems
       - avoid if pregnant
-  holidays:
+  holiday:
     - beltane
     - walpurgis
   medicinal:

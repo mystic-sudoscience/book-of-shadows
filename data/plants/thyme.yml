@@ -4,8 +4,8 @@ thyme:
   parts used: leaves
   planet: venus
   element: water, air
-  moon phase: new
-  zodiac sign: aries, capricorn, libra, taurus, cancer
+  moon: new
+  zodiac: aries, capricorn, libra, taurus, cancer
   chakra: throat, heart, third eye
   properties:
     - adaptability
@@ -70,7 +70,7 @@ thyme:
     notes:
       - do not take essential oil internally
       - do not use essential oil externally if pregnant
-  holidays:
+  holiday:
     - summer solstice
     - walpurgis
   medicinal:

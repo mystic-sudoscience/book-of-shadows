@@ -11,7 +11,7 @@ ladybug:
     - obstacles
     - wishes
   correspondences:
-    elements:
+    element:
       - fire
   citation:
     - kynes-correspondences

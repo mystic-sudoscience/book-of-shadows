@@ -49,7 +49,8 @@ apollo:
     - wisdom
     - youth
   correspondences:
-    animals:
+    imagery:
+      - bee
       - cattle (ox)
       - chicken (rooster)
       - crane
@@ -65,27 +66,29 @@ apollo:
       - porpoise
       - quail
       - raven
-      - "snake insects elm isc.: bee"
+      - snake
       - swan
       - vulture
       - wolf
-    crystals:
+    crystal:
       - amber
       - sapphire
-    holidays:
+    holiday:
       - summer solstice
-      - yule
-    numbers:
+      - winter solstice
+    number:
       - 1
-    planets:
+    planet:
       - sun
-    plants:
+    plant:
       - anise
       - apple
       - aspen
       - beech
-      - cypress walnut
-      - "herb el garden: heliotrope"
+      - cypress
+      - elm
+      - walnut
+      - heliotrope
       - hyacinth
       - laurel
       - lily of the valley
@@ -94,7 +97,7 @@ apollo:
       - olive
       - palm
       - sunflower
-    seasons:
+    season:
       - summer
     zodiac:
       - gemini

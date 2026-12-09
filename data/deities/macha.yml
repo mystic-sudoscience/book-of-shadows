@@ -31,21 +31,21 @@ macha:
   notes:
     - crone magic
   correspondences:
-    animals:
+    imagery:
       - crow
       - horse
       - raven
-    colors:
+    color:
       - blue
-    directions:
+    direction:
       - south
-    holidays:
+    holiday:
       - samhain
     moon:
       - waning
-    planets:
+    planet:
       - mars
-    plants:
+    plant:
       - apple
       - ash
       - belladonna

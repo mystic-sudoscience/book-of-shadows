@@ -67,9 +67,9 @@ myrtle:
     preparations:
       - infusion
       - essential oil
-  holidays:
+  holiday:
     - lughnasadh
-    - mabon
+    - autumn equinox
   citation:
     - cunningham-herbs
     - kynes-correspondences

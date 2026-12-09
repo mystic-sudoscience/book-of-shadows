@@ -4,8 +4,8 @@ basil:
   parts used: leaves
   planet: mars, venus
   element: fire
-  moon phase: waxing
-  zodiac sign: aries, scorpio, sagittarius
+  moon: waxing
+  zodiac: aries, scorpio, sagittarius
   chakra: root, solar plexus, heart, throat
   properties:
     - attract luck
@@ -94,7 +94,7 @@ basil:
       - avoid if nursing
       - do not give internally to infants or toddlers
       - do not take essential oil internally
-  holidays:
+  holiday:
     - imbolc
   medicinal:
     parts used: leaves, flowering tops, essential oil

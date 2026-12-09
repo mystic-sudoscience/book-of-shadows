@@ -32,20 +32,19 @@ njord:
     - travel
     - wealth
   correspondences:
-    animals:
+    imagery:
       - seagull
-      - swanmalachite
-    crystals:
+      - swan
+    crystal:
       - amber
       - jet
-    elements:
+      - malachite
+    element:
       - fire
       - water
-    numbers:
-      - n gemstones
-    seasons:
+    season:
       - summer
-    times:
+    time:
       - dusk
     zodiac:
       - libra

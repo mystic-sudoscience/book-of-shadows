@@ -28,5 +28,14 @@ pig:
     - wealth
   notes:
     - knowledge of past lives
+  varieties:
+    sow:
+      correspondences:
+        deity:
+          - astarte
+          - cerridwen
+          - freya
+          - nut
+          - set
   citation:
     - kynes-correspondences

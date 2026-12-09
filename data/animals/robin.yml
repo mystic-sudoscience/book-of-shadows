@@ -12,18 +12,18 @@ robin:
   notes:
     - wisdom of change
   correspondences:
-    chakras:
+    chakra:
       - throat
-    deities:
+    deity:
       - belenus
-    elements:
+    element:
       - fire
-    holidays:
+    holiday:
       - imbolc
       - new year's day
       - summer solstice
-      - yule
-    seasons:
+      - winter solstice
+    season:
       - spring
     zodiac:
       - aries

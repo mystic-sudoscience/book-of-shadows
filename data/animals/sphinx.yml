@@ -15,15 +15,15 @@ sphinx:
   notes:
     - general magic
   correspondences:
-    deities:
+    deity:
       - astarte
       - athena
       - horus
       - isis
       - osiris
-    elements:
+    element:
       - air
-    planets:
+    planet:
       - sun
     zodiac:
       - leo

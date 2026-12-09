@@ -3,8 +3,8 @@ parsley:
   parts used: leaves
   planet: mercury
   element: air, earth
-  moon phase: new
-  zodiac sign: gemini, cancer
+  moon: new
+  zodiac: gemini, cancer
   chakra: root, heart
   properties:
     - ancestral connections

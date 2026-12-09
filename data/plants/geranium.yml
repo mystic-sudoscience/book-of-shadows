@@ -57,7 +57,7 @@ geranium:
     - relationships
     - security
     - spirituality
-  holidays:
+  holiday:
     - walpurgis
   toxicity:
     dogs: true

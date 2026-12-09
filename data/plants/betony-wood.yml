@@ -2,7 +2,7 @@ betony, wood:
   botanical name: Stachys officinalis
   planet: jupiter
   element: fire
-  zodiac sign: virgo
+  zodiac: virgo
   chakra: crown, root
   properties:
     - anxiety
@@ -106,8 +106,8 @@ betony, wood:
       - none known
     contraindications:
       - none known
-  holidays:
-    - midsummer's eve
+  holiday:
+    - midsummer
   citation:
     - cunningham-herbs
     - kynes-correspondences

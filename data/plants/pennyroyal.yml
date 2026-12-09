@@ -4,8 +4,8 @@ pennyroyal:
   parts used: leaves, stems, flowers
   planet: mars, earth
   element: fire
-  moon phase: waxing
-  zodiac sign: libra, scorpio
+  moon: waxing
+  zodiac: libra, scorpio
   chakra: root, solar plexus, throat
   properties:
     - anxiety
@@ -92,7 +92,7 @@ pennyroyal:
     contraindications:
       - pregnancy
       - heavy menstrual bleeding
-  holidays:
+  holiday:
     - walpurgis
   citation:
     - morgana-green-witch

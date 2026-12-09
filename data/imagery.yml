@@ -15,7 +15,7 @@ antler:
     - rebirth/renewal
     - virility
   correspondences:
-    animals:
+    imagery:
       - deer
   citation:
     - johnson-mystical-stitches
@@ -34,7 +34,7 @@ bird claw:
     - protection
     - strength
   correspondences:
-    animals:
+    imagery:
       - chicken
   citation:
     - johnson-mystical-stitches
@@ -105,7 +105,7 @@ circle:
     - beginnings
     - universal energy
   correspondences:
-    numbers:
+    number:
       - 0
   citation:
     - johnson-mystical-stitches
@@ -238,7 +238,7 @@ eight-pointed star:
   notes:
     - related to the compass rose; also used as the star of lakshmi and the star of ishtar/inanna.
   correspondences:
-    numbers:
+    number:
       - 8
   citation:
     - johnson-mystical-stitches
@@ -321,7 +321,7 @@ heptagram:
   notes:
     - seven-pointed star; also known as the septagram. tied to the seven days, seven classical planets, and seven alchemical metals.
   correspondences:
-    numbers:
+    number:
       - 7
   citation:
     - johnson-mystical-stitches
@@ -334,7 +334,7 @@ hexagram:
   notes:
     - six-pointed star; also known as the seal of solomon and the shield of david.
   correspondences:
-    numbers:
+    number:
       - 6
   citation:
     - johnson-mystical-stitches
@@ -495,7 +495,7 @@ octahedron:
     - quick mind
   citation:
     - johnson-mystical-stitches
-oyster and pearl:
+pearl:
   type: animal part
   properties:
     - beauty
@@ -512,7 +512,7 @@ pentagram:
   notes:
     - five-pointed star
   correspondences:
-    numbers:
+    number:
       - 5
   citation:
     - johnson-mystical-stitches
@@ -608,7 +608,7 @@ square:
     - stability
     - support
   correspondences:
-    numbers:
+    number:
       - 4
   citation:
     - johnson-mystical-stitches
@@ -665,7 +665,7 @@ triangle:
     - unite mind, body, and spirit
     - unity
   correspondences:
-    numbers:
+    number:
       - 3
   citation:
     - johnson-mystical-stitches
@@ -683,7 +683,7 @@ triskelion:
   properties:
     - luck
   correspondences:
-    numbers:
+    number:
       - 3
   citation:
     - johnson-mystical-stitches

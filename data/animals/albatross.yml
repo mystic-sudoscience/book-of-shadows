@@ -34,7 +34,7 @@ albatross:
     - clarity over time
     - quests
   correspondences:
-    elements:
+    element:
       - air
       - water
     zodiac:

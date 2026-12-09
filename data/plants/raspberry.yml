@@ -4,8 +4,8 @@ raspberry:
   parts used: leaves, fruit
   planet: moon, venus
   element: water
-  moon phase: full
-  zodiac sign: cancer, pisces, scorpio
+  moon: full
+  zodiac: cancer, pisces, scorpio
   chakra: root
   properties:
     - attraction

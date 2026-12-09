@@ -4,8 +4,8 @@ galangal:
   parts used: root, flowers, leaves, fruit
   planet: mars
   element: fire
-  moon phase: waxing
-  zodiac sign: aries
+  moon: waxing
+  zodiac: aries
   chakra: sacral
   properties:
     - astral realm
@@ -111,7 +111,7 @@ galangal:
       - decoction
       - powder
       - tincture
-  holidays:
+  holiday:
     - summer solstice
   citation:
     - morgana-green-witch

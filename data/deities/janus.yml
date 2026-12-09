@@ -28,16 +28,16 @@ janus:
     - success
     - travel
   correspondences:
-    holidays:
+    holiday:
       - new year's day
-      - yule
-    numbers:
+      - winter solstice
+    number:
       - 12
-    planets:
+    planet:
       - moon
-    plants:
+    plant:
       - oak
-    times:
+    time:
       - dawn
     zodiac:
       - gemini

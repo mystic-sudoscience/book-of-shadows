@@ -8,9 +8,9 @@ lapwing:
   notes:
     - deceit
   correspondences:
-    deities:
+    deity:
       - gwydion
-    holidays:
-      - yule
+    holiday:
+      - winter solstice
   citation:
     - kynes-correspondences

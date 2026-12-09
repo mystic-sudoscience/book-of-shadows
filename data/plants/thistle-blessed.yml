@@ -2,7 +2,7 @@ thistle, blessed:
   botanical name: Centaurea benedicta
   planet: sun, mars
   element: fire
-  zodiac sign: aries
+  zodiac: aries
   chakra: solar plexus
   properties:
     - blessings
@@ -25,8 +25,8 @@ thistle, blessed:
         - galactagogue
     uses:
       - colds
-  holidays:
-    - yule
+  holiday:
+    - winter solstice
   citation:
     - riteofritual-apothecary
     - kynes-correspondences

@@ -53,7 +53,7 @@ freya:
   notes:
     - general magic
   correspondences:
-    animals:
+    imagery:
       - boar
       - cat
       - dove
@@ -61,26 +61,27 @@ freya:
       - goat
       - hare
       - lynx
-      - pig (soiv)
+      - pig (sow)
       - raven
       - spider
-    crystals:
+      - pearl
+    crystal:
       - amber
-    elements:
+    element:
       - fire
-    holidays:
+    holiday:
       - beltane
       - lughnasadh
-    numbers:
+    number:
       - 6
-    planets:
+    planet:
       - moon
-    plants:
+    plant:
       - alder
       - apple
       - beech
       - birch
-      - blackberry/bram ble
+      - blackberry
       - cowslip
       - daisy
       - elder
@@ -89,10 +90,9 @@ freya:
       - mistletoe
       - rose
       - spindletree
-      - strawberry prim rose
-    sea:
-      - pearl
-    weekdays:
+      - strawberry
+      - primrose
+    weekday:
       - friday
     zodiac:
       - capricorn

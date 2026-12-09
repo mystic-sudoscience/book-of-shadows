@@ -4,7 +4,7 @@ allspice:
   parts used: berries
   planet: mars, uranus
   element: fire
-  zodiac sign: aries, scorpio
+  zodiac: aries, scorpio
   chakra: sacral
   properties:
     - amplification
@@ -69,7 +69,7 @@ allspice:
       - diarrhea
       - menopausal symptoms
       - high blood pressure
-  holidays:
+  holiday:
     - samhain
   citation:
     - cunningham-herbs

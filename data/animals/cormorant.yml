@@ -12,9 +12,9 @@ cormorant:
   notes:
     - burial customs
   correspondences:
-    elements:
+    element:
       - water
-    holidays:
-      - ostara
+    holiday:
+      - spring equinox
   citation:
     - kynes-correspondences

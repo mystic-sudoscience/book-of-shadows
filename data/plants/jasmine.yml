@@ -4,8 +4,8 @@ jasmine:
   parts used: flowers, leaves
   planet: moon
   element: water
-  moon phase: full
-  zodiac sign: pisces
+  moon: full
+  zodiac: pisces
   chakra: third eye
   properties:
     - affection

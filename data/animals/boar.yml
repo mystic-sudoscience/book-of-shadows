@@ -51,7 +51,7 @@ boar:
     - find truth
     - spiritual authority
   correspondences:
-    deities:
+    deity:
       - arawn
       - ares
       - arianrhod
@@ -66,12 +66,12 @@ boar:
       - nut
       - set
       - vishnu
-    elements:
+    element:
       - earth
-    holidays:
+    holiday:
       - samhain
-      - yule
-    plants:
+      - winter solstice
+    plant:
       - oak
   citation:
     - kynes-correspondences

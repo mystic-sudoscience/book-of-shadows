@@ -66,12 +66,12 @@ sun:
     - solar energy
     - solar magic
   correspondences:
-    holidays:
-      - mabon
-      - ostara
+    holiday:
+      - autumn equinox
+      - spring equinox
       - summer solstice
       - walpurgis
-      - yule
+      - winter solstice
   citation:
     - kynes-correspondences
     - johnson-mystical-stitches
@@ -144,7 +144,7 @@ moon:
     - psychic ability
     - subconscious
   correspondences:
-    holidays:
+    holiday:
       - beltane
       - imbolc
       - lughnasadh
@@ -270,7 +270,7 @@ earth:
     - revenge
     - spirits
   correspondences:
-    holidays:
+    holiday:
       - earth day
       - walpurgis
   citation:

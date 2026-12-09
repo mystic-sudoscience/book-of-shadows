@@ -4,8 +4,8 @@ lily:
   parts used: flowers
   planet: moon
   element: water
-  moon phase: waning
-  zodiac sign: cancer
+  moon: waning
+  zodiac: cancer
   chakra: heart
   properties:
     - afterlife
@@ -56,8 +56,8 @@ lily:
       - all parts are toxic to cats, especially the flowers; eating two leaves can be fatal
       - day lilies are also toxic to cats
       - not toxic to dogs
-  holidays:
-    - ostara
+  holiday:
+    - spring equinox
   citation:
     - morgana-green-witch
     - cunningham-herbs

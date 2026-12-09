@@ -17,15 +17,15 @@ the green man:
   notes:
     - male fertility
   correspondences:
-    elements:
+    element:
       - earth
-    holidays:
+    holiday:
       - beltane
       - imbolc
-      - mabon
-      - ostara
-      - yule
-    plants:
+      - autumn equinox
+      - spring equinox
+      - winter solstice
+    plant:
       - oak
   citation:
     - kynes-correspondences

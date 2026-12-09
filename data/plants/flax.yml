@@ -4,8 +4,8 @@ flax:
   parts used: seeds, flowers
   planet: venus, mercury
   element: earth, fire
-  moon phase: waxing
-  zodiac sign: taurus
+  moon: waxing
+  zodiac: taurus
   chakra: third eye, heart
   properties:
     - authority
@@ -34,7 +34,7 @@ flax:
     - protection
     - psychic ability
   notes: null
-  holidays:
+  holiday:
     - imbolc
     - samhain
   toxicity:

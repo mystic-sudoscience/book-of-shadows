@@ -4,8 +4,8 @@ witch hazel:
   parts used: flowers, leaves, bark
   planet: saturn
   element: fire
-  moon phase: waning
-  zodiac sign: capricorn
+  moon: waning
+  zodiac: capricorn
   chakra: solar plexus
   properties:
     - anxiety
@@ -42,7 +42,7 @@ witch hazel:
     cats: true
     notes:
       - take internally only under professional supervision
-  holidays:
+  holiday:
     - samhain
   medicinal:
     parts used: leaves, bark, twigs

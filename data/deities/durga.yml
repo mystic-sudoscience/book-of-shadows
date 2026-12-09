@@ -35,21 +35,20 @@ durga:
   notes:
     - morality
   correspondences:
-    animals:
-      - buffalo/bison
+    imagery:
+      - buffalo
       - lion
       - tiger
-    colors:
+      - conch
+    color:
       - yellow
-    elements:
+    element:
       - fire
-    holidays:
+    holiday:
       - samhain
-    planets:
+    planet:
       - mars
       - saturn
-    sea:
-      - conch
     zodiac:
       - aries
       - leo

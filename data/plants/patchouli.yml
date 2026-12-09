@@ -2,7 +2,7 @@ patchouli:
   botanical name: Pogostemon cablin
   planet: saturn
   element: earth
-  zodiac sign: taurus, virgo, scorpio
+  zodiac: taurus, virgo, scorpio
   chakra: heart, third eye
   properties:
     - activate/awaken
@@ -177,7 +177,7 @@ patchouli:
     contraindications:
       - haemophilia and other bleeding disorders
       - major surgery
-  holidays:
+  holiday:
     - samhain
   citation:
     - cunningham-herbs

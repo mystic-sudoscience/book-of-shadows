@@ -30,18 +30,18 @@ ceres:
     - growth
     - nurture
   correspondences:
-    crystals:
+    crystal:
       - emerald
-    elements:
+    element:
       - earth
-    holidays:
+    holiday:
       - lughnasadh
-    numbers:
+    number:
       - 2
-    planets:
+    planet:
       - earth
       - saturn
-    plants:
+    plant:
       - barley
       - corn
       - laurel
@@ -54,6 +54,6 @@ ceres:
       - wheat
       - willow
     zodiac:
-      - cancer id flowers
+      - cancer
   citation:
     - kynes-correspondences

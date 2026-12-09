@@ -12,14 +12,14 @@ hel:
     - otherworld/underworld
     - warrior energy
   correspondences:
-    holidays:
+    holiday:
       - samhain
-      - yule
-    numbers:
+      - winter solstice
+    number:
       - 9
-    planets:
+    planet:
       - pluto
-    plants:
+    plant:
       - ash
       - beech
       - elder

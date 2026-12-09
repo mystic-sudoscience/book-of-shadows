@@ -4,8 +4,8 @@ ivy:
   parts used: leaves, stems
   planet: saturn
   element: water
-  moon phase: waning
-  zodiac sign: scorpio
+  moon: waning
+  zodiac: scorpio
   chakra: third eye
   properties:
     - attachments
@@ -130,12 +130,12 @@ ivy:
     contraindications:
       - gastritis or stomach ulcers
       - children under 2
-  holidays:
+  holiday:
     - beltane
-    - hunting of the wren
-    - mabon
+
+    - autumn equinox
     - saturnalia
-    - yule
+    - winter solstice
   citation:
     - morgana-green-witch
     - cunningham-herbs

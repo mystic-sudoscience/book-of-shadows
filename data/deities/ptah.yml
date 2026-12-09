@@ -21,8 +21,9 @@ ptah:
     - stability
     - wishes
   correspondences:
-    animals:
-      - cattle (bull, ox)
+    imagery:
+      - cattle (bull)
+      - cattle (ox)
     zodiac:
       - taurus
   citation:

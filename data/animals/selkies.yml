@@ -18,10 +18,10 @@ selkies:
     - shapeshifting
     - raise storms
   correspondences:
-    elements:
+    element:
       - earth
       - water
-    holidays:
-      - midsummer's eve
+    holiday:
+      - midsummer
   citation:
     - kynes-correspondences

@@ -15,9 +15,9 @@ chickadee:
     - attitudes
     - understand moods
   correspondences:
-    numbers:
+    number:
       - 7
-    seasons:
+    season:
       - spring
   citation:
     - kynes-correspondences

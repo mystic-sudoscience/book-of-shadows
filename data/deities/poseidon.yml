@@ -40,34 +40,32 @@ poseidon:
     - animal fertility
     - ocean storms
   correspondences:
-    animals:
+    imagery:
       - cattle (bull)
       - dolphin
       - horse
       - porpoise
       - sea horse
       - sheep (ram )
-    crystals:
+      - pearl
+      - triton
+    crystal:
       - beryl
       - salt (sea)
-    elements:
+    element:
       - water
-    numbers:
+    number:
       - 8
-      - n
-    planets:
+    planet:
       - neptune
-    plants:
+    plant:
       - ash
-      - blackberry/bram ble gemstones el
+      - blackberry
       - olive
       - pine
       - reed
       - spruce
       - willow
-    sea:
-      - pearl
-      - triton
     zodiac:
       - pisces
       - taurus

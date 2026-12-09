@@ -4,8 +4,8 @@ dill:
   parts used: seeds, leaves
   planet: mercury, jupiter
   element: fire
-  moon phase: waning
-  zodiac sign: cancer, gemini, scorpio, leo, virgo
+  moon: waning
+  zodiac: cancer, gemini, scorpio, leo, virgo
   chakra: root, sacral, third eye
   properties:
     - desire
@@ -128,7 +128,7 @@ dill:
       - may in theory change how some drugs are broken down
     contraindications:
       - none known
-  holidays:
+  holiday:
     - walpurgis
   citation:
     - morgana-green-witch

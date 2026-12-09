@@ -21,15 +21,15 @@ gwydion:
   notes:
     - power of trickery
   correspondences:
-    animals:
+    imagery:
       - deer (stag)
-      - dog ( greyhound )
+      - dog (greyhound)
       - horse
       - lapwing
       - pig
       - wolf
-    plants:
-      - clover
       - mushroom
+    plant:
+      - clover
   citation:
     - kynes-correspondences

@@ -8,9 +8,9 @@ prairie dog:
     - support
     - touch
   correspondences:
-    elements:
+    element:
       - earth
-    seasons:
+    season:
       - spring
       - summer
   citation:

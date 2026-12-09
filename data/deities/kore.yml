@@ -12,13 +12,13 @@ kore:
     - purity
     - youth
   correspondences:
-    elements:
+    element:
       - earth
-    holidays:
+    holiday:
       - lughnasadh
-      - mabon
+      - autumn equinox
       - twelfth night
-    seasons:
+    season:
       - spring
     zodiac:
       - virgo

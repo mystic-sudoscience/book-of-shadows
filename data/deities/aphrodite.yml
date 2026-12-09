@@ -39,7 +39,7 @@ aphrodite:
     - sex magic
     - sexuality
   correspondences:
-    animals:
+    imagery:
       - cattle (cow)
       - deer (stag)
       - dolphin
@@ -54,21 +54,23 @@ aphrodite:
       - sparrow
       - swallow
       - swan
-    crystals:
+      - pearl
+      - scallop
+    crystal:
       - salt (sea)
-    elements:
+    element:
       - water
-    holidays:
+    holiday:
       - beltane
-      - ostara
-      - yule
-    metals:
+      - spring equinox
+      - winter solstice
+    metal:
       - copper
-    numbers:
+    number:
       - 1
-    planets:
+    planet:
       - uranus
-    plants:
+    plant:
       - anemone
       - apple
       - cinnamon
@@ -80,17 +82,14 @@ aphrodite:
       - marjoram
       - myrrh
       - myrtle
-      - orrisroot
+      - orris
       - palm
       - periwinkle
       - rose
       - rowan
       - violet
       - walnut
-    sea:
-      - pearl
-      - scallop
-    weekdays:
+    weekday:
       - friday
     zodiac:
       - capricorn

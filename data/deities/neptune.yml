@@ -20,27 +20,26 @@ neptune:
     - sex magic
     - wisdom
   correspondences:
-    animals:
+    imagery:
       - dolphin
       - horse
       - porpoise
       - sea horse
       - whale
-    crystals:
+      - pearl
+    crystal:
       - beryl
       - salt (sea)
-    elements:
+    element:
       - water
-    holidays:
+    holiday:
       - neptunalia
-    numbers:
+    number:
       - 11
-    planets:
+    planet:
       - neptune
-    plants:
+    plant:
       - ash
-    sea:
-      - pearl
     zodiac:
       - pisces
   citation:

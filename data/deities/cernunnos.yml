@@ -51,17 +51,19 @@ cernunnos:
     - general magic
     - virility
   correspondences:
-    animals:
+    imagery:
       - boar
       - cattle (bull)
       - deer (stag)
       - snake
-    elements:
+    element:
       - earth
-    holidays:
+    holiday:
       - beltane
-      - ostara
-    plants:
+      - spring equinox
+    number:
+      - 1
+    plant:
       - holly
       - ivy
       - laurel
@@ -69,6 +71,6 @@ cernunnos:
       - yarrow
     zodiac:
       - libra
-      - taurus 1
+      - taurus
   citation:
     - kynes-correspondences

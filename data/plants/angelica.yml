@@ -4,8 +4,8 @@ angelica:
   parts used: root, stems, leaves, seeds
   planet: sun, mercury
   element: fire
-  moon phase: waning
-  zodiac sign: aries, leo, cancer
+  moon: waning
+  zodiac: aries, leo, cancer
   chakra: third eye, root, heart, crown
   properties:
     - banish
@@ -78,7 +78,7 @@ angelica:
       - avoid if pregnant
       - may increase sensitivity to sunlight
       - do not confuse with chinese angelica
-  holidays:
+  holiday:
     - beltane
     - imbolc
     - samhain

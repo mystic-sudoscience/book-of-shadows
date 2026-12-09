@@ -44,14 +44,14 @@ badger:
     - shamanic pathfinder
     - storytelling wisdom
   correspondences:
-    deities:
+    deity:
       - brigantia
       - rhiannon
-    elements:
+    element:
       - earth
-    holidays:
+    holiday:
       - imbolc
-    seasons:
+    season:
       - spring
   citation:
     - kynes-correspondences

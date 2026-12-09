@@ -4,8 +4,8 @@ calendula:
   parts used: flowers
   planet: sun
   element: air, fire
-  moon phase: waxing
-  zodiac sign: cancer, leo
+  moon: waxing
+  zodiac: cancer, leo
   chakra: solar plexus, heart
   properties:
     - affection
@@ -82,9 +82,9 @@ calendula:
       - may cause allergic reaction in rare cases
   notes:
     - also known as marigold.
-  holidays:
+  holiday:
     - beltane
-    - mabon
+    - autumn equinox
   medicinal:
     parts used: flowers, petals
     key constituents:

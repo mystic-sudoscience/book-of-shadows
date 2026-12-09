@@ -60,7 +60,7 @@ swan:
     - psychological healing
     - quests
   correspondences:
-    deities:
+    deity:
       - angus
       - aphrodite
       - apollo
@@ -73,21 +73,21 @@ swan:
       - sarasvati
       - venus
       - zeus
-    directions:
+    direction:
       - north
       - west
-    elements:
+    element:
       - earth
       - water
-    holidays:
+    holiday:
       - imbolc
-      - mabon
-    metals:
+      - autumn equinox
+    metal:
       - mercury
-    planets:
+    planet:
       - sun
       - venus
-    seasons:
+    season:
       - winter
     zodiac:
       - libra

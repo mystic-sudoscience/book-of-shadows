@@ -17,20 +17,20 @@ indra:
     - life force energy
     - general weather
   correspondences:
-    animals:
+    imagery:
       - cattle (bull)
       - dog
       - elephant
       - horse
       - owl
-    chakras:
+    chakra:
       - throat
-    elements:
+    element:
       - fire
-    planets:
+    planet:
       - jupiter
       - mars
-    plants:
+    plant:
       - olive
     zodiac:
       - aries

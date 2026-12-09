@@ -57,24 +57,25 @@ odin:
     - rune magic
     - quests
   correspondences:
-    animals:
+    imagery:
       - dog
       - eagle
       - goose
       - raven
       - wolf
-    holidays:
+      - mushroom
+    holiday:
       - beltane
       - lughnasadh
-      - ostara
-      - yule
-    numbers:
+      - spring equinox
+      - winter solstice
+    number:
       - 4
       - 9
-    planets:
+    planet:
       - mars
       - mercury
-    plants:
+    plant:
       - ash
       - barley
       - beech
@@ -82,10 +83,9 @@ odin:
       - elm
       - linden
       - mistletoe
-      - mushroom
       - oak
       - yew
-    weekdays:
+    weekday:
       - wednesday
     zodiac:
       - gemini

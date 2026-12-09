@@ -10,15 +10,15 @@ ran:
     - face danger
     - weather
   correspondences:
-    elements:
+    element:
       - water
-    holidays:
+    holiday:
       - neptunalia
-    metals:
+    metal:
       - gold
-    planets:
+    planet:
       - neptune
-    plants:
+    plant:
       - blackthorn
       - elm
       - juniper

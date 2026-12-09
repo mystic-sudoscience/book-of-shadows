@@ -31,11 +31,11 @@ stork:
     - opportunities
     - protection of the young
   correspondences:
-    deities:
+    deity:
       - hera
       - hermes
       - juno
-    elements:
+    element:
       - water
     zodiac:
       - pisces

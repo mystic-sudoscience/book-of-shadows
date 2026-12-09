@@ -12,11 +12,11 @@ prometheus:
     - strength
     - wisdom
   correspondences:
-    elements:
+    element:
       - earth
       - fire
       - water
-    plants:
+    plant:
       - fennel
       - hawthorn
   citation:

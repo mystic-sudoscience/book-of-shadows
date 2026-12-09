@@ -13,16 +13,16 @@ ostara:
     - love
     - rebirth/renewal
   correspondences:
-    animals:
+    imagery:
       - hare
       - rabbit
-    holidays:
-      - ostara
-    plants:
+    holiday:
+      - spring equinox
+    plant:
       - ash
       - lily
       - linden
-    seasons:
+    season:
       - spring
   citation:
     - kynes-correspondences

@@ -26,9 +26,9 @@ condor:
     - purification
     - rebirth/renewal
   correspondences:
-    elements:
+    element:
       - air
-    planets:
+    planet:
       - sun
   citation:
     - kynes-correspondences

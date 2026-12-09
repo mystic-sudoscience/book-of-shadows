@@ -3,8 +3,8 @@ dock:
   parts used: leaves, seeds, root
   planet: jupiter
   element: air, earth
-  moon phase: waxing
-  zodiac sign: libra, capricorn, taurus
+  moon: waxing
+  zodiac: libra, capricorn, taurus
   chakra: sacral
   properties:
     - healing

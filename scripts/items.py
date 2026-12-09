@@ -14,20 +14,20 @@ with no matching item (a deity without a file yet) stay as text with no id.
 
 import sys
 
-from data_files import collection_names, read_collection
+from data_files import COLLECTION_BY_KIND, collection_names, read_collection
 
 # Keys whose value is a dict of sub-entries, each becoming its own item.
 CHILD_KEYS = ("varieties", "shades", "months")
 
 # Files in data/ that describe the data rather than hold items.
-NOT_ITEMS = {"bibliography", "compounds", "herbalism-actions", "herbalism-energetics", "intention_groups"}
+NOT_ITEMS = {"bibliography", "compounds", "herbalism-actions", "herbalism-energetics", "intention_groups", "intention_relations"}
 
 # Keys handled separately rather than kept as plain fields.
 SPECIAL_KEYS = {"properties", "core properties", "citation", "correspondences", *CHILD_KEYS}
 
-# Single-value fields that also name items in another collection.
-FIELD_LINKS = {"planet": "planets", "ruling planet": "planets", "element": "elements", "zodiac sign": "zodiac",
-               "chakra": "chakras", "moon phase": "moon", "holidays": "holidays", "color": "colors"}
+# Single-value fields that also name items of another kind.
+FIELD_LINKS = {"planet": "planet", "ruling planet": "planet", "element": "element", "zodiac sign": "zodiac",
+               "chakra": "chakra", "moon phase": "moon", "holiday": "holiday", "color": "color"}
 
 
 def as_list(value):
@@ -79,6 +79,12 @@ def item_id(collection, name, items):
     return None
 
 
+def resolve(kind, name, items):
+    """Find the item a correspondence names; `imagery` also covers the animals collection."""
+    collections = [COLLECTION_BY_KIND.get(kind, kind)] + (["animals"] if kind == "imagery" else [])
+    return next((i for c in collections if (i := item_id(c, name, items))), None)
+
+
 def link_items(items):
     """Resolve each correspondence name to {name, id}; id is None when no item matches.
 
@@ -87,7 +93,7 @@ def link_items(items):
     """
     for item in items.values():
         item["correspondences"] = {
-            coll: [{"name": n, "id": item_id(coll, n, items)} for n in dict.fromkeys(names)]
+            coll: [{"name": n, "id": resolve(coll, n, items)} for n in dict.fromkeys(names)]
             for coll, names in item["correspondences"].items()
         }
 

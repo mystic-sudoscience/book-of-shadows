@@ -4,8 +4,8 @@ catnip:
   parts used: flowers, leaves
   planet: venus
   element: water
-  moon phase: full
-  zodiac sign: cancer, libra, pisces
+  moon: full
+  zodiac: cancer, libra, pisces
   chakra: heart, sacral, throat, third eye
   properties:
     - acceptance
@@ -50,7 +50,7 @@ catnip:
     cats: true
     notes:
       - avoid if pregnant
-  holidays:
+  holiday:
     - samhain
   medicinal:
     parts used: aerial parts

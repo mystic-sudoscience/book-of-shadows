@@ -36,14 +36,14 @@ quail:
     - shapeshifting
     - valor
   correspondences:
-    deities:
+    deity:
       - apollo
       - artemis
-    directions:
+    direction:
       - south
-    elements:
+    element:
       - fire
-    seasons:
+    season:
       - autumn
       - spring
       - summer

@@ -4,8 +4,8 @@ periwinkle:
   parts used: flowers, leaves
   planet: mercury, venus
   element: water
-  moon phase: full
-  zodiac sign: scorpio
+  moon: full
+  zodiac: scorpio
   chakra: heart
   properties:
     - bind

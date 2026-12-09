@@ -18,7 +18,7 @@ firefly:
   notes:
     - guidance in the dark
   correspondences:
-    elements:
+    element:
       - air
       - fire
   citation:

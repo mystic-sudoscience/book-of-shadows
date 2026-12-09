@@ -78,9 +78,9 @@ eagle:
     - opportunities
     - shape shifting/shamanic work
   correspondences:
-    animals:
+    imagery:
       - griffin
-    deities:
+    deity:
       - agni
       - ares
       - belenus
@@ -91,21 +91,21 @@ eagle:
       - odin
       - pan
       - zeus
-    directions:
+    direction:
       - east
       - north
       - south
       - west
-    elements:
+    element:
       - air
       - fire
-    holidays:
-      - hunting of the wren
-      - yule
-    planets:
+    holiday:
+
+      - winter solstice
+    planet:
       - jupiter
       - sun
-    seasons:
+    season:
       - summer
     zodiac:
       - aquarius

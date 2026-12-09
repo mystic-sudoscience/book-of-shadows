@@ -40,26 +40,27 @@ cerridwen:
     - crone magic
     - shapeshifting
   correspondences:
-    animals:
+    imagery:
       - cat
       - cattle (cow)
       - chicken (hen)
-      - dog ( greyhound )
+      - dog (greyhound)
       - hawk
       - otter
       - pig (sow)
       - salmon
       - wolf
-    colors:
+      - cowry
+    color:
       - white
     moon:
       - new
       - waning
-    numbers:
+    number:
       - 5
-    planets:
+    planet:
       - moon
-    plants:
+    plant:
       - barley
       - beech
       - birch
@@ -76,7 +77,5 @@ cerridwen:
       - vervain
       - wheat
       - willow
-    sea:
-      - cowry
   citation:
     - kynes-correspondences

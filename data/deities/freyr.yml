@@ -21,14 +21,14 @@ freyr:
   notes:
     - rune magic
   correspondences:
-    animals:
+    imagery:
       - boar
       - horse
-    holidays:
+    holiday:
       - beltane
-    numbers:
+    number:
       - 1
-    plants:
+    plant:
       - ash
       - elder
       - gorse

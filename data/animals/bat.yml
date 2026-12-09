@@ -54,15 +54,15 @@ bat:
     - reach potentials
     - understanding grief
   correspondences:
-    animals:
+    imagery:
       - dragon
-    deities:
+    deity:
       - artemis
       - diana
       - persephone
-    elements:
+    element:
       - water
-    holidays:
+    holiday:
       - samhain
   citation:
     - kynes-correspondences

@@ -38,14 +38,14 @@ frog:
     - opportunities
     - understand emotions
   correspondences:
-    deities:
+    deity:
       - chalchiuhtlicue
       - coatlicue
-    elements:
+    element:
       - water
-    planets:
+    planet:
       - moon
-    seasons:
+    season:
       - spring
   varieties:
     tadpole:

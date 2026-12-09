@@ -3,7 +3,7 @@ eleuthero:
   type: misc
   planet: sun
   element: fire
-  zodiac sign: leo, virgo
+  zodiac: leo, virgo
   chakra: root, solar plexus
   properties:
     - break hexes

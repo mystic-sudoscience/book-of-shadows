@@ -23,16 +23,18 @@ ogma:
     - general magic
     - help souls cross over
   correspondences:
-    colors:
+    color:
       - blue
-    metals:
+    metal:
       - gold
-    planets:
+    planet:
       - mercury
       - sun
-    plants:
+    plant:
       - hazel
-      - "ivy gemstones: azurite"
+      - ivy
+    crystal:
+      - azurite
       - turquoise
   citation:
     - kynes-correspondences

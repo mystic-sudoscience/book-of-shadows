@@ -4,8 +4,8 @@ skullcap:
   parts used: leaves, flowers
   planet: saturn, moon, mercury, neptune, pluto
   element: water, air
-  moon phase: waning
-  zodiac sign: aquarius, gemini, virgo
+  moon: waning
+  zodiac: aquarius, gemini, virgo
   chakra: third eye, crown
   properties:
     - calm
@@ -25,8 +25,8 @@ skullcap:
     cats: false
     notes:
       - best taken under professional supervision
-  holidays:
-    - mabon
+  holiday:
+    - autumn equinox
   medicinal:
     botanical name: Scutellaria lateriflora
     parts used: aerial parts

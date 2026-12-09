@@ -4,8 +4,8 @@ lavender:
   parts used: flowers, leaves, stems
   planet: mercury, venus, moon
   element: air
-  moon phase: waxing
-  zodiac sign: aquarius, gemini, leo, pisces, virgo
+  moon: waxing
+  zodiac: aquarius, gemini, leo, pisces, virgo
   chakra: heart, crown
   properties:
     - love
@@ -77,7 +77,7 @@ lavender:
     notes:
       - nontoxic to pets in small amounts
       - do not take essential oil internally except under professional supervision
-  holidays:
+  holiday:
     - summer solstice
   medicinal:
     parts used: flowers, essential oil

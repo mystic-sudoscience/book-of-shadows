@@ -4,8 +4,8 @@ mistletoe:
   parts used: whole plant
   planet: sun, jupiter, saturn
   element: air, water
-  moon phase: waning
-  zodiac sign: leo
+  moon: waning
+  zodiac: leo
   chakra: crown, third eye
   properties:
     - beauty
@@ -89,9 +89,9 @@ mistletoe:
       - use only under professional supervision
   notes:
     - also known as all-heal.
-  holidays:
+  holiday:
     - summer solstice
-    - yule
+    - winter solstice
   medicinal:
     botanical name: Viscum album
     restriction: practitioner only

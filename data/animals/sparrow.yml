@@ -15,17 +15,17 @@ sparrow:
     - manifestation
     - sex magic
   correspondences:
-    chakras:
+    chakra:
       - heart
       - throat
-    deities:
+    deity:
       - aphrodite
       - venus
-    elements:
+    element:
       - earth
-    holidays:
-      - ostara
-    planets:
+    holiday:
+      - spring equinox
+    planet:
       - moon
       - sun
     zodiac:

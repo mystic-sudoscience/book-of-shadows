@@ -224,6 +224,7 @@ INTENTIONS = [
     "heartbreak",
     "heaven and earth",
     "heighten senses",
+    "hexes",
     "hidden or secret knowledge",
     "higher consciousness",
     "higher wisdom",

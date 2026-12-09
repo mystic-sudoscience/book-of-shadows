@@ -51,11 +51,11 @@ butterfly:
     - opportunities
     - unseen power
   correspondences:
-    numbers:
+    number:
       - 5
-    planets:
+    planet:
       - sun
-    plants:
+    plant:
       - chrysanthemum
   varieties:
     monarch:

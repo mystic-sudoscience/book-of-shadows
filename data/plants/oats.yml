@@ -75,15 +75,15 @@ oats:
       - may reduce absorption of some drugs, such as lovastatin
     contraindications:
       - coeliac disease, as oats are often contaminated with gluten
-  holidays:
+  holiday:
     - imbolc
     - lughnasadh
-    - mabon
+    - autumn equinox
     - walpurgis
   correspondences:
-    colors:
+    color:
       - yellow
-    deities:
+    deity:
       - bertha
       - ceres
       - cerridwen

@@ -19,20 +19,21 @@ beltane:
     - warmth
     - youth
   correspondences:
-    animals:
+    imagery:
       - bee
       - cattle (cow)
       - goat
       - rabbit
-    colors:
+      - mushroom
+    color:
       - green
       - orange
       - red
       - yellow
-    crystals:
+    crystal:
       - bloodstone
       - sapphire
-    deities:
+    deity:
       - aphrodite
       - artemis
       - baal
@@ -57,13 +58,13 @@ beltane:
       - rhiannon
       - the green man
       - venus
-    elements:
+    element:
       - fire
     moon:
       - full
-    planets:
+    planet:
       - moon
-    plants:
+    plant:
       - angelica
       - apple
       - ash
@@ -72,7 +73,7 @@ beltane:
       - cedar
       - cinquefoil
       - daisy
-      - elderberry
+      - elder
       - fir
       - gorse
       - hawthorn
@@ -84,15 +85,14 @@ beltane:
       - marigold
       - meadowsweet
       - mesquite
-      - mushroom
       - pine
       - poplar
       - primrose
       - rowan
       - sweet woodruff
-      - white oak
+      - oak
       - willow
-    seasons:
+    season:
       - spring
   citation:
     - kynes-correspondences
@@ -103,7 +103,7 @@ birthday of isis:
     - endings
     - rebirth/renewal
   correspondences:
-    deities:
+    deity:
       - isis
   citation:
     - kynes-correspondences
@@ -116,7 +116,7 @@ compitalia:
     - prosperity
     - well-being
   correspondences:
-    animals:
+    imagery:
       - pig
   citation:
     - kynes-correspondences
@@ -136,23 +136,23 @@ earth day:
     - mindfulness
     - respect
   correspondences:
-    colors:
+    color:
       - brown
       - green
-    deities:
+    deity:
       - gaia
-    elements:
+    element:
       - earth
-    planets:
+    planet:
       - earth
   citation:
     - kynes-correspondences
 feast of epona:
   date: december 18
   correspondences:
-    animals:
+    imagery:
       - horse
-    deities:
+    deity:
       - athena
       - epona
       - minerva
@@ -164,7 +164,7 @@ festival of luna:
     - awareness
     - mystery of enchantment
   correspondences:
-    deities:
+    deity:
       - luna
     moon:
       - full
@@ -178,18 +178,8 @@ ganesh chaturthi:
     - community
     - unity
   correspondences:
-    deities:
+    deity:
       - ganesh
-  citation:
-    - kynes-correspondences
-hunting of the wren:
-  properties:
-    - cunning
-    - death
-    - divination
-    - fertility
-    - prophecy
-    - rebirth/renewal
   citation:
     - kynes-correspondences
 imbolc:
@@ -227,7 +217,7 @@ imbolc:
     - prophecy
     - purification
   correspondences:
-    animals:
+    imagery:
       - badger
       - deer
       - dragon
@@ -236,15 +226,15 @@ imbolc:
       - sheep (ewe)
       - sheep (lamb)
       - swan
-    colors:
+    color:
       - green
       - pink
       - white
       - yellow
-    crystals:
+    crystal:
       - amethyst
       - turquoise
-    deities:
+    deity:
       - arianrhod
       - artio
       - athena
@@ -260,13 +250,13 @@ imbolc:
       - juno
       - selene
       - vesta
-    elements:
+    element:
       - fire
     moon:
       - waxing
-    planets:
+    planet:
       - moon
-    plants:
+    plant:
       - angelica
       - barley
       - basil
@@ -281,7 +271,7 @@ imbolc:
       - rye
       - sycamore
       - wheat
-    seasons:
+    season:
       - winter
     zodiac:
       - aquarius
@@ -301,21 +291,21 @@ lughnasadh:
     - release
     - transformation
   correspondences:
-    animals:
+    imagery:
       - cattle (bull)
       - cattle (calf)
       - chicken (rooster)
-    colors:
-      - brown (reddish)
+    color:
+      - brown
       - gold
       - orange
       - purple
       - yellow
-    crystals:
+    crystal:
       - citrine
-      - diamond (yellow)
+      - diamond
       - peridot
-    deities:
+    deity:
       - aine
       - ceres
       - demeter
@@ -331,9 +321,9 @@ lughnasadh:
       - persephone
     moon:
       - waning
-    planets:
+    planet:
       - moon
-    plants:
+    plant:
       - acacia
       - aloe
       - apple
@@ -348,8 +338,8 @@ lughnasadh:
       - rowan
       - rye
       - wheat
-      - white oak
-    seasons:
+      - oak
+    season:
       - summer
   citation:
     - kynes-correspondences
@@ -363,9 +353,9 @@ lunantishees:
     - fairy magic
     - spirits
   correspondences:
-    deities:
+    deity:
       - aine
-    plants:
+    plant:
       - blackthorn
   citation:
     - kynes-correspondences
@@ -378,18 +368,18 @@ lupercalia:
     - fertility
     - purification
   correspondences:
-    animals:
+    imagery:
       - dog
       - goat
-    deities:
+    deity:
       - faunus
       - pan
   citation:
     - kynes-correspondences
-mabon:
+autumn equinox:
   date: september 21 or 22
   also known as:
-    - autumn equinox
+    - mabon
     - alban elfed
   properties:
     - accomplishment
@@ -399,25 +389,25 @@ mabon:
     - gratitude
     - grounding
   correspondences:
-    animals:
+    imagery:
       - dog
       - goose (wild)
       - hawk
       - swallow
       - swan
       - wolf
-    colors:
+    color:
       - blue
       - brown
       - gold
-      - maroon
+      - red
       - orange
       - violet
       - yellow
-    crystals:
+    crystal:
       - amethyst
-      - topaz (yellow)
-    deities:
+      - topaz
+    deity:
       - bacchus
       - dionysus
       - dumuzi
@@ -430,13 +420,13 @@ mabon:
       - modron
       - persephone
       - the green man
-      - the morrigan
+      - morrigan
       - thoth
-    elements:
+    element:
       - water
-    planets:
+    planet:
       - sun
-    plants:
+    plant:
       - aspen
       - aster
       - barley
@@ -458,37 +448,37 @@ mabon:
       - sage
       - thistle
       - wheat
-      - white oak
-    seasons:
+      - oak
+    season:
       - autumn
-    times:
+    time:
       - dusk
   citation:
     - kynes-correspondences
-midsummer's eve:
+midsummer:
   date: june 22 or 23
   also known as:
-    - midsummer
+    - midsummer's eve
   properties:
     - otherworld/underworld
     - purification
     - visions
   correspondences:
-    animals:
+    imagery:
       - horse
       - seal
       - selkies
-    deities:
+    deity:
       - aine
       - balder
       - nergal
-    plants:
+    plant:
       - betony, wood
-      - elderberry
+      - elder
       - holly
       - lavender
       - st. john's wort
-      - white oak
+      - oak
     zodiac:
       - cancer
   citation:
@@ -496,13 +486,13 @@ midsummer's eve:
 neptunalia:
   date: july 23
   correspondences:
-    crystals:
+    crystal:
       - salt (sea)
-    deities:
+    deity:
       - aegir
       - neptune
       - ran
-    elements:
+    element:
       - water
   citation:
     - kynes-correspondences
@@ -514,22 +504,22 @@ new year's day:
     - beginnings
     - hope
   correspondences:
-    animals:
+    imagery:
       - cattle (bull)
       - dolphin
       - robin
       - wren
-    deities:
+    deity:
       - bertha
       - fortuna
       - hera
       - janus
       - juno
       - jupiter
-      - the morrigan
+      - morrigan
       - zeus
-    plants:
-      - elderberry
+    plant:
+      - elder
   citation:
     - kynes-correspondences
 night of hecate:
@@ -539,15 +529,14 @@ night of hecate:
     - night magic
     - witches/witchcraft
   correspondences:
-    deities:
+    deity:
       - hecate
   citation:
     - kynes-correspondences
-ostara:
+spring equinox:
   date: march 21 or 22
   also known as:
-    - spring equinox
-    - vernal equinox
+    - ostara
     - alban eilir
   properties:
     - agriculture
@@ -560,7 +549,7 @@ ostara:
     - love
     - rebirth/renewal
   correspondences:
-    animals:
+    imagery:
       - cormorant
       - hare
       - hawk
@@ -569,16 +558,16 @@ ostara:
       - snake
       - sparrow
       - swallow
-    colors:
+    color:
       - blue (light)
       - green
       - pink
       - yellow
-    crystals:
+    crystal:
       - aquamarine
       - moonstone
       - rose quartz
-    deities:
+    deity:
       - adonis
       - aphrodite
       - ariadne
@@ -611,11 +600,11 @@ ostara:
       - the green man
       - venus
       - vesta
-    elements:
+    element:
       - air
-    planets:
+    planet:
       - sun
-    plants:
+    plant:
       - ash
       - birch
       - daffodil
@@ -626,9 +615,9 @@ ostara:
       - rose
       - violet
       - yew
-    seasons:
+    season:
       - spring
-    times:
+    time:
       - dawn
     zodiac:
       - aries
@@ -644,9 +633,9 @@ rosalia:
     - beauty
     - smell
   correspondences:
-    deities:
+    deity:
       - flora
-    plants:
+    plant:
       - rose
   citation:
     - kynes-correspondences
@@ -667,20 +656,20 @@ samhain:
     - visions
     - wisdom
   correspondences:
-    animals:
+    imagery:
       - bat
       - boar
       - cat
       - cattle (cow)
       - dog
-    colors:
+    color:
       - black
       - orange
-    crystals:
+    crystal:
       - carnelian
       - obsidian
       - onyx
-    deities:
+    deity:
       - arawn
       - badb
       - banba
@@ -698,14 +687,13 @@ samhain:
       - macha
       - nephthys
       - odin
-      - pluto
       - rhiannon
       - the dagda
     moon:
       - new
-    planets:
+    planet:
       - moon
-    plants:
+    plant:
       - allspice
       - angelica
       - apple
@@ -727,7 +715,7 @@ samhain:
       - willow
       - witch hazel
       - yew
-    seasons:
+    season:
       - autumn
   citation:
     - kynes-correspondences
@@ -738,12 +726,12 @@ saturnalia:
     - pleasure
     - reversal of roles
   correspondences:
-    animals:
+    imagery:
       - donkey
       - wren
-    deities:
+    deity:
       - saturn
-    plants:
+    plant:
       - holly
       - ivy
   citation:
@@ -769,7 +757,7 @@ summer solstice:
     - success
     - unity
   correspondences:
-    animals:
+    imagery:
       - cattle
       - crab
       - goldfinch
@@ -780,18 +768,18 @@ summer solstice:
       - owl
       - robin
       - wren
-    colors:
+    color:
       - blue
       - gold
       - green
       - red
-    crystals:
+    crystal:
       - diamond
       - emerald
       - jade
       - lapis lazuli
       - tiger's eye
-    deities:
+    deity:
       - amaterasu
       - apollo
       - balder
@@ -807,15 +795,15 @@ summer solstice:
       - the green man
       - thor
       - zeus
-    elements:
+    element:
       - fire
-    planets:
+    planet:
       - sun
-    plants:
+    plant:
       - bay leaf
       - beech
       - chamomile
-      - elderberry
+      - elder
       - galangal
       - heather
       - heliotrope
@@ -826,10 +814,10 @@ summer solstice:
       - saffron
       - st. john's wort
       - vervain
-      - white oak
-    seasons:
+      - oak
+    season:
       - summer
-    times:
+    time:
       - noon
   citation:
     - kynes-correspondences
@@ -843,29 +831,12 @@ twelfth night:
     - return from darkness
     - visions
   correspondences:
-    deities:
+    deity:
       - bertha
       - kore
       - persephone
-    plants:
-      - elderberry
-  citation:
-    - kynes-correspondences
-vasant panchami:
-  date: 5th day of magha (january/february)
-  notes:
-    - start of spring
-  properties:
-    - changes
-    - sweetness of life
-  correspondences:
-    colors:
-      - yellow
-    deities:
-      - sarasvati
-    plants:
-      - rice
-      - saffron
+    plant:
+      - elder
   citation:
     - kynes-correspondences
 walpurgis:
@@ -880,21 +851,21 @@ walpurgis:
     - fertility
     - witches/witchcraft
   correspondences:
-    animals:
+    imagery:
       - dog
-    deities:
+    deity:
       - holle
-    planets:
+    planet:
       - earth
       - sun
-    plants:
+    plant:
       - angelica
       - anise
       - ash
       - blackthorn
       - chamomile
       - dill
-      - elderberry
+      - elder
       - fennel
       - fern
       - flax
@@ -909,12 +880,14 @@ walpurgis:
       - sage
       - sweet woodruff
       - thyme
-      - white oak
+      - oak
   citation:
     - kynes-correspondences
-yule:
+winter solstice:
   also known as:
-    - winter solstice
+    - yule
+  date:
+    - december 21 or 22
   properties:
     - darkness
     - divination

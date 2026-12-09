@@ -49,25 +49,25 @@ jupiter:
     - lightning weather
     - protection of youths
   correspondences:
-    animals:
+    imagery:
       - cattle (bull)
       - eagle
       - sheep (ram )
       - woodpecker
-    crystals:
+    crystal:
       - topaz
-    holidays:
+    holiday:
       - new year's day
       - summer solstice
-    metals:
+    metal:
       - iron
-    numbers:
+    number:
       - 4
-    planets:
+    planet:
       - jupiter
       - moon
       - sun
-    plants:
+    plant:
       - carnation
       - cypress
       - gorse
@@ -78,7 +78,7 @@ jupiter:
       - olive
       - vervain
       - walnut
-    weekdays:
+    weekday:
       - thursday
     zodiac:
       - sagittarius

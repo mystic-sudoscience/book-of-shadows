@@ -35,16 +35,16 @@ kingfisher:
     - lightning weather
     - weather prophecy
   correspondences:
-    colors:
+    color:
       - blue
-    directions:
+    direction:
       - north
-    elements:
+    element:
       - water
-    holidays:
+    holiday:
       - summer solstice
-      - yule
-    seasons:
+      - winter solstice
+    season:
       - winter
   citation:
     - kynes-correspondences

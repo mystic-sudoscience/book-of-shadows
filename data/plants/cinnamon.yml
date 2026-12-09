@@ -4,8 +4,8 @@ cinnamon:
   parts used: leaves, bark
   planet: sun
   element: fire, air
-  moon phase: waxing
-  zodiac sign: aries, capricorn, leo
+  moon: waxing
+  zodiac: aries, capricorn, leo
   chakra: crown, solar plexus, sacral
   properties:
     - success

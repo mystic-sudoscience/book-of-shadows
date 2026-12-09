@@ -4,8 +4,8 @@ peppermint:
   parts used: leaves
   planet: mercury
   element: fire, air
-  moon phase: waning
-  zodiac sign: aquarius, aries, gemini, virgo
+  moon: waning
+  zodiac: aquarius, aries, gemini, virgo
   chakra: crown
   properties:
     - purification

@@ -14,13 +14,13 @@ thunderbird:
   notes:
     - shapeshifting
   correspondences:
-    animals:
+    imagery:
       - swallow
-    elements:
+    element:
       - air
-    plants:
+    plant:
       - cedar
-    seasons:
+    season:
       - summer
   citation:
     - kynes-correspondences

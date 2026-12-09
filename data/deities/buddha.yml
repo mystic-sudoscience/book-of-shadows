@@ -21,21 +21,21 @@ buddha:
     - faith
     - morality
   correspondences:
-    animals:
+    imagery:
+      - conch
       - crow
       - elephant
       - horse
-      - ruby
-      - turquoise lion
+      - lion
       - woodpecker
-    crystals:
+    crystal:
       - jade
-    plants:
+      - ruby
+      - turquoise
+    plant:
       - acacia
       - bodhi
       - laurel
       - lotus
-    sea:
-      - conch gemstones
   citation:
     - kynes-correspondences

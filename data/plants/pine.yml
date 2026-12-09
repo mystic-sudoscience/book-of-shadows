@@ -4,8 +4,8 @@ pine:
   parts used: needles, branches, bark, nuts
   planet: mars, sun, jupiter
   element: air, earth
-  moon phase: waxing
-  zodiac sign: aries, sagittarius, leo
+  moon: waxing
+  zodiac: aries, sagittarius, leo
   chakra: root, heart, crown
   properties:
     - abundance
@@ -121,10 +121,10 @@ pine:
       - do not take the essential oil internally except under professional supervision
     contraindications:
       - prone to allergic skin reactions
-  holidays:
+  holiday:
     - beltane
-    - midsummer's eve
-    - yule
+    - midsummer
+    - winter solstice
   citation:
     - morgana-green-witch
     - kynes-correspondences

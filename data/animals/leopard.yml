@@ -45,12 +45,12 @@ leopard:
     - trust intuition
     - warriors
   correspondences:
-    deities:
+    deity:
       - aphrodite
       - bacchus
       - dionysus
       - set
-    planets:
+    planet:
       - moon
   citation:
     - kynes-correspondences

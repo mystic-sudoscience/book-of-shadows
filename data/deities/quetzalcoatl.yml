@@ -18,14 +18,14 @@ quetzalcoatl:
     - spirituality
     - wealth
   correspondences:
-    animals:
+    imagery:
       - phoenix
       - snake
-    elements:
+    element:
       - air
-    planets:
+    planet:
       - venus
-    plants:
+    plant:
       - corn
   citation:
     - kynes-correspondences

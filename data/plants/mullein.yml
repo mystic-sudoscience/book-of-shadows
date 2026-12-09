@@ -4,8 +4,8 @@ mullein:
   parts used: flowers, leaves
   planet: saturn
   element: fire
-  moon phase: waning
-  zodiac sign: leo
+  moon: waning
+  zodiac: leo
   chakra: heart, throat, sacral
   properties:
     - banish
@@ -123,7 +123,7 @@ mullein:
       - none known
     contraindications:
       - none known
-  holidays:
+  holiday:
     - samhain
     - walpurgis
   citation:

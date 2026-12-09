@@ -35,22 +35,24 @@ mars:
   notes:
     - decisions
   correspondences:
-    animals:
+    imagery:
       - blue jay
       - cattle (bull)
       - dog
+      - horse
       - raven
       - vulture
       - wolf
-      - woodpecker horse
-    crystals:
+      - woodpecker
+    crystal:
       - onyx
       - sardonyx
-    numbers:
+    number:
+      - 1
       - 5
-    planets:
+    planet:
       - mars
-    plants:
+    plant:
       - ash
       - cherry
       - galangal
@@ -58,12 +60,11 @@ mars:
       - oak
       - rue
       - vervain
-    seasons:
+    season:
       - spring
-    weekdays:
+    weekday:
       - tuesday
     zodiac:
-      - 1
       - aries
       - sagittarius
   citation:

@@ -53,7 +53,7 @@ osiris:
     - deceit
     - life force
   correspondences:
-    animals:
+    imagery:
       - cattle
       - crocodile
       - goose
@@ -63,23 +63,23 @@ osiris:
       - sheep (ram )
       - sphinx
       - wolf
-    elements:
+    element:
       - water
-    holidays:
-      - ostara
-    planets:
+    holiday:
+      - spring equinox
+    planet:
       - pluto
       - sun
-    plants:
+    plant:
       - acacia
-      - blackberry/bram ble
+      - blackberry
       - cedar
       - corn
       - dittany
       - fir
       - ivy
       - lotus
-      - orrisroot
+      - orris
       - sycamore
       - wheat
       - willow

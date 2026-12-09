@@ -3,14 +3,14 @@ beans:
   parts used: pods, beans
   planet: mercury
   element: air
-  moon phase: waxing
-  zodiac sign: libra
+  moon: waxing
+  zodiac: libra
   chakra: third eye
   properties:
     - wisdom
     - divination
     - prosperity
-  holidays:
+  holiday:
     - samhain
   toxicity:
     notes:

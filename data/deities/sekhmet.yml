@@ -69,14 +69,14 @@ sekhmet:
   notes:
     - general magic
   correspondences:
-    animals:
+    imagery:
       - cat
       - lion
-    elements:
+    element:
       - fire
-    planets:
+    planet:
       - sun
-    plants:
+    plant:
       - catnip
       - locust
     zodiac:

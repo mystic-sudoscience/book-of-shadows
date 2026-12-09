@@ -40,11 +40,11 @@ buffalo:
   notes:
     - connection between mundane and divine
   correspondences:
-    deities:
+    deity:
       - durga
-    elements:
+    element:
       - earth
-    planets:
+    planet:
       - earth
   citation:
     - kynes-correspondences

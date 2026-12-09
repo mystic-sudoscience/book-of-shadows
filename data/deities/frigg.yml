@@ -54,15 +54,15 @@ frigg:
     - general magic
     - shapeshifting
   correspondences:
-    animals:
+    imagery:
       - falcon
-    holidays:
+    holiday:
       - beltane
       - lughnasadh
-    numbers:
+    number:
       - 2
       - 7
-    plants:
+    plant:
       - ash
       - aspen
       - beech
@@ -73,7 +73,7 @@ frigg:
       - linden
       - spindletree
       - strawberry
-    weekdays:
+    weekday:
       - friday
     zodiac:
       - taurus

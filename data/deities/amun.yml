@@ -24,7 +24,7 @@ amun:
   notes:
     - general magic
   correspondences:
-    animals:
+    imagery:
       - cattle (bull)
       - goose
       - heron
@@ -33,10 +33,10 @@ amun:
       - peacock
       - sheep (ram )
       - snake
-    planets:
+    planet:
       - saturn
       - sun
-    plants:
+    plant:
       - olive
       - palm
     zodiac:

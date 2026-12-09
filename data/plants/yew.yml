@@ -4,8 +4,8 @@ yew:
   parts used: leaves, bark, twigs, berries
   planet: saturn, pluto
   element: water
-  moon phase: new
-  zodiac sign: scorpio
+  moon: new
+  zodiac: scorpio
   chakra: root
   properties:
     - adaptability
@@ -56,10 +56,10 @@ yew:
       - do not take internally under any circumstances
       - wear gloves when handling
       - all parts except the red flesh around the seed are toxic, even when dried; leaves are most toxic in winter
-  holidays:
-    - ostara
+  holiday:
+    - spring equinox
     - samhain
-    - yule
+    - winter solstice
   citation:
     - morgana-green-witch
     - cunningham-herbs

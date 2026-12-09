@@ -18,15 +18,15 @@ griffin:
     - connection between earth and heaven
     - connection between life and death
   correspondences:
-    animals:
+    imagery:
       - eagle
       - lion
       - vulture
-    deities:
+    deity:
       - apollo
       - dionysus
       - nemesis
-    planets:
+    planet:
       - sun
   citation:
     - kynes-correspondences

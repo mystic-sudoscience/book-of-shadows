@@ -4,8 +4,8 @@ thistle:
   parts used: flowers, leaves, stalks
   planet: mars
   element: fire
-  moon phase: waxing
-  zodiac sign: scorpio
+  moon: waxing
+  zodiac: scorpio
   chakra: root
   properties:
     - action
@@ -48,8 +48,8 @@ thistle:
     humans: false
     dogs: false
     cats: false
-  holidays:
-    - mabon
+  holiday:
+    - autumn equinox
   citation:
     - morgana-green-witch
     - kynes-correspondences

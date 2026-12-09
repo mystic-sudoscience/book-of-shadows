@@ -4,8 +4,8 @@ meadowsweet:
   parts used: flowers, leaves, root
   planet: jupiter, mercury, saturn
   element: air
-  moon phase: waxing
-  zodiac sign: gemini
+  moon: waxing
+  zodiac: gemini
   chakra: root, heart
   properties:
     - attract luck
@@ -41,7 +41,7 @@ meadowsweet:
     cats: false
     notes:
       - do not take if allergic to aspirin
-  holidays:
+  holiday:
     - beltane
     - summer solstice
   medicinal:

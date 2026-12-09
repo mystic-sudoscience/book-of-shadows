@@ -40,35 +40,39 @@ diana:
   notes:
     - young animals
   correspondences:
-    animals:
-      - 1 deer
+    imagery:
+      - deer
+      - bee
       - bat
       - bear
       - cat
       - cattle (cow)
       - dog
-    crystals:
+      - pearl
+      - scorpion
+    crystal:
       - amethyst
       - moonstone
-    holidays:
+    holiday:
       - beltane
-      - ostara
-    metals:
+      - spring equinox
+    metal:
       - silver
-    numbers:
+    number:
       - 1
-    planets:
+    planet:
       - moon
-    plants:
+    plant:
       - acacia
       - apple
       - beech
-      - chestnut
       - cypress
       - dittany
+      - elm
       - fir
       - hazel
       - horse chestnut
+      - jasmine
       - lily
       - mandrake
       - moonwort
@@ -80,11 +84,8 @@ diana:
       - rue
       - vervain
       - walnut
-      - "willow herb el garden: jasmine"
+      - willow
       - wormwood
-    sea:
-      - "pearl insects elm isc.: bee"
-      - scorpion
     zodiac:
       - cancer
       - leo

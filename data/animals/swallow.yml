@@ -32,21 +32,21 @@ swallow:
   notes:
     - loneliness
   correspondences:
-    animals:
+    imagery:
       - thunderbird
-    deities:
+    deity:
       - aphrodite
       - inanna
       - isis
       - ra
-    elements:
+    element:
       - fire
-    holidays:
-      - mabon
-      - ostara
-    planets:
+    holiday:
+      - autumn equinox
+      - spring equinox
+    planet:
       - sun
-    seasons:
+    season:
       - spring
       - summer
   citation:

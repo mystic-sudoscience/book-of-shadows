@@ -4,8 +4,8 @@ broom:
   parts used: flowers, branches
   planet: moon
   element: water
-  moon phase: new
-  zodiac sign: pisces
+  moon: new
+  zodiac: pisces
   chakra: root
   properties:
     - action
@@ -59,7 +59,7 @@ broom:
       - contains quinolizidine alkaloids, sparteine and lupanine, which are toxic to horses and livestock
   notes:
     - also known as gorse. planet and element listed as mars, fire in cunninghams encyclopedia.
-  holidays:
+  holiday:
     - samhain
   medicinal:
     restriction: practitioner only

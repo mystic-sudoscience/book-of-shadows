@@ -4,8 +4,8 @@ juniper:
   parts used: leaves, wood, berries
   planet: sun, jupiter
   element: fire
-  moon phase: waning
-  zodiac sign: sagittarius
+  moon: waning
+  zodiac: sagittarius
   chakra: root, throat, third eye
   properties:
     - banish
@@ -84,11 +84,11 @@ juniper:
       - avoid with heavy menstrual bleeding
       - do not take with kidney infection or kidney disease
       - do not take essential oil internally except under professional supervision
-  holidays:
+  holiday:
     - beltane
     - samhain
     - walpurgis
-    - yule
+    - winter solstice
   medicinal:
     restriction: with caution
     parts used: fruit, essential oil

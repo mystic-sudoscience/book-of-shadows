@@ -4,8 +4,8 @@ hawthorn:
   parts used: flowers, leaves, fruit
   planet: mars
   element: fire
-  moon phase: full
-  zodiac sign: aries, sagittarius
+  moon: full
+  zodiac: aries, sagittarius
   chakra: sacral, heart
   properties:
     - cheerfulness
@@ -79,7 +79,7 @@ hawthorn:
       - edible if seeds removed
       - nontoxic to pets in small amounts
       - may interact with prescribed medicines, especially digitalis and blood pressure or heart medications
-  holidays:
+  holiday:
     - beltane
     - walpurgis
   medicinal:

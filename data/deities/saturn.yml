@@ -12,18 +12,18 @@ saturn:
     - prosperity
     - success
   correspondences:
-    animals:
+    imagery:
       - crow
       - raven
       - wren
-    holidays:
+    holiday:
       - saturnalia
-      - yule
-    numbers:
+      - winter solstice
+    number:
       - 2
-    planets:
+    planet:
       - saturn
-    plants:
+    plant:
       - cypress
       - grape
       - holly
@@ -32,7 +32,7 @@ saturn:
       - mandrake
       - myrrh
       - yew
-    weekdays:
+    weekday:
       - saturday
     zodiac:
       - capricorn

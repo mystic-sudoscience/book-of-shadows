@@ -51,23 +51,23 @@ mithras:
     - general magic
     - morality
   correspondences:
-    animals:
+    imagery:
       - cattle (bull)
       - crow
       - lion
       - raven
-    holidays:
-      - ostara
+    holiday:
+      - spring equinox
       - summer solstice
-      - yule
-    metals:
+      - winter solstice
+    metal:
       - brass
       - gold
-    numbers:
+    number:
       - 7
-    planets:
+    planet:
       - sun
-    plants:
+    plant:
       - agrimony
       - heliotrope
     zodiac:

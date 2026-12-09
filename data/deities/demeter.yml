@@ -57,7 +57,7 @@ demeter:
   notes:
     - nurture youth
   correspondences:
-    animals:
+    imagery:
       - bee
       - cat
       - dove
@@ -66,15 +66,15 @@ demeter:
       - pig
       - snake
       - weasel
-    elements:
+    element:
       - earth
-    holidays:
+    holiday:
       - lughnasadh
-      - ostara
-    planets:
+      - spring equinox
+    planet:
       - earth
       - saturn
-    plants:
+    plant:
       - barley
       - corn
       - lady's mantle

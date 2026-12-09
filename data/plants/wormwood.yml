@@ -4,8 +4,8 @@ wormwood:
   parts used: leaves, flowers, stems
   planet: mars, saturn
   element: earth, air, fire
-  moon phase: full
-  zodiac sign: gemini, aries, scorpio
+  moon: full
+  zodiac: gemini, aries, scorpio
   chakra: root
   properties:
     - afterlife
@@ -72,7 +72,7 @@ wormwood:
       - toxic in excess; take only small doses
       - use only under professional supervision
       - contains thujone, which is toxic in large amounts
-  holidays:
+  holiday:
     - samhain
   medicinal:
     restriction: with caution

@@ -4,8 +4,8 @@ poppy:
   parts used: flowers, leaves, seeds
   planet: moon, neptune
   element: water
-  moon phase: waning
-  zodiac sign: capricorn, gemini
+  moon: waning
+  zodiac: capricorn, gemini
   chakra: solar plexus, third eye
   properties:
     - afterlife

@@ -57,13 +57,13 @@ marduk:
     - general magic
     - lightning weather
   correspondences:
-    animals:
+    imagery:
       - cattle (bull)
-    elements:
+    element:
       - earth
-    holidays:
-      - yule
-    planets:
+    holiday:
+      - winter solstice
+    planet:
       - jupiter
       - sun
     zodiac:

@@ -60,29 +60,29 @@ brigid:
     - fire control
     - fire magic
   correspondences:
-    animals:
+    imagery:
       - bear
       - cattle (cow)
       - chicken (rooster)
       - sheep (lamb)
       - swan
-    colors:
+    color:
       - blue
-    crystals:
+    crystal:
       - azurite
       - peridot
-    directions:
+    direction:
       - south
-    elements:
+    element:
       - fire
-    holidays:
+    holiday:
       - imbolc
-    planets:
+    planet:
       - neptune
       - sun
-    plants:
+    plant:
       - anemone
-      - blackberry/bram ble
+      - blackberry
       - blackthorn
       - cedar
       - dandelion
@@ -92,7 +92,7 @@ brigid:
       - willow
     tarot:
       - empress
-    weekdays:
+    weekday:
       - sunday
   citation:
     - kynes-correspondences

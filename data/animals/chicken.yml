@@ -15,7 +15,7 @@ chicken:
   notes:
     - power of the inner voice
   correspondences:
-    elements:
+    element:
       - earth
   varieties:
     hen:
@@ -28,7 +28,7 @@ chicken:
         - black death
         - connection to spirits of the dead
       correspondences:
-        deities:
+        deity:
           - cerridwen
     rooster:
       properties:
@@ -61,29 +61,30 @@ chicken:
         - funeral rites
         - spiritual vigilance
       correspondences:
-        colors:
+        color:
           - black
           - red
           - white
-        deities:
+        deity:
           - amaterasu
           - apollo
           - ares
-          - asclepius mercury
+          - asclepius
           - attis
           - brigid
           - helios
           - hermes
           - lugh
-        holidays:
+          - mercury
+        holiday:
           - lughnasadh
-        numbers:
+        number:
           - 5
-        planets:
+        planet:
           - sun
-        plants:
+        plant:
           - ash
-        times:
+        time:
           - dawn
         zodiac:
           - gemini

@@ -35,7 +35,7 @@ vishnu:
     - morality
     - spiritual darkness
   correspondences:
-    animals:
+    imagery:
       - bee
       - boar
       - cattle (bull)
@@ -43,28 +43,27 @@ vishnu:
       - lion
       - snake
       - tortoise
-    chakras:
+      - conch
+      - triton
+    chakra:
       - sacral
-    crystals:
+    crystal:
       - emerald
-    elements:
+    element:
       - earth
-    metals:
+    metal:
       - brass
       - gold
-    planets:
+    planet:
       - sun
-    plants:
+    plant:
       - basil
       - bodhi
-      - holy basil
+      - tulsi
       - jasmine
       - lotus
       - palm
       - walnut
-    sea:
-      - conch
-      - triton
     zodiac:
       - leo
       - libra

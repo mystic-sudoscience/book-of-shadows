@@ -38,15 +38,15 @@ nephthys:
   notes:
     - general magic
   correspondences:
-    animals:
+    imagery:
       - falcon
       - gorilla
       - hawk
       - kite
       - vulture
-    elements:
+    element:
       - earth
-    holidays:
+    holiday:
       - samhain
   citation:
     - kynes-correspondences

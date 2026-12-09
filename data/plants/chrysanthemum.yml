@@ -4,8 +4,8 @@ chrysanthemum:
   parts used: flowers, leaves
   planet: sun
   element: fire
-  moon phase: waning
-  zodiac sign: leo, scorpio, taurus
+  moon: waning
+  zodiac: leo, scorpio, taurus
   chakra: solar plexus, heart
   properties:
     - cheerfulness
@@ -28,8 +28,8 @@ chrysanthemum:
       - toxic
       - may cause allergic reaction in rare cases
       - contains sesquiterpene lactones, which can cause allergic skin reactions
-  holidays:
-    - mabon
+  holiday:
+    - autumn equinox
     - samhain
   medicinal:
     botanical name: Chrysanthemum × morifolium

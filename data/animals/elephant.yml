@@ -58,16 +58,16 @@ elephant:
     - learning and teaching
     - educational opportunities
   correspondences:
-    deities:
+    deity:
       - buddha
       - ganesh
       - indra
       - lakshmi
       - parvati
       - shiva
-    elements:
+    element:
       - earth
-    planets:
+    planet:
       - moon
     zodiac:
       - capricorn

@@ -8,7 +8,7 @@ osprey:
     - freedom
     - insight
   correspondences:
-    planets:
+    planet:
       - moon
   citation:
     - kynes-correspondences

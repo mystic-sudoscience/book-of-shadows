@@ -52,14 +52,12 @@ lion:
     - female power (lioness)
     - fire power (lion)
   correspondences:
-    animals:
+    imagery:
       - griffin
-    deities:
+    deity:
       - amun
       - anat
       - artemis
-      - astarte (lioness)
-      - brigantia (lioness)
       - buddha
       - cybele
       - devi
@@ -73,21 +71,22 @@ lion:
       - isis
       - khnum
       - krishna
-      - lugh. mithras
+      - lugh
+      - mithras
       - nergal
       - parvati
       - rhea
       - sekhmet
       - vishnu
-    directions:
+    direction:
       - south
-    elements:
+    element:
       - fire
-    metals:
+    metal:
       - gold
-    planets:
+    planet:
       - sun
-    seasons:
+    season:
       - spring
       - summer
     zodiac:
@@ -98,5 +97,9 @@ lion:
     lioness:
       properties:
         - female power
+      correspondences:
+        deity:
+          - astarte
+          - brigantia
   citation:
     - kynes-correspondences

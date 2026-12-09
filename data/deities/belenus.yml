@@ -34,22 +34,22 @@ belenus:
     - lightning weather
     - past life memories
   correspondences:
-    animals:
+    imagery:
       - eagle
       - horse
       - robin
-    elements:
+    element:
       - fire
       - water
-    holidays:
+    holiday:
       - beltane
       - samhain
-    metals:
+    metal:
       - brass
       - gold
-    planets:
+    planet:
       - sun
-    plants:
+    plant:
       - ash
       - blackthorn
       - gorse

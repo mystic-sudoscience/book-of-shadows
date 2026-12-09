@@ -35,21 +35,22 @@ astarte:
     - sex magic
     - sexuality
   correspondences:
-    animals:
+    imagery:
       - cattle
       - dove
       - horse
       - lion (lioness)
       - pig (sow)
       - sphinx
-    holidays:
-      - ostara
-    metals:
+      - snail
+    holiday:
+      - spring equinox
+    metal:
       - copper
-    planets:
+    planet:
       - mars
       - venus
-    plants:
+    plant:
       - acacia
       - cedar
       - cypress
@@ -57,9 +58,8 @@ astarte:
       - myrtle
       - palm
       - pine
-      - pomegranate.walnut
-    sea:
-      - moon snail
+      - pomegranate
+      - walnut
     zodiac:
       - aquarius
       - taurus

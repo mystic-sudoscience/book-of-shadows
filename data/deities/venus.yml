@@ -36,27 +36,32 @@ venus:
   notes:
     - attract affection
   correspondences:
-    animals:
+    imagery:
       - dove
-      - scallop swan
+      - scallop
       - sparrow
-    crystals:
+      - swan
+      - coral
+      - cowry
+      - pearl
+    crystal:
       - amethyst
       - emerald
       - lapis lazuli
       - onyx
       - rose quartz
-    holidays:
+    holiday:
       - beltane
-      - ostara
-    metals:
-      - copper gemstones el
-    numbers:
+      - spring equinox
+    metal:
+      - copper
+    number:
       - 2
       - 8
-    planets:
+    planet:
       - venus
-    plants:
+    plant:
+      - anemone
       - angelica
       - apple
       - aster
@@ -73,20 +78,16 @@ venus:
       - marjoram
       - mistletoe
       - myrtle
-      - "pine herb el garden: anemone"
+      - pine
       - raspberry
       - rose
       - sandalwood
       - strawberry
       - vervain
       - violet
-    sea:
-      - coral
-      - cowry
-      - pearl
-    seasons:
+    season:
       - spring
-    weekdays:
+    weekday:
       - friday
     zodiac:
       - libra

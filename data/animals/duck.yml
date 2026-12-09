@@ -38,9 +38,9 @@ duck:
     - opportunities
     - shamanic helper
   correspondences:
-    elements:
+    element:
       - water
-    seasons:
+    season:
       - spring
       - summer
       - winter

@@ -18,11 +18,9 @@ sedna:
   notes:
     - crone magic
   correspondences:
-    animals:
-      - all
-    elements:
+    element:
       - water
-    planets:
+    planet:
       - moon
       - neptune
     zodiac:

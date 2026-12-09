@@ -32,12 +32,12 @@ beaver:
     - creativity with available resources
     - never limit options
   correspondences:
-    elements:
+    element:
       - water
-    plants:
+    plant:
       - aspen
       - poplar
-    times:
+    time:
       - dusk
     zodiac:
       - taurus

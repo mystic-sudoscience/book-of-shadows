@@ -38,7 +38,7 @@ aquarius:
     - intelligence
     - spirituality
   correspondences:
-    holidays:
+    holiday:
       - imbolc
   citation:
     - kynes-correspondences
@@ -86,8 +86,8 @@ aries:
     - leadership
     - passion
   correspondences:
-    holidays:
-      - ostara
+    holiday:
+      - spring equinox
   citation:
     - kynes-correspondences
     - johnson-mystical-stitches
@@ -130,8 +130,8 @@ cancer:
     - psychic ability
     - sensitivity
   correspondences:
-    holidays:
-      - midsummer's eve
+    holiday:
+      - midsummer
   citation:
     - kynes-correspondences
     - johnson-mystical-stitches
@@ -332,8 +332,8 @@ pisces:
     - sensitivity
     - spirituality
   correspondences:
-    holidays:
-      - ostara
+    holiday:
+      - spring equinox
   citation:
     - kynes-correspondences
     - johnson-mystical-stitches
@@ -376,8 +376,8 @@ sagittarius:
     - travel
     - truth
   correspondences:
-    holidays:
-      - yule
+    holiday:
+      - winter solstice
   citation:
     - kynes-correspondences
     - johnson-mystical-stitches

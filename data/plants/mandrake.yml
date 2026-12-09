@@ -3,8 +3,8 @@ mandrake:
   parts used: root, leaves, flowers, berries
   planet: mercury
   element: earth, fire
-  moon phase: waning
-  zodiac sign: taurus, scorpio
+  moon: waning
+  zodiac: taurus, scorpio
   chakra: root, third eye
   properties:
     - amplification

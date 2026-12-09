@@ -44,7 +44,7 @@ athena:
     - strength
     - wisdom
   correspondences:
-    animals:
+    imagery:
       - cattle (ox)
       - crane
       - crow
@@ -57,20 +57,20 @@ athena:
       - raven
       - snake
       - sphinx
-    colors:
+    color:
       - yellow
-    elements:
+    element:
       - air
-    holidays:
+    holiday:
       - feast of epona
       - imbolc
-      - ostara
-    numbers:
+      - spring equinox
+    number:
       - 6
       - 7
-    planets:
+    planet:
       - mercury
-    plants:
+    plant:
       - apple
       - beech
       - fir
@@ -78,7 +78,7 @@ athena:
       - olive
       - spindletree
       - willow
-    weekdays:
+    weekday:
       - wednesday
     zodiac:
       - libra

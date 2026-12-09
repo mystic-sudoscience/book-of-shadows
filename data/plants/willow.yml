@@ -4,8 +4,8 @@ willow:
   parts used: leaves, stems, branches, bark
   planet: moon, venus
   element: water
-  moon phase: full
-  zodiac sign: pisces, cancer
+  moon: full
+  zodiac: pisces, cancer
   chakra: heart, solar plexus
   properties:
     - afterlife
@@ -78,7 +78,7 @@ willow:
       - avoid if nursing
       - not suitable for young children
       - rarely causes gastrointestinal upset
-  holidays:
+  holiday:
     - beltane
     - samhain
   medicinal:

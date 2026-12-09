@@ -53,45 +53,54 @@ dog:
     - stimulate growth
     - loving protection
     - crone magic
-    - general magic (white with red ears)
     - white spirits
   correspondences:
-    deities:
+    deity:
       - anubis
-      - arawn (white with red ears)
       - ares
       - artemis
       - asclepius
-      - cerridwen (greyhound)
       - diana
       - epona
       - faunus
-      - gwydion ( greyhound )
       - hades
       - hecate
       - hera
       - hermes
       - indra
       - lugh
-      - m abon
+      - mabon
       - manannan
       - mars
-      - o din.t hoth
-      - them orrigan (black)
-    elements:
+      - odin
+      - thoth
+      - morrigan
+    element:
       - earth
       - water
-    holidays:
+    holiday:
       - lupercalia
-      - mabon
+      - autumn equinox
       - samhain
       - walpurgis
-    planets:
+    planet:
       - moon
     zodiac:
       - aquarius
       - cancer
       - capricorn
       - scorpio
+  varieties:
+    greyhound:
+      correspondences:
+        deity:
+          - cerridwen
+          - gwydion
+    white with red ears:
+      properties:
+        - magic
+      correspondences:
+        deity:
+          - arawn
   citation:
     - kynes-correspondences

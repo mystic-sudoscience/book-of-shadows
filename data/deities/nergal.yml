@@ -21,13 +21,13 @@ nergal:
   notes:
     - favors
   correspondences:
-    animals:
+    imagery:
       - lion
-    elements:
+    element:
       - fire
-    holidays:
-      - midsummer's eve
-    planets:
+    holiday:
+      - midsummer
+    planet:
       - mars
     zodiac:
       - aries

@@ -15,17 +15,17 @@ hades:
     - prosperity
     - wealth
   correspondences:
-    animals:
+    imagery:
       - dog
       - owl (screech)
       - sheep (black)
       - snake
       - wolf
-    holidays:
+    holiday:
       - samhain
-    numbers:
+    number:
       - 13
-    plants:
+    plant:
       - cypress
       - oak
       - poplar

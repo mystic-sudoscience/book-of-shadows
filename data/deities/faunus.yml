@@ -21,15 +21,15 @@ faunus:
     - protection of crops
     - protection of shepherds
   correspondences:
-    animals:
+    imagery:
       - dog
       - goat
-    holidays:
+    holiday:
       - beltane
       - lupercalia
-    planets:
+    planet:
       - earth
-    plants:
+    plant:
       - holly
       - ivy
     zodiac:

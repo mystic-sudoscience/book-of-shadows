@@ -13,15 +13,15 @@ eos:
   notes:
     - gentleness
   correspondences:
-    animals:
+    imagery:
       - cicada
       - horse
-    colors:
+    color:
       - purple
       - yellow
-    holidays:
-      - ostara
-    plants:
+    holiday:
+      - spring equinox
+    plant:
       - saffron
   citation:
     - kynes-correspondences

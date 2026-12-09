@@ -4,8 +4,8 @@ snapdragon:
   parts used: flowers, seeds
   planet: mars
   element: fire
-  moon phase: full
-  zodiac sign: taurus
+  moon: full
+  zodiac: taurus
   chakra: solar plexus
   properties:
     - assertiveness

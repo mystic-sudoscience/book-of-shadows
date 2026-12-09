@@ -4,8 +4,8 @@ wild violet:
   parts used: flowers, leaves
   planet: venus, jupiter
   element: water
-  moon phase: waxing
-  zodiac sign: scorpio, cancer, libra
+  moon: waxing
+  zodiac: scorpio, cancer, libra
   chakra: third eye, heart
   properties:
     - afterlife
@@ -69,8 +69,8 @@ wild violet:
     cats: false
   notes:
     - also known as blue violet.
-  holidays:
-    - ostara
+  holiday:
+    - spring equinox
   medicinal:
     parts used: flowers, leaves, root
     key constituents:

@@ -4,8 +4,8 @@ cinquefoil:
   parts used: leaves, flowers
   planet: jupiter
   element: fire
-  moon phase: full
-  zodiac sign: gemini
+  moon: full
+  zodiac: gemini
   chakra: throat
   properties:
     - astral realm
@@ -78,7 +78,7 @@ cinquefoil:
     dogs: false
     cats: false
     horses: false
-  holidays:
+  holiday:
     - beltane
   citation:
     - morgana-green-witch

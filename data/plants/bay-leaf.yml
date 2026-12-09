@@ -3,8 +3,8 @@ bay leaf:
   parts used: leaves, stems, branches
   planet: sun
   element: fire
-  moon phase: waxing
-  zodiac sign: capricorn, leo
+  moon: waxing
+  zodiac: capricorn, leo
   chakra: solar plexus, third eye
   properties:
     - protection
@@ -108,7 +108,7 @@ bay leaf:
     preparations:
       - essential oil
       - decoction
-  holidays:
+  holiday:
     - summer solstice
   citation:
     - morgana-green-witch

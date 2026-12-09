@@ -37,17 +37,17 @@ rabbit:
   notes:
     - gentleness
   correspondences:
-    deities:
+    deity:
       - hecate
       - ostara
-    holidays:
+    holiday:
       - beltane
-      - ostara
-    planets:
+      - spring equinox
+    planet:
       - moon
-    seasons:
+    season:
       - spring
-    times:
+    time:
       - dawn
       - dusk
   citation:

@@ -4,8 +4,8 @@ heather:
   parts used: stems, flowers
   planet: mercury
   element: water
-  moon phase: waxing
-  zodiac sign: gemini
+  moon: waxing
+  zodiac: gemini
   chakra: solar plexus
   properties:
     - attract luck
@@ -64,7 +64,7 @@ heather:
     humans: false
     dogs: false
     cats: false
-  holidays:
+  holiday:
     - samhain
     - summer solstice
   medicinal:

@@ -13,21 +13,22 @@ tiamat:
   notes:
     - dragon magic
   correspondences:
-    animals:
+    imagery:
       - dragon
       - hyena
       - raven
+      - scorpion
       - spider
-      - "vulture insects el misc.: scorpion"
-    crystals:
+      - vulture
+    crystal:
       - beryl
-    elements:
+    element:
       - water
-    holidays:
-      - yule
-    numbers:
+    holiday:
+      - winter solstice
+    number:
       - 11
-    planets:
+    planet:
       - neptune
     zodiac:
       - aries

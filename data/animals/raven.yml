@@ -70,7 +70,7 @@ raven:
     - shapeshifting
     - battlefields
   correspondences:
-    deities:
+    deity:
       - amaterasu
       - apollo
       - asclepius
@@ -88,19 +88,19 @@ raven:
       - odin
       - rhiannon
       - saturn
-      - them orrigan
-      - tiam at
-    directions:
+      - morrigan
+      - tiamat
+    direction:
       - east
-    holidays:
-      - yule
+    holiday:
+      - winter solstice
     moon:
       - march
-    planets:
+    planet:
       - saturn
       - sun
       - venus
-    plants:
+    plant:
       - aspen
     zodiac:
       - gemini

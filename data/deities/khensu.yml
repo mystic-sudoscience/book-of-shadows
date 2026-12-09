@@ -14,18 +14,18 @@ khensu:
     - rebirth/renewal
     - travel
   correspondences:
-    animals:
+    imagery:
       - baboon
       - crocodile
       - falcon
-    colors:
+    color:
       - silver
-    numbers:
+    number:
       - 9
-    planets:
+    planet:
       - moon
       - saturn
-    plants:
+    plant:
       - moonwort
   citation:
     - kynes-correspondences

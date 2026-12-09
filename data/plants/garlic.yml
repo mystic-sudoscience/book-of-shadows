@@ -4,8 +4,8 @@ garlic:
   parts used: bulb
   planet: mars
   element: fire
-  moon phase: waxing
-  zodiac sign: aries
+  moon: waxing
+  zodiac: aries
   chakra: solar plexus
   properties:
     - banish
@@ -138,7 +138,7 @@ garlic:
       - use with caution with blood pressure medication, based on a single case report
     contraindications:
       - stop 10 days before surgery because of bleeding risk
-  holidays:
+  holiday:
     - samhain
   citation:
     - morgana-green-witch

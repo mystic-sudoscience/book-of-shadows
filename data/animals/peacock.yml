@@ -38,7 +38,7 @@ peacock:
     - connection to past lives
     - funerary symbol
   correspondences:
-    deities:
+    deity:
       - amun
       - brahma
       - devi
@@ -51,11 +51,11 @@ peacock:
       - pan
       - sarasvati
       - zeus
-    elements:
+    element:
       - fire
     moon:
       - full
-    planets:
+    planet:
       - moon
       - sun
     zodiac:

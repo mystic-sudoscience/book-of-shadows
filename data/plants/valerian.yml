@@ -4,8 +4,8 @@ valerian:
   parts used: flowers, leaves, root
   planet: venus, mercury, saturn
   element: water
-  moon phase: full
-  zodiac sign: scorpio, virgo, aquarius
+  moon: full
+  zodiac: scorpio, virgo, aquarius
   chakra: root, throat
   properties:
     - anger

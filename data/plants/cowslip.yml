@@ -4,8 +4,8 @@ cowslip:
   parts used: leaves, flowers
   planet: venus
   element: water
-  moon phase: new
-  zodiac sign: aries, scorpio
+  moon: new
+  zodiac: aries, scorpio
   chakra: sacral
   properties:
     - afterlife
@@ -42,8 +42,8 @@ cowslip:
       - avoid if pregnant
       - do not take if allergic to aspirin or using anticoagulants
       - excessive doses can cause vomiting and diarrhea
-  holidays:
-    - ostara
+  holiday:
+    - spring equinox
   medicinal:
     restriction: with caution
     parts used: flowers, leaves, root

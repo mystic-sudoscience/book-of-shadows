@@ -4,8 +4,8 @@ dandelion:
   parts used: leaves, flowers, root
   planet: jupiter, saturn
   element: air, earth
-  moon phase: waxing
-  zodiac sign: sagittarius, capricorn, pisces
+  moon: waxing
+  zodiac: sagittarius, capricorn, pisces
   chakra: throat, root, solar plexus
   properties:
     - abundance

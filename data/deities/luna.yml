@@ -10,21 +10,21 @@ luna:
   notes:
     - sleep
   correspondences:
-    colors:
+    color:
       - silver
-    crystals:
+    crystal:
       - moonstone
       - selenite
-    holidays:
+    holiday:
       - festival of luna
-    metals:
+    metal:
       - silver
-    numbers:
+    number:
       - 9
-    planets:
+    planet:
       - moon
-    plants:
-      - moonwort gemstones el
+    plant:
+      - moonwort
       - rowan
       - willow
     zodiac:

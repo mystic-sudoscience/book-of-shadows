@@ -3,8 +3,8 @@ plantain:
   parts used: flowers, leaves, root
   planet: venus
   element: earth
-  moon phase: waxing
-  zodiac sign: taurus, virgo
+  moon: waxing
+  zodiac: taurus, virgo
   chakra: solar plexus, sacral
   properties:
     - healing

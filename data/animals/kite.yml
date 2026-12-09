@@ -17,7 +17,7 @@ kite:
   notes:
     - favors
   correspondences:
-    deities:
+    deity:
       - apollo
       - nephthys
   citation:

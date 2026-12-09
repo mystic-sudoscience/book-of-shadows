@@ -11,14 +11,14 @@ geb:
   notes:
     - judge
   correspondences:
-    animals:
+    imagery:
       - crocodile
       - goose
-    elements:
+    element:
       - earth
-    planets:
+    planet:
       - earth
-    plants:
+    plant:
       - barley
       - reed
   citation:

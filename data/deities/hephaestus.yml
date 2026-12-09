@@ -12,16 +12,16 @@ hephaestus:
     - skills
     - wisdom
   correspondences:
-    animals:
+    imagery:
       - crane
       - donkey
-    elements:
+    element:
       - fire
-    numbers:
+    number:
       - 1
-    plants:
+    plant:
       - fennel
-    seasons:
+    season:
       - winter
     zodiac:
       - libra

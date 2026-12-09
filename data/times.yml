@@ -12,8 +12,8 @@ dawn:
     - vitality
     - youth
   correspondences:
-    holidays:
-      - ostara
+    holiday:
+      - spring equinox
   citation:
     - kynes-correspondences
 noon:
@@ -23,7 +23,7 @@ noon:
     - strength
     - willpower
   correspondences:
-    holidays:
+    holiday:
       - summer solstice
   citation:
     - kynes-correspondences
@@ -35,8 +35,8 @@ dusk:
     - otherworld/underworld
     - sorrow
   correspondences:
-    holidays:
-      - mabon
+    holiday:
+      - autumn equinox
   citation:
     - kynes-correspondences
 midnight:
@@ -45,7 +45,7 @@ midnight:
     - endings
     - release
   correspondences:
-    holidays:
-      - yule
+    holiday:
+      - winter solstice
   citation:
     - kynes-correspondences

@@ -18,14 +18,14 @@ porcupine:
     - individual path
     - spirit realm
   correspondences:
-    crystals:
+    crystal:
       - salt
-    elements:
+    element:
       - fire
-    plants:
+    plant:
       - fir
       - pine
-    seasons:
+    season:
       - autumn
   citation:
     - kynes-correspondences

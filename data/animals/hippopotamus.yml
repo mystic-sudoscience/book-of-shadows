@@ -10,10 +10,10 @@ hippopotamus:
     - protection
     - strength
   correspondences:
-    deities:
+    deity:
       - hathor
       - set
-    elements:
+    element:
       - earth
       - water
   citation:

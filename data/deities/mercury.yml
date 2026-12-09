@@ -29,27 +29,27 @@ mercury:
     - prosperity
     - travel
   correspondences:
-    animals:
+    imagery:
       - chicken (rooster)
       - goat
       - hawk
       - snake
       - tortoise
-    crystals:
+    crystal:
       - emerald
-    elements:
+    element:
       - air
-    numbers:
+    number:
       - 8
-    planets:
+    planet:
       - mercury
-    plants:
+    plant:
       - anise
       - hazel
       - palm
       - vervain
       - willow
-    weekdays:
+    weekday:
       - wednesday
     zodiac:
       - cancer

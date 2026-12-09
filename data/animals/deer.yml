@@ -44,20 +44,20 @@ deer:
     - gentleness
     - guide souls
   correspondences:
-    deities:
+    deity:
       - artemis
       - athena
-      - cailleach
+      - cailleach bheur
       - diana
-    holidays:
+    holiday:
       - imbolc
-    numbers:
+    number:
       - 7
-    planets:
+    planet:
       - sun
-    plants:
+    plant:
       - pine
-    seasons:
+    season:
       - autumn
       - spring
     zodiac:
@@ -94,7 +94,7 @@ deer:
         - white otherworld/underworld
         - white quests
       correspondences:
-        deities:
+        deity:
           - adonis
           - aphrodite
           - apollo
@@ -102,11 +102,11 @@ deer:
           - gwydion
           - nemesis
           - silvanus
-        elements:
+        element:
           - earth
-        holidays:
-          - yule
-        planets:
+        holiday:
+          - winter solstice
+        planet:
           - earth
           - jupiter
     white stag:

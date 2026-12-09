@@ -37,24 +37,23 @@ crocodile:
   notes:
     - deceit
   correspondences:
-    animals:
+    imagery:
       - dragon
-    deities:
-      - canga
+      - conch
+    deity:
+      - ganga
       - coatlicue
       - geb
       - helios
       - khensu
       - osiris
       - set
-    elements:
+    element:
       - earth
       - water
-    planets:
+    planet:
       - moon
-    plants:
-      - water lily
-    sea:
-      - conch
+    plant:
+      - lily
   citation:
     - kynes-correspondences

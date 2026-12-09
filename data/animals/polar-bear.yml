@@ -61,11 +61,11 @@ polar bear:
     - survival skills
     - traditional knowledge
   correspondences:
-    directions:
+    direction:
       - north
-    elements:
+    element:
       - water
-    seasons:
+    season:
       - winter
   citation:
     - kynes-correspondences

@@ -32,22 +32,22 @@ wren:
     - no fear
     - resourceful mind
   correspondences:
-    deities:
+    deity:
       - saturn
-    elements:
+    element:
       - fire
-    holidays:
-      - hunting of the wren
+    holiday:
+
       - new year's day
       - saturnalia
       - summer solstice
-      - yule
-    planets:
+      - winter solstice
+    planet:
       - saturn
       - sun
-    plants:
+    plant:
       - oak
-    seasons:
+    season:
       - spring
   citation:
     - kynes-correspondences

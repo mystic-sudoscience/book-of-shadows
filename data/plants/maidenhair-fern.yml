@@ -3,8 +3,8 @@ maidenhair fern:
   parts used: leaves
   planet: mercury
   element: earth
-  moon phase: waxing
-  zodiac sign: taurus
+  moon: waxing
+  zodiac: taurus
   chakra: crown
   properties:
     - healing
@@ -18,8 +18,8 @@ maidenhair fern:
     notes:
       - avoid if pregnant
       - do not take internally in high doses
-  holidays:
-    - mabon
+  holiday:
+    - autumn equinox
   medicinal:
     parts used: aerial parts
     key constituents:

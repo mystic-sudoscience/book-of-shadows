@@ -4,9 +4,9 @@ honeysuckle:
   parts used: flowers
   planet: jupiter, mercury
   element: earth
-  moon phase: full
-  zodiac sign: aries, cancer, capricorn, leo, pisces, sagittarius, scorpio, taurus, virgo
-  chakra: all
+  moon: full
+  zodiac: aries, cancer, capricorn, leo, pisces, sagittarius, scorpio, taurus, virgo
+  chakra: root, sacral, solar plexus, heart, throat, third eye, crown
   properties:
     - abundance
     - affection
@@ -77,9 +77,9 @@ honeysuckle:
     cats: true
     notes:
       - do not eat the berries, which are thought to be toxic
-  holidays:
+  holiday:
     - beltane
-    - ostara
+    - spring equinox
   medicinal:
     botanical name: Lonicera japonica
     parts used: flowers, leaves, bark

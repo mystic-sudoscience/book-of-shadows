@@ -19,11 +19,11 @@ ibis:
     - general magic
     - practicality
   correspondences:
-    deities:
+    deity:
       - hermes
       - isis
       - thoth
-    planets:
+    planet:
       - moon
     zodiac:
       - cancer

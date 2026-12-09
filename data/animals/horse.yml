@@ -72,11 +72,9 @@ horse:
     - spiritual quests
     - swift action
   correspondences:
-    deities:
+    deity:
       - agni
-      - aine (red mare)
       - apollo
-      - arawn (pale)
       - artemis
       - astarte
       - athena
@@ -101,19 +99,19 @@ horse:
       - poseidon
       - selene
       - surya
-      - them orrigan
+      - morrigan
       - vishnu
-    elements:
+    element:
       - fire
       - water
-    holidays:
+    holiday:
       - feast of epona
-      - midsummer's eve
+      - midsummer
       - summer solstice
-    planets:
+    planet:
       - earth
       - moon
-    plants:
+    plant:
       - gorse
     zodiac:
       - pisces
@@ -123,9 +121,16 @@ horse:
       properties:
         - innocence
       correspondences:
-        deities:
-          - helios issue
-          - "intention/pow er: innocence"
+        deity:
+          - helios
           - rhiannon
+    red mare:
+      correspondences:
+        deity:
+          - aine
+    pale:
+      correspondences:
+        deity:
+          - arawn
   citation:
     - kynes-correspondences

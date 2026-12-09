@@ -11,10 +11,10 @@ baboon:
   notes:
     - defense of family
   correspondences:
-    deities:
+    deity:
       - khensu
       - thoth
-    planets:
+    planet:
       - sun
   citation:
     - kynes-correspondences

@@ -89,11 +89,11 @@ apple:
     - peace
   notes:
     - symbol of immortality
-  holidays:
+  holiday:
     - beltane
     - lughnasadh
     - samhain
-    - yule
+    - winter solstice
   toxicity:
     dogs: true
     cats: true

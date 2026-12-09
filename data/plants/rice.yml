@@ -12,16 +12,16 @@ rice:
     - protection
     - rain magic
     - wealth
-  holidays:
+  holiday:
     - imbolc
     - lughnasadh
-    - mabon
+    - autumn equinox
     - vasant panchami
     - walpurgis
   correspondences:
-    colors:
+    color:
       - yellow
-    deities:
+    deity:
       - amaterasu
       - bertha
       - ceres

@@ -22,13 +22,13 @@ pushan:
     - guardian of roads
     - guardian of the dead
   correspondences:
-    animals:
+    imagery:
       - cattle
       - goat
-    metals:
+    metal:
       - brass
       - gold
-    planets:
+    planet:
       - sun
   citation:
     - kynes-correspondences

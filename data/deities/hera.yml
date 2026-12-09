@@ -31,7 +31,7 @@ hera:
     - protection
     - wisdom
   correspondences:
-    animals:
+    imagery:
       - cattle (cow)
       - crane
       - cuckoo
@@ -42,23 +42,23 @@ hera:
       - lion
       - peacock
       - stork
-    elements:
+    element:
       - air
-    holidays:
+    holiday:
       - new year's day
-      - ostara
-    numbers:
+      - spring equinox
+    number:
       - 8
-    planets:
+    planet:
       - jupiter
       - pluto
       - saturn
-    plants:
+    plant:
       - apple
       - iris
       - lily
       - oak
-      - orrisroot
+      - orris
       - pomegranate
       - willow
     zodiac:

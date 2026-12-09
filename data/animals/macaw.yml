@@ -11,9 +11,9 @@ macaw:
     - solar energy
     - visions
   correspondences:
-    elements:
+    element:
       - fire
-    planets:
+    planet:
       - sun
   varieties:
     scarlet:

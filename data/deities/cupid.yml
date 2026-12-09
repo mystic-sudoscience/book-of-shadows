@@ -16,13 +16,14 @@ cupid:
   notes:
     - loneliness
   correspondences:
-    crystals:
+    crystal:
       - opal
-    holidays:
+    holiday:
       - beltane
       - imbolc
-    plants:
-      - "cypress herb e carden: rose"
+    plant:
+      - cypress
+      - rose
     zodiac:
       - pisces
   citation:

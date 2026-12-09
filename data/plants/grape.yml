@@ -4,8 +4,8 @@ grape:
   parts used: leaves, fruit
   planet: moon
   element: water
-  moon phase: full
-  zodiac sign: taurus
+  moon: full
+  zodiac: taurus
   chakra: root
   properties:
     - abundance
@@ -25,8 +25,8 @@ grape:
     humans: false
     dogs: true
     cats: true
-  holidays:
-    - mabon
+  holiday:
+    - autumn equinox
   medicinal:
     parts used: leaves, fruit, seeds, sap
     key constituents:

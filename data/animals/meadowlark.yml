@@ -11,11 +11,11 @@ meadowlark:
     - luck
     - self-improvement
   correspondences:
-    holidays:
+    holiday:
       - summer solstice
-    planets:
+    planet:
       - moon
-    seasons:
+    season:
       - summer
   citation:
     - kynes-correspondences

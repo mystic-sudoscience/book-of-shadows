@@ -74,23 +74,23 @@ shiva:
     - lightning weather
     - loneliness
   correspondences:
-    animals:
+    imagery:
       - antelope
       - cattle ( bull )
       - elephant
       - phoenix
       - rat
       - tiger
-    chakras:
+    chakra:
       - crown
-    colors:
+    color:
       - silver
-    numbers:
+    number:
       - 9
-    planets:
+    planet:
       - moon
       - sun
-    plants:
+    plant:
       - moonwort
     zodiac:
       - libra

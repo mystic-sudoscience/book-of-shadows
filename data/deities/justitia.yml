@@ -5,27 +5,28 @@ justitia:
   also known as:
     - iustitia
   properties:
+    - balance
+    - fairness
     - guidance
     - honor
     - justice
+    - morality
+    - protection
   notes:
+    - punishment
   correspondences:
-    animals:
-      - balance
-      - eagle ishment
-      - fairness
-      - morality
-      - protection
-    colors:
+    imagery:
+      - eagle
+    color:
       - blue (dark)
       - purple
-    crystals:
+    crystal:
       - amethyst
       - lapis lazuli
       - sapphire
-    metals:
+    metal:
       - tin
-    planets:
+    planet:
       - jupiter
     zodiac:
       - libra

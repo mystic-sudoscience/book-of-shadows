@@ -54,36 +54,40 @@ goose:
     - support of others during healing
     - safe return from travel
   correspondences:
-    deities:
+    deity:
       - amun
       - aphrodite
       - bertha
       - brahma
-      - ceb
+      - geb
       - hera
       - isis
       - juno
       - odin
       - osiris
       - ra
-    elements:
+    element:
       - earth
-    holidays:
-      - mabon
-    planets:
+    holiday:
+      - autumn equinox
+    planet:
       - sun
-    seasons:
+    season:
       - autumn
     zodiac:
       - libra
   varieties:
     snow:
       correspondences:
-        holidays:
-          - yule
+        holiday:
+          - winter solstice
         moon:
           - full
         zodiac:
           - capricorn
+    wild:
+      correspondences:
+        holiday:
+          - autumn equinox
   citation:
     - kynes-correspondences

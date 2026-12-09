@@ -4,8 +4,8 @@ st. john's wort:
   parts used: flowers
   planet: sun
   element: fire
-  moon phase: waxing
-  zodiac sign: leo, libra
+  moon: waxing
+  zodiac: leo, libra
   chakra: third eye, solar plexus
   properties:
     - banish
@@ -81,8 +81,8 @@ st. john's wort:
       - contains hypericin, which can increase sensitivity to sunlight
       - contains hyperforin, which can interact with medicines
       - contains hypericin, which can cause sun sensitivity in horses and livestock
-  holidays:
-    - midsummer's eve
+  holiday:
+    - midsummer
     - summer solstice
   medicinal:
     restriction: with caution

@@ -68,17 +68,17 @@ corn:
       - standard dose
     interactions:
       - none known
-  holidays:
+  holiday:
     - imbolc
     - lughnasadh
-    - mabon
+    - autumn equinox
     - walpurgis
   correspondences:
-    animals:
+    imagery:
       - jaguar
-    colors:
+    color:
       - yellow
-    deities:
+    deity:
       - bertha
       - ceres
       - cerridwen
@@ -92,12 +92,12 @@ corn:
       - spider woman
       - surya
       - xochiquetzal
-    directions:
+    direction:
       - west
     moon:
       - full (august)
       - full (june)
-    seasons:
+    season:
       - summer
     tarot:
       - empress

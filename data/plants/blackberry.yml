@@ -4,8 +4,8 @@ blackberry:
   parts used: leaves, fruit
   planet: venus
   element: water
-  moon phase: full
-  zodiac sign: aries, scorpio, taurus
+  moon: full
+  zodiac: aries, scorpio, taurus
   chakra: throat
   properties:
     - attachments
@@ -43,11 +43,11 @@ blackberry:
     - protection
     - spirits
     - wealth
-  holidays:
+  holiday:
     - beltane
     - imbolc
     - lughnasadh
-    - mabon
+    - autumn equinox
   medicinal:
     botanical name: Rubus fruticosus
     parts used: leaves, berries

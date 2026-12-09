@@ -28,9 +28,9 @@ crab:
   notes:
     - protection of the home
   correspondences:
-    holidays:
+    holiday:
       - summer solstice
-    planets:
+    planet:
       - moon
       - sun
     tarot:

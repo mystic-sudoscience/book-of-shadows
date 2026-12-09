@@ -3,7 +3,7 @@ horse chestnut:
   type: tree
   planet: jupiter
   element: fire
-  zodiac sign: sagittarius, pisces
+  zodiac: sagittarius, pisces
   properties:
     - money
     - healing

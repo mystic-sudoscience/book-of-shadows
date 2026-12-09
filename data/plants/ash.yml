@@ -4,8 +4,8 @@ ash:
   parts used: leaves, bark
   planet: sun
   element: fire
-  moon phase: waxing
-  zodiac sign: sagittarius
+  moon: waxing
+  zodiac: sagittarius
   chakra: heart
   properties:
     - ambition
@@ -65,7 +65,7 @@ ash:
     - purification
     - rebirth/renewal
   notes:
-    - burn ash at yule for a prosperous new year
+    - burn ash at winter solstice for a prosperous new year
   medicinal:
     botanical name: Fraxinus excelsior
     parts used: leaves, bark, seeds
@@ -83,9 +83,9 @@ ash:
     uses:
       - fevers
       - constipation
-  holidays:
+  holiday:
     - beltane
-    - ostara
+    - spring equinox
     - walpurgis
   citation:
     - morgana-green-witch

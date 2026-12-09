@@ -18,15 +18,15 @@ maat:
   notes:
     - morality
   correspondences:
-    animals:
+    imagery:
       - ostrich
       - vulture
-    crystals:
+    crystal:
       - jade
       - turquoise
-    holidays:
-      - yule
-    planets:
+    holiday:
+      - winter solstice
+    planet:
       - mercury
     zodiac:
       - libra

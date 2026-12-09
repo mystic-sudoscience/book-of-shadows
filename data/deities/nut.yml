@@ -11,16 +11,18 @@ nut:
     - rebirth/renewal
     - weather
   correspondences:
-    animals:
+    imagery:
       - boar
       - cattle (cow)
       - pig (sow)
-    elements:
+    crystal:
+      - lapis lazuli
+    element:
       - air
-    planets:
+    planet:
       - jupiter
-    plants:
-      - "sycamore gemstone/w lineral: lapis lazuli"
+    plant:
+      - sycamore
     zodiac:
       - aquarius
   citation:

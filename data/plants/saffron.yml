@@ -4,8 +4,8 @@ saffron:
   parts used: flower stigmas
   planet: sun
   element: fire
-  moon phase: waxing
-  zodiac sign: leo, scorpio
+  moon: waxing
+  zodiac: leo, scorpio
   chakra: root, sacral
   properties:
     - anger
@@ -60,7 +60,7 @@ saffron:
       - avoid if pregnant
       - toxic in excess
       - contains safranal, which is toxic in large amounts
-  holidays:
+  holiday:
     - summer solstice
   medicinal:
     parts used: stigma

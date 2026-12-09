@@ -47,25 +47,25 @@ the dagda:
     - general power
     - warrior skills
   correspondences:
-    animals:
+    imagery:
       - hawk
       - pig
-    colors:
+    color:
       - white
-    crystals:
+    crystal:
       - diamond
       - zircon
-    directions:
+    direction:
       - east
-    holidays:
+    holiday:
       - imbolc
-      - ostara
+      - spring equinox
       - samhain
-    plants:
+    plant:
       - ash
       - aspen
       - birch
-      - blackberry/bram ble
+      - blackberry
       - blackthorn
       - elder
       - gorse
@@ -75,6 +75,6 @@ the dagda:
       - rowan
       - yew
     tarot:
-      - high priest
+      - high priestess
   citation:
     - kynes-correspondences

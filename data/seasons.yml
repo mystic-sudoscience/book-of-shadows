@@ -26,9 +26,9 @@ spring:
     - rebirth/renewal
     - youth
   correspondences:
-    holidays:
+    holiday:
       - beltane
-      - ostara
+      - spring equinox
   citation:
     - kynes-correspondences
 summer:
@@ -45,7 +45,7 @@ summer:
     - strength
     - warmth
   correspondences:
-    holidays:
+    holiday:
       - lughnasadh
       - summer solstice
   citation:
@@ -64,8 +64,8 @@ autumn:
     - sorrow
     - transformation
   correspondences:
-    holidays:
-      - mabon
+    holiday:
+      - autumn equinox
       - samhain
   citation:
     - kynes-correspondences
@@ -96,8 +96,8 @@ winter:
     - introspection
     - sleep
   correspondences:
-    holidays:
+    holiday:
       - imbolc
-      - yule
+      - winter solstice
   citation:
     - kynes-correspondences

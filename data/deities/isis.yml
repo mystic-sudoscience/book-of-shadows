@@ -82,7 +82,7 @@ isis:
     - quests
     - teaching learning
   correspondences:
-    animals:
+    imagery:
       - cattle (cow)
       - dove
       - goose
@@ -95,39 +95,39 @@ isis:
       - sphinx
       - swallow
       - vulture
-    crystals:
-      - carneliar moonstone
+      - coral
+      - pearl
+    crystal:
+      - carnelian
+      - moonstone
       - emerald
       - jasper
       - lapis lazuli
       - sapphire (star)
-    elements:
+    element:
       - water
-    holidays:
+    holiday:
       - birthday of isis
-      - ostara
-      - yule
-    metals:
+      - spring equinox
+      - winter solstice
+    metal:
       - silver
-    planets:
+    planet:
       - earth
       - moon
       - uranus
-    plants:
+    plant:
       - fir
       - heather
       - iris
       - lotus
       - myrrh
-      - orrisroot
+      - orris
       - palm
       - pine
       - rose
       - sycamore
       - vervain
-    sea:
-      - coral
-      - pearl
     zodiac:
       - aquarius
       - cancer

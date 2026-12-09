@@ -17,27 +17,28 @@ helios:
     - wealth
     - wishes
   correspondences:
-    animals:
+    imagery:
       - cattle (ox)
       - chicken (rooster)
       - crocodile
       - horse (white)
       - lion
-    crystals:
+    crystal:
       - beryl (golden)
-    holidays:
+    holiday:
       - imbolc
-      - yule
-    metals:
+      - winter solstice
+    metal:
       - brass
       - gold
-    planets:
+    planet:
       - sun
-    plants:
+    plant:
       - frankincense
       - laurel
-      - "oak herb el garden: heliotrope"
-    weekdays:
+      - oak
+      - heliotrope
+    weekday:
       - sunday
     zodiac:
       - leo

@@ -4,8 +4,8 @@ lilac:
   parts used: flowers
   planet: venus
   element: water
-  moon phase: full
-  zodiac sign: libra, taurus
+  moon: full
+  zodiac: libra, taurus
   chakra: crown
   properties:
     - attraction
@@ -73,7 +73,7 @@ lilac:
     cats: true
     notes:
       - nontoxic to pets in small amounts
-  holidays:
+  holiday:
     - beltane
   citation:
     - morgana-green-witch

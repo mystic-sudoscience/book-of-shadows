@@ -11,15 +11,15 @@ rye:
     - fidelity
     - love
     - wealth
-  holidays:
+  holiday:
     - imbolc
     - lughnasadh
-    - mabon
+    - autumn equinox
     - walpurgis
   correspondences:
-    colors:
+    color:
       - yellow
-    deities:
+    deity:
       - bertha
       - ceres
       - cerridwen

@@ -4,8 +4,8 @@ daffodil:
   parts used: bulb, flower
   planet: venus
   element: water
-  moon phase: full
-  zodiac sign: leo
+  moon: full
+  zodiac: leo
   chakra: heart
   properties:
     - afterlife
@@ -21,8 +21,8 @@ daffodil:
     - spirits
     - fairy magic
     - luck
-  holidays:
-    - ostara
+  holiday:
+    - spring equinox
   toxicity:
     humans: true
     dogs: true

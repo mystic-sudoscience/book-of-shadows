@@ -38,14 +38,14 @@ balder:
   notes:
     - prophetic dreams
   correspondences:
-    holidays:
+    holiday:
       - beltane
-      - midsummer's eve
+      - midsummer
       - summer solstice
-      - yule
-    numbers:
+      - winter solstice
+    number:
       - 12
-    plants:
+    plant:
       - juniper
       - laurel
       - mistletoe

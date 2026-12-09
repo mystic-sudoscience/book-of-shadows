@@ -55,7 +55,7 @@ bee:
     - sweetness of life
     - symbol of the soul
   correspondences:
-    deities:
+    deity:
       - apollo
       - cybele
       - demeter
@@ -64,14 +64,14 @@ bee:
       - krishna
       - ra
       - vishnu
-    elements:
+    element:
       - fire
-    holidays:
+    holiday:
       - beltane
-    planets:
+    planet:
       - saturn
       - sun
-    plants:
+    plant:
       - lemon balm
       - willow
   varieties:

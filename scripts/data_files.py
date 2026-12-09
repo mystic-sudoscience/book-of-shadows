@@ -12,6 +12,17 @@ import yaml
 
 DATA_DIR = Path(__file__).resolve().parent.parent / "data"
 
+# Correspondences name items by kind (singular, as the app uses); the data
+# itself lives in collections named after the file or folder (mostly plural).
+# "sea" is From the Sea items, not yet a collection.
+COLLECTION_BY_KIND = {
+    "animal": "animals", "chakra": "chakras", "color": "colors", "crystal": "crystals",
+    "deity": "deities", "direction": "directions", "element": "elements", "holiday": "holidays",
+    "imagery": "imagery", "metal": "metals", "moon": "moon", "number": "numbers",
+    "planet": "planets", "plant": "plants", "sea": "sea", "season": "seasons",
+    "tarot": "tarot", "time": "times", "weekday": "weekdays", "zodiac": "zodiac",
+}
+
 
 def slug(name):
     """The filename (without .yml) for an entry: "adder's tongue" -> "adders-tongue"."""

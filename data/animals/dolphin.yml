@@ -71,20 +71,21 @@ dolphin:
     - knowledge of the life force
     - power through self-control
   correspondences:
-    deities:
+    deity:
       - amphitrite
-      - aphrodite cods; apollo
+      - aphrodite
+      - apollo
       - dionysus
       - manannan
       - neptune
       - poseidon
-    directions:
+    direction:
       - west
-    elements:
+    element:
       - water
-    holidays:
+    holiday:
       - new year's day
-    planets:
+    planet:
       - moon
     zodiac:
       - capricorn

@@ -19,25 +19,24 @@ persephone:
   notes:
     - crone magic
   correspondences:
-    animals:
+    imagery:
       - bat
       - owl (screech)
-    elements:
+    holiday:
+      - lughnasadh
+      - autumn equinox
+      - spring equinox
+      - twelfth night
+    planet:
+      - moon
+      - pluto
+    plant:
       - cedar
       - cherry
-      - earth trees; aspen
+      - aspen
       - fir
       - pomegranate
       - poplar
-    holidays:
-      - lughnasadh
-      - mabon
-      - ostara
-      - twelfth night
-    planets:
-      - moon
-      - pluto
-    plants:
       - corn
       - daffodil
       - dittany

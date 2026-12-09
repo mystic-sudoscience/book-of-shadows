@@ -34,9 +34,9 @@ armadillo:
     - control sensitivity
     - explore emotions safely
   correspondences:
-    elements:
+    element:
       - earth
-    numbers:
+    number:
       - 4
   citation:
     - kynes-correspondences

@@ -29,7 +29,7 @@ new:
     - night magic
     - rebirth/renewal
   correspondences:
-    holidays:
+    holiday:
       - samhain
   citation:
     - kynes-correspondences
@@ -72,7 +72,7 @@ waxing:
     - money
     - motivation
   correspondences:
-    holidays:
+    holiday:
       - imbolc
   citation:
     - kynes-correspondences
@@ -231,7 +231,7 @@ full:
         - home
         - truth
   correspondences:
-    holidays:
+    holiday:
       - beltane
       - festival of luna
   citation:
@@ -274,7 +274,7 @@ waning:
     - reversal
     - transformation
   correspondences:
-    holidays:
+    holiday:
       - lughnasadh
   citation:
     - kynes-correspondences

@@ -18,12 +18,12 @@ mimir:
     - decisions
     - secret knowledge
   correspondences:
-    elements:
+    element:
       - air
       - earth
       - fire
       - water
-    plants:
+    plant:
       - ash
   citation:
     - kynes-correspondences

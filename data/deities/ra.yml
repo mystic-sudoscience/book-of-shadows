@@ -42,7 +42,8 @@ ra:
     - truth
     - warmth
   correspondences:
-    animals:
+    imagery:
+      - bee
       - beetle (scarab)
       - cat
       - cattle
@@ -50,27 +51,27 @@ ra:
       - goose
       - hawk
       - phoenix
-      - "snake insects elm isc.: bee"
+      - snake
       - swallow
-    crystals:
-      - myrrh eye
-      - tiger's lotus
+    crystal:
+      - tiger's eye
       - topaz
-    holidays:
+    holiday:
       - summer solstice
-      - yule
-    metals:
+      - winter solstice
+    metal:
       - brass
       - gold
-    planets:
+    planet:
       - sun
-    plants:
+    plant:
       - acacia
       - cedar
       - frankincense
-      - gemstones
+      - myrrh
       - heliotrope
       - laurel
+      - lotus
       - olive
     zodiac:
       - aries

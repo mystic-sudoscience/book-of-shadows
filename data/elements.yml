@@ -65,10 +65,10 @@ earth:
     - stability
     - wealth
   correspondences:
-    holidays:
+    holiday:
       - earth day
-      - hunting of the wren
-      - yule
+
+      - winter solstice
   citation:
     - cunningham-herbs
     - kynes-correspondences
@@ -134,8 +134,8 @@ air:
     - travel
     - wisdom
   correspondences:
-    holidays:
-      - ostara
+    holiday:
+      - spring equinox
   citation:
     - cunningham-herbs
     - kynes-correspondences
@@ -204,7 +204,7 @@ fire:
     - transformation
     - willpower
   correspondences:
-    holidays:
+    holiday:
       - beltane
       - imbolc
       - summer solstice
@@ -280,8 +280,8 @@ water:
     - reconciliation
     - sleep
   correspondences:
-    holidays:
-      - mabon
+    holiday:
+      - autumn equinox
       - neptunalia
   citation:
     - cunningham-herbs

@@ -49,22 +49,22 @@ thoth:
     - general magic
     - writing communication
   correspondences:
-    animals:
+    imagery:
       - baboon
       - dog
       - gorilla
       - ibis
       - lizard
-    elements:
+    element:
       - air
-    holidays:
-      - mabon
-    planets:
+    holiday:
+      - autumn equinox
+    planet:
       - mercury
       - moon
-    plants:
+    plant:
       - bamboo
-    weekdays:
+    weekday:
       - monday
     zodiac:
       - gemini

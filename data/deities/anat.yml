@@ -55,13 +55,13 @@ anat:
   notes:
     - general energy
   correspondences:
-    animals:
+    imagery:
       - cattle (cow)
       - lion
       - snake
-    elements:
+    element:
       - earth
-    planets:
+    planet:
       - earth
       - mars
       - uranus

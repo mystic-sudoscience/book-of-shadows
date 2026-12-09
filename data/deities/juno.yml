@@ -37,31 +37,31 @@ juno:
     - security
     - well-being
   correspondences:
-    animals:
+    imagery:
       - cattle (cow)
       - cuckoo
       - goose
       - peacock
       - stork
-    holidays:
+    holiday:
       - imbolc
       - new year's day
-      - ostara
-    numbers:
+      - spring equinox
+    number:
+      - 1
       - 9
-    planets:
+    planet:
       - moon
       - saturn
-    plants:
+    plant:
       - iris
       - lily
       - lotus
       - myrrh
       - vervain
-    weekdays:
+    weekday:
       - thursday
     zodiac:
-      - 1 marriage
       - aquarius
       - cancer
       - leo

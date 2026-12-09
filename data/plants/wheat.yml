@@ -15,15 +15,15 @@ wheat:
     - wealth
     - animals
     - cycles
-  holidays:
+  holiday:
     - imbolc
     - lughnasadh
-    - mabon
+    - autumn equinox
     - walpurgis
   correspondences:
-    colors:
+    color:
       - yellow
-    deities:
+    deity:
       - bertha
       - byelobog
       - ceres

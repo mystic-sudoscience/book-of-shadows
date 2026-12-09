@@ -41,6 +41,7 @@ anger:
   - provoke anger
 animals:
   - animal fertility
+  - animal magic
   - hunt animals
   - protect animals
   - protect familiars and pets
@@ -101,6 +102,12 @@ clarity:
   - clear sight
   - mental clarity
   - spiritual clarity
+comfort:
+  - provide comfort
+communication:
+  - communicate with ancestors
+  - communicate with spirits
+  - communicate with the angelic realm
 confidence:
   - break negative self-image
   - improve self-image
@@ -132,6 +139,10 @@ crossroads:
   - times of crossroads
 cycles:
   - rhythms of life
+danger:
+  - avoid danger
+  - face danger
+  - warn of danger
 darkness:
   - dispel darkness
   - inner darkness
@@ -211,6 +222,8 @@ fertility:
   - pregnancy/childbirth
 friendship:
   - reconcile friendships
+goals:
+  - long-term goals
 grace:
   - state of grace
 growth:
@@ -235,6 +248,10 @@ healing:
   - inner healing
   - self-healing
   - support healing
+hexes:
+  - break hexes
+  - protect from hexes
+  - set hexes
 home:
   - domestic harmony
   - protect home from negative energy
@@ -292,6 +309,7 @@ magic:
   - black magic
   - defensive magic
   - fairy magic
+  - goddess magic
   - magical power
   - moon magic
   - night magic
@@ -397,9 +415,9 @@ protection:
   - protect animals
   - protect familiars and pets
   - protect from enchantment
+  - protect from hexes
   - protect from lightning
   - protect from negativity
-  - protect from spirits
   - protect from witchcraft
   - protect home from negative energy
   - protection against draining energy
@@ -439,6 +457,9 @@ relationships:
   - loving relationships
   - negativity in relationships
   - strengthen relationships
+release:
+  - release attachments
+  - release/dispel fear
 respect:
   - respect for others
   - self-respect
@@ -482,7 +503,6 @@ spirits:
   - contact spirits
   - holy spirits
   - nature spirits
-  - protect from spirits
   - spirit guardian
 spirituality:
   - deepen spirituality
@@ -531,6 +551,8 @@ unity:
   - unite mind, body, and spirit
 vitality:
   - zest for life
+wealth:
+  - attract wealth
 weather:
   - protect from lightning
   - rain magic

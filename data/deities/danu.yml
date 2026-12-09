@@ -35,27 +35,27 @@ danu:
   notes:
     - general magic
   correspondences:
-    animals:
+    imagery:
       - hawk
       - raven
-    colors:
+    color:
       - white
-    crystals:
+    crystal:
       - amber
       - diamond
       - zircon
-    directions:
+    direction:
       - east
-    elements:
+    element:
       - fire
-    holidays:
+    holiday:
       - beltane
       - imbolc
-    planets:
+    planet:
       - uranus
-    plants:
+    plant:
       - aspen
-      - blackberry/bram ble
+      - blackberry
       - elder
       - elm
       - hawthorn

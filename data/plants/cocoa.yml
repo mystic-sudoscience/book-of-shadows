@@ -3,7 +3,7 @@ cocoa:
   parts used: seeds, nibs, powder
   planet: venus, earth, moon, mars, saturn
   element: water, earth, fire
-  zodiac sign: pisces, aquarius, cancer, libra, scorpio, virgo, aries
+  zodiac: pisces, aquarius, cancer, libra, scorpio, virgo, aries
   chakra: heart, sacral
   properties:
     - love

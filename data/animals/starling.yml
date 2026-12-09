@@ -16,7 +16,7 @@ starling:
     - strength
     - warrior energy
   correspondences:
-    seasons:
+    season:
       - spring
   citation:
     - kynes-correspondences

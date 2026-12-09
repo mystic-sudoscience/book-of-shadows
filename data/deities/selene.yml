@@ -17,27 +17,27 @@ selene:
   notes:
     - general magic
   correspondences:
-    animals:
+    imagery:
       - cattle (ox)
       - horse
-    colors:
+    color:
       - silver
-    crystals:
+    crystal:
       - moonstone
       - selenite
-    holidays:
+    holiday:
       - imbolc
-    metals:
+    metal:
       - iron
       - silver
-    numbers:
+    number:
       - 9
-    planets:
+    planet:
       - moon
-    plants:
+    plant:
       - moonwort
       - rowan
-    weekdays:
+    weekday:
       - monday
   citation:
     - kynes-correspondences

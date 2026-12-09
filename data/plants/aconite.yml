@@ -3,8 +3,8 @@ aconite:
   parts used: leaves, flowers
   planet: saturn
   element: water
-  moon phase: waning
-  zodiac sign: scorpio
+  moon: waning
+  zodiac: scorpio
   chakra: root
   properties:
     - anxiety
@@ -46,7 +46,7 @@ aconite:
       - use only under professional supervision
       - contains aconitine, which is toxic
       - contains aconitine, which is toxic to horses and livestock
-  holidays:
+  holiday:
     - samhain
   medicinal:
     restriction: practitioner only

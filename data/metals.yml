@@ -11,9 +11,9 @@ aluminum:
     - stimulation
     - travel
   correspondences:
-    elements:
+    element:
       - air
-    planets:
+    planet:
       - mercury
     zodiac:
       - aquarius
@@ -29,9 +29,9 @@ antimony:
     - protect from negativity
     - protection
   correspondences:
-    elements:
+    element:
       - fire
-    planets:
+    planet:
       - sun
   citation:
     - kynes-correspondences
@@ -144,13 +144,13 @@ gold:
     - wealth
     - wisdom
   correspondences:
-    animals:
+    imagery:
       - lion
-    chakras:
+    chakra:
       - root
       - heart
       - crown
-    deities:
+    deity:
       - aegir
       - agni
       - amaterasu
@@ -168,15 +168,15 @@ gold:
       - ran
       - surya
       - vishnu
-    elements:
+    element:
       - fire
-    holidays:
-      - yule
-    numbers:
+    holiday:
+      - winter solstice
+    number:
       - 1
-    planets:
+    planet:
       - sun
-    weekdays:
+    weekday:
       - sunday
     zodiac:
       - aries
@@ -201,24 +201,24 @@ iron:
     - security
     - strength
   correspondences:
-    chakras:
+    chakra:
       - root
-    colors:
+    color:
       - violet
-    deities:
+    deity:
       - agni
       - jupiter
       - selene
-      - the morrigan
+      - morrigan
       - thor
       - vulcan
-    elements:
+    element:
       - fire
-    numbers:
+    number:
       - 9
-    planets:
+    planet:
       - mars
-    weekdays:
+    weekday:
       - tuesday
     zodiac:
       - aries
@@ -242,15 +242,15 @@ lead:
     - receptive energy
     - set hexes
   correspondences:
-    chakras:
+    chakra:
       - root
-    deities:
+    deity:
       - don
-    elements:
+    element:
       - earth
-    numbers:
+    number:
       - 8
-    planets:
+    planet:
       - saturn
     zodiac:
       - aquarius
@@ -274,21 +274,21 @@ mercury:
     - shamanic work
     - transformation
   correspondences:
-    animals:
+    imagery:
       - phoenix
       - swan
       - unicorn
-    chakras:
+    chakra:
       - solar plexus
-    elements:
+    element:
       - air
       - earth
       - water
-    numbers:
+    number:
       - 5
-    planets:
+    planet:
       - mercury
-    weekdays:
+    weekday:
       - wednesday
     zodiac:
       - gemini
@@ -357,11 +357,11 @@ silver:
     - purification
     - travel
   correspondences:
-    chakras:
+    chakra:
       - throat
-    colors:
+    color:
       - indigo
-    deities:
+    deity:
       - artemis
       - diana
       - dionysus
@@ -370,17 +370,17 @@ silver:
       - manannan
       - rhiannon
       - selene
-    elements:
+    element:
       - water
-    holidays:
-      - yule
+    holiday:
+      - winter solstice
     moon:
       - full
-    numbers:
+    number:
       - 2
-    planets:
+    planet:
       - moon
-    weekdays:
+    weekday:
       - monday
     zodiac:
       - aquarius
@@ -405,11 +405,11 @@ steel:
     - strength
     - support
   correspondences:
-    deities:
-      - the morrigan
-    elements:
+    deity:
+      - morrigan
+    element:
       - fire
-    planets:
+    planet:
       - mars
     zodiac:
       - aries
@@ -430,15 +430,15 @@ tin:
     - prosperity
     - secrets
   correspondences:
-    deities:
+    deity:
       - justitia
-    elements:
+    element:
       - air
-    numbers:
+    number:
       - 3
-    planets:
+    planet:
       - jupiter
-    weekdays:
+    weekday:
       - thursday
     zodiac:
       - pisces

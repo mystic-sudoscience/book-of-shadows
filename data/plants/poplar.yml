@@ -4,8 +4,8 @@ poplar:
   parts used: leaves, twigs, bark, buds
   planet: saturn
   element: water
-  moon phase: full
-  zodiac sign: pisces
+  moon: full
+  zodiac: pisces
   chakra: root
   properties:
     - astral realm
@@ -39,7 +39,7 @@ poplar:
     humans: false
     dogs: false
     cats: false
-  holidays:
+  holiday:
     - beltane
   citation:
     - morgana-green-witch

@@ -41,20 +41,20 @@ gaia:
     - well-being
     - wisdom
   correspondences:
-    animals:
+    imagery:
       - blue jay
-    elements:
+    element:
       - earth
-    holidays:
+    holiday:
       - earth day
       - imbolc
-      - ostara
-      - yule
-    numbers:
+      - spring equinox
+      - winter solstice
+    number:
       - 8
-    planets:
+    planet:
       - earth
-    plants:
+    plant:
       - aspen
       - elder
       - elm

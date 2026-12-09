@@ -27,10 +27,10 @@ monkey:
     - skills
     - success
   correspondences:
-    deities:
+    deity:
       - hanuman
       - hermes
-    planets:
+    planet:
       - sun
     zodiac:
       - sagittarius

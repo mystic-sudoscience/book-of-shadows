@@ -13,11 +13,11 @@ vulcan:
     - jealousy
     - skills
   correspondences:
-    elements:
+    element:
       - fire
-    metals:
+    metal:
       - iron
-    plants:
+    plant:
       - elder
       - pine
       - rowan

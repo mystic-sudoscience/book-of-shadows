@@ -4,8 +4,8 @@ peony:
   parts used: flowers, seeds, root
   planet: sun
   element: fire
-  moon phase: waning
-  zodiac sign: leo
+  moon: waning
+  zodiac: leo
   chakra: solar plexus
   properties:
     - anger

@@ -9,17 +9,17 @@ phoebe:
     - light
     - solar magic
   correspondences:
-    elements:
+    element:
       - air
       - fire
-    holidays:
+    holiday:
       - summer solstice
-    metals:
+    metal:
       - brass
       - gold
-    planets:
+    planet:
       - sun
-    plants:
+    plant:
       - heliotrope
   citation:
     - kynes-correspondences

@@ -9,12 +9,12 @@ hedgehog:
     - pleasure
     - wisdom
   correspondences:
-    elements:
+    element:
       - fire
-    planets:
+    planet:
       - moon
       - sun
-    plants:
+    plant:
       - apple
       - ash
       - blackthorn

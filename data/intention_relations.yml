@@ -1,0 +1,92 @@
+# Overlapping intentions (FIRST DRAFT, needs review).
+#
+# Each key names a theme; its list holds intentions that are distinct ideas in
+# the sources but close enough to suggest together, e.g. picking "grief" can
+# offer "sorrow" and "heartbreak" as related.
+#
+# This is not intention_groups.yml: a group folds specific wordings into a broad
+# intention (love -> true love), while a theme only links peers that stay separate.
+#
+# Rules:
+#   - Members must be intentions used by items. Theme names need not be.
+#   - An intention may sit in more than one theme.
+
+calm and peace:
+  - calm
+  - comfort
+  - peace
+care:
+  - compassion
+  - empathy
+  - gentleness
+  - kindness
+  - sympathy
+confidence and courage:
+  - confidence
+  - courage
+conflict:
+  - aggression
+  - battle/war
+  - destruction
+  - revenge
+desire and sexuality:
+  - desire
+  - lust
+  - passion
+  - romance
+  - sensuality
+  - sexuality
+faithfulness:
+  - fidelity
+  - loyalty
+fear and stress:
+  - anxiety
+  - fear
+  - stress
+focus:
+  - concentration/focus
+  - meditation
+  - mindfulness
+grief and loss:
+  - grief
+  - heartbreak
+  - loneliness
+  - loss
+  - sorrow
+home and family:
+  - family
+  - home
+jealousy and envy:
+  - envy
+  - jealousy
+light:
+  - enlightenment
+  - illumination
+  - light
+protection:
+  - defense
+  - guardian
+  - protection
+sleep and dreams:
+  - dream work
+  - nightmares
+  - sleep
+strength and endurance:
+  - determination
+  - endurance
+  - strength
+  - willpower
+truth and integrity:
+  - honesty
+  - integrity
+  - truth
+wealth:
+  - abundance
+  - money
+  - prosperity
+  - wealth
+wisdom and knowledge:
+  - insight
+  - intelligence
+  - knowledge
+  - wisdom

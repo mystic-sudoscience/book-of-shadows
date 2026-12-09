@@ -3,7 +3,7 @@ linden:
   type: tree
   planet: jupiter, mercury
   element: air
-  zodiac sign: taurus, libra
+  zodiac: taurus, libra
   chakra: heart, crown
   properties:
     - attract luck
@@ -114,7 +114,7 @@ linden:
       - may in theory add to the side effects of lithium
     contraindications:
       - allergy to the mallow family
-  holidays:
+  holiday:
     - beltane
     - summer solstice
   citation:

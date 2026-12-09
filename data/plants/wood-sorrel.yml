@@ -3,8 +3,8 @@ wood sorrel:
   parts used: leaves, flowers
   planet: venus
   element: earth
-  moon phase: waxing
-  zodiac sign: virgo
+  moon: waxing
+  zodiac: virgo
   chakra: solar plexus
   properties:
     - healing
@@ -18,7 +18,7 @@ wood sorrel:
       - avoid if pregnant
       - avoid with gout
       - contains oxalates; large amounts are toxic, especially to grazing livestock
-  holidays:
+  holiday:
     - summer solstice
   citation:
     - morgana-green-witch

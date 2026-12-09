@@ -4,8 +4,8 @@ horehound:
   parts used: leaves, flowers
   planet: mercury
   element: air, earth
-  moon phase: waning, new
-  zodiac sign: gemini, scorpio, virgo
+  moon: waning, new
+  zodiac: gemini, scorpio, virgo
   chakra: sacral, root
   properties:
     - amplification

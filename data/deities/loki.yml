@@ -4,21 +4,29 @@ loki:
   culture: Norse, Teutonic
   properties:
     - acceptance
+    - attraction
+    - banish
     - beauty
     - challenges
     - changes
     - clairvoyance
     - communication
     - cunning
+    - deceit
     - destiny
     - emotions
+    - endings
     - enmity
     - face danger
+    - fertility
     - freedom
     - learning
     - magic
     - obstacles
     - protection
+    - romance
+    - sensuality
+    - sex magic
     - shamanic work
     - support
   core properties:
@@ -31,31 +39,22 @@ loki:
     - obstacles
     - shamanic work
   notes:
-    - deceit
     - unexpected obstacles
     - opportunities
     - protection of personal space
     - shapeshifting
   correspondences:
-    animals:
-      - banish
-      - bee attraction
+    imagery:
+      - bee
       - coyote
-      - erm ination
-      - fertility
-      - i
-      - loki trickster god (norse, teutonic)
-      - magic (sex)
-      - romance
-      - sensuality
-    holidays:
+    holiday:
       - samhain
       - summer solstice
-    numbers:
+    number:
       - 2
-    planets:
+    planet:
       - mercury
-    plants:
+    plant:
       - beech
       - blackthorn
       - elm

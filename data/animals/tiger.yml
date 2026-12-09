@@ -38,22 +38,22 @@ tiger:
     - faith
     - manifest new adventures
   correspondences:
-    deities:
+    deity:
       - bacchus
       - dionysus
       - durga
       - kali
       - shiva
-    directions:
+    direction:
       - north
-    elements:
+    element:
       - fire
-    holidays:
-      - yule
+    holiday:
+      - winter solstice
     moon:
       - full
       - new
-    planets:
+    planet:
       - moon
     zodiac:
       - taurus

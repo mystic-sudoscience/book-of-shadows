@@ -13,7 +13,7 @@ manatee:
   notes:
     - gentleness
   correspondences:
-    elements:
+    element:
       - water
   citation:
     - kynes-correspondences

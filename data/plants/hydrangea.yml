@@ -3,8 +3,8 @@ hydrangea:
   parts used: flowers
   planet: moon, jupiter, neptune
   element: water
-  moon phase: full
-  zodiac sign: scorpio, cancer, pisces
+  moon: full
+  zodiac: scorpio, cancer, pisces
   chakra: heart, third eye
   properties:
     - break hexes

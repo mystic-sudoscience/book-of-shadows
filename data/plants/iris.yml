@@ -1,5 +1,5 @@
 iris:
-  botanical name: Iris florentina, Iris spp.
+  botanical name: Iris spp.
   type: herb & garden
   planet: venus
   element: water
@@ -51,14 +51,80 @@ iris:
     - psychic ability
     - purification
     - wisdom
+  also known as:
+    - blue flag
   toxicity:
+    humans: true
     dogs: true
     cats: true
     horses: true
     notes:
       - some species should not be used internally
+      - avoid if pregnant
+      - may cause nausea and vomiting
+      - excessive doses cause vomiting
+  medicinal:
+    botanical name: Iris versicolor
+    restriction: with caution
+    parts used: rhizome
+    key constituents:
+      - triterpenoids
+      - salicylic acid
+      - isophthalic acid
+      - volatile oil
+      - starch
+      - resin
+      - oleoresin
+      - tannins
+    herbal actions:
+      western:
+        - alterative
+        - anti-inflammatory
+        - antirheumatic
+        - astringent
+        - bitter
+        - cholagogue and choleretic
+        - depurative
+        - emollient
+        - hepatic
+        - laxative
+        - lymphatic
+    energetics:
+      western:
+        temperature:
+          - warm
+        moisture:
+          - moist
+        tone:
+          - toning
+        taste:
+          - bitter
+    uses:
+      - acne
+      - eczema
+      - skin conditions
+      - gallbladder problems
+      - indigestion
+      - gland problems
+    preparations:
+      - tincture
+      - decoction
+      - infusion
+    dosage:
+      - tincture 1:5 in 45%, 3 ml in a little water up to 3 times a day
+      - decoction, 2 g dried root per cup simmered 15-20 minutes, drunk hot 3 times a day
+    safety:
+      - not for breastfeeding; sources disagree on pregnancy, so work with a herbalist
+      - do not take the fresh root internally, as it causes vomiting
+      - large doses irritate the gut; keep to the dose
+    interactions:
+      - avoid with digoxin
+    contraindications:
+      - inflamed or irritated gut, such as ibs or inflammatory bowel disease
   citation:
     - cunningham-herbs
     - kynes-correspondences
     - johnson-mystical-stitches
     - aspca-plants
+    - chevallier-herbal-medicine
+    - herbalreality-herbs

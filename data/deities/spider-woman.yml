@@ -11,15 +11,15 @@ spider woman:
     - skills
     - wisdom
   correspondences:
-    animals:
+    imagery:
       - chipmunk
       - spider
-    elements:
+    element:
       - fire
-    planets:
+    planet:
       - moon
       - sun
-    plants:
+    plant:
       - corn
       - reed
   citation:

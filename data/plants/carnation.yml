@@ -4,8 +4,8 @@ carnation:
   parts used: flowers
   planet: sun
   element: fire
-  moon phase: waxing
-  zodiac sign: aries, capricorn, sagittarius
+  moon: waxing
+  zodiac: aries, capricorn, sagittarius
   chakra: solar plexus
   properties:
     - affection

@@ -4,8 +4,8 @@ marjoram:
   parts used: leaves
   planet: mercury
   element: air
-  moon phase: full
-  zodiac sign: aries, gemini, virgo, capricorn
+  moon: full
+  zodiac: aries, gemini, virgo, capricorn
   chakra: root, heart, solar plexus
   properties:
     - attraction

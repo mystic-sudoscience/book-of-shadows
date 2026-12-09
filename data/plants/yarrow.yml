@@ -4,8 +4,8 @@ yarrow:
   parts used: leaves, flowers, root
   planet: venus, mars
   element: water, fire
-  moon phase: waxing
-  zodiac sign: gemini, aries, scorpio
+  moon: waxing
+  zodiac: gemini, aries, scorpio
   chakra: root
   properties:
     - aggression

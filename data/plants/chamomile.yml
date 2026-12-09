@@ -4,8 +4,8 @@ chamomile:
   parts used: leaves, flowers
   planet: sun, venus
   element: water
-  moon phase: waxing
-  zodiac sign: cancer, leo
+  moon: waxing
+  zodiac: cancer, leo
   chakra: heart, solar plexus, throat
   properties:
     - anger
@@ -162,10 +162,10 @@ chamomile:
       - may in theory add to sedative drugs
     contraindications:
       - none known
-  holidays:
+  holiday:
     - summer solstice
     - walpurgis
-    - yule
+    - winter solstice
   citation:
     - morgana-green-witch
     - kynes-correspondences

@@ -4,8 +4,8 @@ sage:
   parts used: leaves
   planet: jupiter
   element: air, earth
-  moon phase: new
-  zodiac sign: aquarius, pisces, sagittarius, taurus, cancer, scorpio
+  moon: new
+  zodiac: aquarius, pisces, sagittarius, taurus, cancer, scorpio
   chakra: third eye, heart, throat
   properties:
     - blessings
@@ -92,11 +92,11 @@ sage:
       - do not take internally in high doses
       - avoid medicinal doses if nursing
       - avoid medicinal doses with epilepsy
-  holidays:
-    - mabon
+  holiday:
+    - autumn equinox
     - samhain
     - walpurgis
-    - yule
+    - winter solstice
   medicinal:
     parts used: leaves
     key constituents:

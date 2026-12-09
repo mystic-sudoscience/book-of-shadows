@@ -4,8 +4,8 @@ aster:
   parts used: flowers, leaves, root
   planet: venus
   element: water
-  moon phase: waxing
-  zodiac sign: sagittarius, virgo
+  moon: waxing
+  zodiac: sagittarius, virgo
   chakra: heart
   properties:
     - calm
@@ -20,8 +20,8 @@ aster:
     - unconditional love
     - happiness
     - release
-  holidays:
-    - mabon
+  holiday:
+    - autumn equinox
   citation:
     - morgana-green-witch
     - kynes-correspondences

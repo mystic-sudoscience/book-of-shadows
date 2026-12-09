@@ -11,17 +11,16 @@ amphitrite:
   notes:
     - calm storms
   correspondences:
-    animals:
+    imagery:
       - dolphin
       - seal
-    elements:
-      - water
-    numbers:
-      - 6
-    planets:
-      - neptune
-    sea:
       - conch
       - mussel
+    element:
+      - water
+    number:
+      - 6
+    planet:
+      - neptune
   citation:
     - kynes-correspondences

@@ -4,8 +4,8 @@ mugwort:
   parts used: leaves, flowers
   planet: venus, moon
   element: earth, air
-  moon phase: full
-  zodiac sign: cancer, gemini, libra, sagittarius, taurus
+  moon: full
+  zodiac: cancer, gemini, libra, sagittarius, taurus
   chakra: third eye, crown
   properties:
     - astral realm
@@ -63,7 +63,7 @@ mugwort:
     notes:
       - nontoxic to humans in small amounts
       - avoid if pregnant
-  holidays:
+  holiday:
     - samhain
   medicinal:
     restriction: with caution

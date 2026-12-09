@@ -23,17 +23,17 @@ falcon:
     - power of air
     - quests (gyrfalcon)
   correspondences:
-    deities:
+    deity:
       - freya
       - frigg
       - horus
       - khensu
       - nephthys
       - ra
-    elements:
+    element:
       - air
       - fire
-    planets:
+    planet:
       - sun
     zodiac:
       - capricorn

@@ -4,8 +4,8 @@ holly:
   parts used: leaves, fruit, wood
   planet: mars
   element: fire
-  moon phase: waning
-  zodiac sign: aries
+  moon: waning
+  zodiac: aries
   chakra: root, heart
   properties:
     - anger
@@ -60,7 +60,7 @@ holly:
     horses: true
     notes:
       - may cause nausea and vomiting
-  holidays:
+  holiday:
     - lughnasadh
   citation:
     - morgana-green-witch

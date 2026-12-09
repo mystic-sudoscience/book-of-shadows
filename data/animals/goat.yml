@@ -35,10 +35,11 @@ goat:
     - emotional security (mountain goat)
     - sexual vigor
   correspondences:
-    deities:
+    deity:
       - agni
       - aphrodite
-      - artemis holle
+      - artemis
+      - holle
       - athena
       - bacchus
       - cailleach bheur
@@ -52,19 +53,19 @@ goat:
       - silvanus
       - thor
       - zeus
-    elements:
+    element:
       - earth
       - fire
-    holidays:
+    holiday:
       - beltane
       - lupercalia
-    planets:
+    planet:
       - moon
       - saturn
       - sun
-    plants:
+    plant:
       - ash
-    seasons:
+    season:
       - spring
       - summer
     zodiac:

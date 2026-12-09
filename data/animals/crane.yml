@@ -59,7 +59,7 @@ crane:
     - logical them ind
     - protection of children
   correspondences:
-    deities:
+    deity:
       - apollo
       - artemis
       - athena
@@ -69,16 +69,16 @@ crane:
       - hermes
       - lugh
       - manannan
-      - the morrigan
-    elements:
+      - morrigan
+    element:
       - fire
       - water
-    planets:
+    planet:
       - moon
       - sun
-    plants:
+    plant:
       - willow
-    seasons:
+    season:
       - spring
   citation:
     - kynes-correspondences

@@ -4,8 +4,8 @@ heliotrope:
   parts used: flowers
   planet: sun
   element: fire
-  moon phase: waning
-  zodiac sign: leo
+  moon: waning
+  zodiac: leo
   chakra: third eye
   properties:
     - authority
@@ -59,7 +59,7 @@ heliotrope:
     horses: true
     notes:
       - toxic
-  holidays:
+  holiday:
     - summer solstice
   citation:
     - morgana-green-witch

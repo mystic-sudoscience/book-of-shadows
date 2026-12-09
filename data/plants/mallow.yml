@@ -3,8 +3,8 @@ mallow:
   parts used: leaves, flowers, root, seeds
   planet: moon
   element: water
-  moon phase: full
-  zodiac sign: scorpio, pisces
+  moon: full
+  zodiac: scorpio, pisces
   chakra: root
   properties:
     - love
@@ -15,7 +15,7 @@ mallow:
     humans: false
     dogs: true
     cats: true
-  holidays:
+  holiday:
     - beltane
   medicinal:
     botanical name: Malva sylvestris

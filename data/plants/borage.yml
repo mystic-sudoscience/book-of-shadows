@@ -4,8 +4,8 @@ borage:
   parts used: young leaves, flowers
   planet: jupiter
   element: air
-  moon phase: new
-  zodiac sign: leo, aquarius
+  moon: new
+  zodiac: leo, aquarius
   chakra: solar plexus
   properties:
     - authority
@@ -48,7 +48,7 @@ borage:
       - do not take internally
       - seed oil is exempt from these cautions
       - contains pyrrolizidine alkaloids, which are toxic to horses and livestock
-  holidays:
+  holiday:
     - summer solstice
   medicinal:
     parts used: aerial parts, flowers, seed oil

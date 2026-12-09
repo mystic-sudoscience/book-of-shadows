@@ -10,11 +10,11 @@ cicada:
     - success
     - transformation
   correspondences:
-    deities:
+    deity:
       - eos
-    elements:
+    element:
       - fire
-    seasons:
+    season:
       - summer
   citation:
     - kynes-correspondences

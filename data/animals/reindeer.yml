@@ -10,9 +10,9 @@ reindeer:
   notes:
     - funeral rites
   correspondences:
-    directions:
+    direction:
       - north
-    planets:
+    planet:
       - moon
   citation:
     - kynes-correspondences

@@ -18,9 +18,9 @@ pheasant:
     - cosmic harmony
     - morality
   correspondences:
-    deities:
+    deity:
       - amaterasu
-    planets:
+    planet:
       - sun
   citation:
     - kynes-correspondences

@@ -56,16 +56,18 @@ kali:
     - cosmic truth
     - dispel fear
   correspondences:
-    animals:
+    imagery:
       - tiger
-    colors:
+    color:
       - black
       - yellow
-    holidays:
+    holiday:
       - samhain
-    numbers:
-      - "5 h erb/spice: asafoetida"
-    planets:
+    number:
+      - 5
+    plant:
+      - asafoetida
+    planet:
       - pluto
       - saturn
   citation:

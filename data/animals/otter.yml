@@ -42,14 +42,14 @@ otter:
     - guide souls
     - healing with laughter
   correspondences:
-    deities:
+    deity:
       - cerridwen
-    elements:
+    element:
       - earth
       - water
-    planets:
+    planet:
       - moon
-    seasons:
+    season:
       - spring
       - summer
     zodiac:

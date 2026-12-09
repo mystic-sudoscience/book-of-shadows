@@ -33,9 +33,9 @@ cailleach bheur:
     - crone magic
     - dragon magic
   correspondences:
-    animals:
+    imagery:
       - boar
-      - cow
+      - cattle (cow)
       - crow
       - deer
       - goat
@@ -43,20 +43,19 @@ cailleach bheur:
       - pig
       - raven
       - wolf
-    elements:
+    element:
       - water
-    holidays:
+    holiday:
       - samhain
     moon:
-      - scotland)
-      - waning celtic - ireland
-    plants:
+      - waning
+    plant:
       - alder
       - apple
       - elder
       - holly
       - yew
-    seasons:
+    season:
       - winter
   citation:
     - kynes-correspondences

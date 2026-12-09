@@ -13,11 +13,10 @@ sheep:
     - spirits
     - support
   correspondences:
-    deities:
+    deity:
       - dumuzi
-      - hades (black)
       - hecate
-    holidays:
+    holiday:
       - imbolc
     zodiac:
       - aquarius
@@ -35,16 +34,16 @@ sheep:
       notes:
         - quests for divine knowledge
       correspondences:
-        deities:
+        deity:
           - agni
           - brigantia
           - brigid
           - dionysus
-        holidays:
+        holiday:
           - imbolc
-        planets:
+        planet:
           - sun
-        seasons:
+        season:
           - spring
     ram:
       properties:
@@ -59,9 +58,9 @@ sheep:
       notes:
         - activate the mind
       correspondences:
-        chakras:
+        chakra:
           - solar plexus
-        deities:
+        deity:
           - agni
           - amun
           - ea
@@ -70,17 +69,22 @@ sheep:
           - osiris
           - pan
           - poseidon
-          - zeus jupiter
-        elements:
+          - zeus
+          - jupiter
+        element:
           - fire
-        holidays:
-          - ostara
-        planets:
+        holiday:
+          - spring equinox
+        planet:
           - mars
           - sun
-        seasons:
+        season:
           - spring
         zodiac:
           - aries
+    black:
+      correspondences:
+        deity:
+          - hades
   citation:
     - kynes-correspondences

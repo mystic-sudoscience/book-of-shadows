@@ -33,7 +33,7 @@ woodpecker:
     - hidden knowledge
     - reveal truth
   correspondences:
-    deities:
+    deity:
       - ares
       - buddha
       - jupiter
@@ -41,15 +41,15 @@ woodpecker:
       - pan
       - silvanus
       - zeus
-    elements:
+    element:
       - earth
       - fire
-    planets:
+    planet:
       - mars
-    plants:
+    plant:
       - oak
       - peony
-    seasons:
+    season:
       - summer
     zodiac:
       - aries

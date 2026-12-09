@@ -4,8 +4,8 @@ vervain:
   parts used: leaves, stems, flowers
   planet: venus
   element: earth, air, fire
-  moon phase: new
-  zodiac sign: capricorn, gemini, sagittarius
+  moon: new
+  zodiac: capricorn, gemini, sagittarius
   chakra: root
   properties:
     - love
@@ -92,7 +92,7 @@ vervain:
       - nontoxic to humans in small amounts
       - avoid if pregnant
       - may cause vomiting in excess
-  holidays:
+  holiday:
     - summer solstice
   medicinal:
     restriction: with caution

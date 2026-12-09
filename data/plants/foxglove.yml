@@ -4,8 +4,8 @@ foxglove:
   parts used: flowers, leaves
   planet: venus
   element: water
-  moon phase: full
-  zodiac sign: taurus
+  moon: full
+  zodiac: taurus
   chakra: third eye
   properties:
     - challenges
@@ -35,7 +35,7 @@ foxglove:
       - contains cardiac glycosides, digoxin, digitoxin and lanatosides, which are toxic
       - contains cardiac glycosides, digoxin and digitoxin, which can interact with medicines
       - contains cardiac glycosides, digoxin, digitoxin and lanatosides, which are toxic to dogs, cats, horses and livestock
-  holidays:
+  holiday:
     - summer solstice
   medicinal:
     restriction: historical

@@ -30,7 +30,7 @@ ares:
     - protection
     - strength
   correspondences:
-    animals:
+    imagery:
       - boar
       - cattle (bull)
       - chicken (rooster)
@@ -40,9 +40,9 @@ ares:
       - snake
       - vulture
       - woodpecker
-    planets:
+    planet:
       - mars
-    plants:
+    plant:
       - ash
       - holly
       - oak

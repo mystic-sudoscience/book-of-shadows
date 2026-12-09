@@ -30,17 +30,17 @@ dragonfly:
   notes:
     - self-preservation
   correspondences:
-    animals:
+    imagery:
       - dragon
-    colors:
+    color:
       - black
       - yellow
-    deities:
+    deity:
       - agni
-    elements:
+    element:
       - air
       - water
-    seasons:
+    season:
       - summer
   citation:
     - kynes-correspondences

@@ -70,35 +70,35 @@ ishtar:
     - gentleness
     - dragon magic
   correspondences:
-    animals:
+    imagery:
       - cattle (bull)
       - dove
       - dragon
       - lion
-    holidays:
+    holiday:
       - lughnasadh
-      - mabon
-      - ostara
+      - autumn equinox
+      - spring equinox
       - samhain
-      - yule
-    metals:
+      - winter solstice
+    metal:
       - copper
-    numbers:
+    number:
       - 5
-    planets:
+    planet:
       - moon
       - venus
-      - virgo uranus
-    plants:
+      - uranus
+    plant:
       - acacia
       - myrtle
       - palm
       - pine
       - willow
-    seasons:
+    season:
       - spring
     zodiac:
-      - 1
+      - virgo
       - aquarius
       - aries
       - leo

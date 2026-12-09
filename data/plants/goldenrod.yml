@@ -4,8 +4,8 @@ goldenrod:
   parts used: leaves, flowers
   planet: venus
   element: air
-  moon phase: waxing
-  zodiac sign: gemini, leo
+  moon: waxing
+  zodiac: gemini, leo
   chakra: root, solar plexus
   properties:
     - abundance

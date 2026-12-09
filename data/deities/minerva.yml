@@ -33,20 +33,20 @@ minerva:
   notes:
     - decisions
   correspondences:
-    animals:
+    imagery:
       - antelope
       - cattle (ox)
       - owl
-    holidays:
+    holiday:
       - feast of epona
-      - ostara
-    numbers:
+      - spring equinox
+    number:
       - 5
       - 7
-    planets:
+    planet:
       - mars
       - mercury
-    plants:
+    plant:
       - ash
       - olive
       - spindletree

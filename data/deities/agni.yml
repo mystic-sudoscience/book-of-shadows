@@ -35,23 +35,24 @@ agni:
     - lightning weather
     - remove negativity
   correspondences:
-    animals:
+    imagery:
       - dragonfly
       - eagle
       - goat
       - horse
-      - sheep (lamb, ram )
-    chakras:
+      - sheep (lamb)
+      - sheep (ram)
+    chakra:
       - solar plexus
-    elements:
+    element:
       - fire
-    metals:
+    metal:
       - brass
       - gold
       - iron
-    planets:
+    planet:
       - sun
-    plants:
+    plant:
       - heliotrope
     zodiac:
       - capricorn

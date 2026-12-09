@@ -17,12 +17,12 @@ pele:
   notes:
     - lightning weather
   correspondences:
-    crystals:
+    crystal:
       - obsidian
       - peridot
-    elements:
+    element:
       - fire
-    plants:
+    plant:
       - olive
   citation:
     - kynes-correspondences

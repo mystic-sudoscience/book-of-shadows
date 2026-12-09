@@ -4,8 +4,8 @@ rose:
   parts used: flowers, fruit, leaves
   planet: venus
   element: water
-  moon phase: waxing
-  zodiac sign: leo, taurus, libra
+  moon: waxing
+  zodiac: leo, taurus, libra
   chakra: root, heart
   properties:
     - affection
@@ -179,8 +179,8 @@ rose:
       - rosewater, freely, 5-50 ml a day
     safety:
       - may reduce iron absorption
-  holidays:
-    - ostara
+  holiday:
+    - spring equinox
     - rosalia
   citation:
     - morgana-green-witch

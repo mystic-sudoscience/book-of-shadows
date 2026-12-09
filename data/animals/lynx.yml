@@ -30,17 +30,17 @@ lynx:
     - hidden knowledge
     - psychic power
   correspondences:
-    deities:
+    deity:
       - dionysus
       - freya
       - lugh
-    directions:
+    direction:
       - north
-    numbers:
+    number:
       - 11
-    planets:
+    planet:
       - venus
-    seasons:
+    season:
       - autumn
       - winter
   citation:

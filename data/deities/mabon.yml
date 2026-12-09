@@ -13,16 +13,16 @@ mabon:
     - innocence
     - justice
   correspondences:
-    animals:
+    imagery:
       - dog
       - horse
       - salmon
-    elements:
+    element:
       - water
-    holidays:
-      - mabon
-      - yule
-    plants:
+    holiday:
+      - autumn equinox
+      - winter solstice
+    plant:
       - grape
       - ivy
   citation:

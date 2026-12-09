@@ -20,27 +20,27 @@ phoenix:
   notes:
     - happy marriage
   correspondences:
-    colors:
+    color:
       - red
-    deities:
+    deity:
       - osiris
       - quetzalcoatl
       - ra
       - shiva
-    directions:
+    direction:
       - south
-    elements:
+    element:
       - fire
-    metals:
+    metal:
       - mercury
-    planets:
+    planet:
       - sun
-    plants:
+    plant:
       - cedar
       - cinnamon
-    seasons:
+    season:
       - summer
-    times:
+    time:
       - dawn
     zodiac:
       - aquarius

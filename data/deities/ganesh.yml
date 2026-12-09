@@ -55,18 +55,17 @@ ganesh:
     - eloquence
     - general energy
   correspondences:
-    animals:
+    imagery:
       - elephant
       - mouse
       - rat
-    colors:
+      - conch
+    color:
       - red
       - yellow
-    holidays:
+    holiday:
       - ganesh chaturthi
-    plants:
+    plant:
       - hibiscus
-    sea:
-      - conch
   citation:
     - kynes-correspondences

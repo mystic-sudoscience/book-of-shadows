@@ -4,8 +4,8 @@ aloe:
   parts used: leaves, root
   planet: moon, venus
   element: water
-  moon phase: full
-  zodiac sign: scorpio, pisces, cancer
+  moon: full
+  zodiac: scorpio, pisces, cancer
   chakra: heart, third eye
   properties:
     - protection
@@ -179,7 +179,7 @@ aloe:
       - kidney disorders or severe dehydration
       - pregnancy, trying to conceive and breastfeeding, for internal use
       - children under 10, for internal use
-  holidays:
+  holiday:
     - lughnasadh
   citation:
     - morgana-green-witch

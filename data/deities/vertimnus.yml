@@ -16,9 +16,9 @@ vertimnus:
     - deceit
     - shapeshifting
   correspondences:
-    planets:
+    planet:
       - earth
-    plants:
+    plant:
       - apple
       - cherry
       - elm

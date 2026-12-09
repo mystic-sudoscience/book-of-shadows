@@ -4,8 +4,8 @@ rosemary:
   parts used: leaves, branches
   planet: sun
   element: fire
-  moon phase: waning
-  zodiac sign: aquarius, aries, leo, sagittarius, virgo, capricorn
+  moon: waning
+  zodiac: aquarius, aries, leo, sagittarius, virgo, capricorn
   chakra: third eye
   properties:
     - afterlife
@@ -89,8 +89,8 @@ rosemary:
       - do not take internally in high doses
       - avoid if pregnant
       - do not take essential oil internally except under professional supervision
-  holidays:
-    - yule
+  holiday:
+    - winter solstice
   medicinal:
     parts used: leaves, essential oil
     key constituents:

@@ -16,10 +16,10 @@ iris:
     - gentleness
     - rainbows
   correspondences:
-    animals:
+    imagery:
       - bee
       - peacock
-    colors:
+    color:
       - blue
       - green
       - indigo
@@ -27,13 +27,13 @@ iris:
       - red
       - violet
       - yellow
-    crystals:
+    crystal:
       - obsidian (rainbow)
-    holidays:
-      - ostara
-    plants:
+    holiday:
+      - spring equinox
+    plant:
       - iris
-      - orrisroot
+      - orris
       - wormwood
     zodiac:
       - virgo
