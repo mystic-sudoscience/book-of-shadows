@@ -1,4 +1,5 @@
 horse chestnut:
+  botanical name: Aesculus hippocastanum, Aesculus spp.
   type: tree
   planet: jupiter
   element: fire
@@ -33,6 +34,8 @@ horse chestnut:
   notes:
     - also called buckeye
   medicinal:
+    botanical name: Aesculus hippocastanum
+    restriction: with caution
     parts used: seeds, leaves, bark
     key constituents:
       - triterpenoid saponins
@@ -44,14 +47,36 @@ horse chestnut:
       - tannins
       - proanthocyanidins
       - fixed oil
-    key actions:
-      - venous tonic
-      - astringent
-      - anti-inflammatory
-      - antioxidant
-      - diuretic
-      - supports circulation
-      - soothes bruises
+    herbal actions:
+      western:
+        - anti-inflammatory
+        - antioxidant
+        - astringent
+        - bitter
+        - febrifuge
+        - venotonic
+    energetics:
+      western:
+        temperature:
+          - neutral
+        moisture:
+          - dry
+        tone:
+          - toning
+        taste:
+          - aromatic
+          - astringent
+          - bitter
+          - sour
+          - sweet
+      chinese:
+        temperature:
+          - neutral
+        taste:
+          - acrid
+          - astringent
+          - bitter
+          - sweet
     uses:
       - varicose veins
       - chronic venous insufficiency
@@ -66,6 +91,32 @@ horse chestnut:
       - capsules
       - lotion
       - decoction
+      - tincture
+      - infusion
+      - extract
+      - ointment
+      - bath
+      - wash
+      - cream
+      - oil
+    dosage:
+      - infusion, 1-5 g dried seed steeped 10-15 minutes, 3 times a day
+      - tincture 1:5 in 40%, 0.5-3 ml a day in 3 divided doses
+      - fluid extract 1:1, 0.5-1.2 ml a day
+      - standardised extract, about 100 mg aescin a day in divided doses
+      - cream or lotion with 2% aescin every 12 hours; wash of 50 g seed in 500 ml boiling water 3 times a day; oil 1:4 once or twice a day
+    safety:
+      - not for children
+      - avoid in pregnancy; when breastfeeding use only under a practitioner
+      - safe for adults at recommended doses, short term
+    interactions:
+      - do not take internally with blood thinners such as aspirin and warfarin
+      - may add to diabetes medication such as metformin
+    contraindications:
+      - kidney or liver problems
+      - stomach or gut conditions such as reflux and ulcers, and do not take on an empty stomach
+      - broken or ulcerated skin, the eye area or mucous membranes, for external use
+      - see a doctor first for skin inflammation, phlebitis, severe pain, ulcers, sudden leg swelling or heart or kidney failure
   citation:
     - cunningham-herbs
     - kynes-correspondences
@@ -73,3 +124,4 @@ horse chestnut:
     - riteofritual-apothecary
     - csu-poisonous-plants
     - aspca-plants
+    - herbalreality-herbs

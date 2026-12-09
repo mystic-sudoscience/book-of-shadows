@@ -1,4 +1,5 @@
 bistort:
+  botanical name: Polygonum bistorta
   planet: saturn
   element: earth
   properties:
@@ -16,9 +17,10 @@ bistort:
       - phlobaphenes
       - flavonoids
       - emodin
-    key actions:
-      - astringent
-      - stops bleeding
+    herbal actions:
+      western:
+        - astringent
+        - styptic
     uses:
       - gingivitis
       - mouth ulcers

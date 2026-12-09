@@ -1,4 +1,5 @@
 thistle, blessed:
+  botanical name: Centaurea benedicta
   planet: sun, mars
   element: fire
   zodiac sign: aries
@@ -16,11 +17,12 @@ thistle, blessed:
   notes:
     - also known as holy thistle.
   medicinal:
-    key actions:
-      - cough suppressant
-      - reduces fever
-      - antibacterial
-      - increases breast milk
+    herbal actions:
+      western:
+        - antitussive
+        - febrifuge
+        - antibacterial
+        - galactagogue
     uses:
       - colds
   holidays:
@@ -28,3 +30,5 @@ thistle, blessed:
   citation:
     - riteofritual-apothecary
     - kynes-correspondences
+    - cunningham-herbs
+    - gbif-backbone

@@ -1,4 +1,5 @@
 hops:
+  botanical name: Humulus lupulus
   planet: mars
   element: air
   zodiac sign: aries
@@ -26,10 +27,67 @@ hops:
       - flavonoids
       - polyphenolic tannins
       - estrogenic substances
-    key actions:
-      - sedative
-      - antispasmodic
-      - bitter
+    herbal actions:
+      western:
+        - analgesic
+        - antimicrobial
+        - antirheumatic
+        - antispasmodic
+        - astringent
+        - bitter
+        - cholagogue and choleretic
+        - diuretic
+        - relaxant
+        - sedative
+      ayurvedic:
+        - enkindle digestion
+        - increase lactation
+        - sleep inducing
+        - stop diarrhoea
+        - stops digestive spasms
+        - urine increasing
+      chinese:
+        - astringents to stabilise and bind
+        - calm the shen
+        - drain dampness
+        - treat cough and stop wheezing
+    energetics:
+      western:
+        temperature:
+          - cool
+        moisture:
+          - dry
+        tone:
+          - relaxing
+        taste:
+          - pungent
+          - sweet
+      ayurvedic:
+        potency:
+          - cooling
+        taste:
+          - bitter
+        quality:
+          - dry
+        dosha:
+          - kapha decreasing
+          - pitta decreasing
+        tissue:
+          - nervous
+        channel:
+          - food
+          - mental
+          - nervous
+          - urine
+      chinese:
+        temperature:
+          - cold
+        taste:
+          - astringent
+        channel:
+          - heart
+          - lung
+          - stomach
     uses:
       - insomnia
       - irritability
@@ -47,8 +105,37 @@ hops:
       - capsules
       - infusion
       - tablets
+      - hydrosol
+      - extract
+      - decoction
+      - poultice
+      - bath
+    dosage:
+      - smaller doses for nervousness, larger for sleep, about an hour before bed; best used short term
+      - tincture 1:5 in 40%, 1-4 ml a day
+      - fluid extract 1:1, 0.5-2 ml 3 times a day and before bed
+      - dried strobiles, 0.75-1.5 g a day
+      - infusion, 1 heaped teaspoon per cup steeped covered 10-15 minutes, at night
+      - a hop pillow, bath or warm compress
+    safety:
+      - can cause drowsiness; do not drive after taking it
+      - may worsen low mood and lethargy
+      - oestrogen-like effects; handling the fresh plant can cause dermatitis
+      - avoid in pregnancy and breastfeeding
+    interactions:
+      - may add to sedatives, sleeping pills, sedating antihistamines and alcohol
+      - may add to other sedative herbs such as valerian and passionflower
+      - may compete with prescribed oestrogens such as hrt
+      - may add to oestrogenic herbs such as soy and red clover
+    contraindications:
+      - depression, especially with lethargy and feeling cold
+      - oestrogen-sensitive cancers and conditions
+      - pregnancy
+      - hop allergy
+      - stop 2 weeks before surgery
   citation:
     - cunningham-herbs
     - chevallier-herbal-medicine
     - riteofritual-apothecary
     - aspca-plants
+    - herbalreality-herbs

@@ -1,4 +1,5 @@
 lemon verbena:
+  botanical name: Aloysia citrodora
   planet: mercury
   element: air
   zodiac sign: aquarius, virgo, gemini
@@ -25,21 +26,51 @@ lemon verbena:
       - mucilage
       - tannins
       - flavonoids
-    key actions:
-      - sedative
-      - carminative
-      - nervine
-      - digestive support
-      - anti-inflammatory
-      - antidepressant
+    herbal actions:
+      western:
+        - antimicrobial
+        - antioxidant
+        - antipyretic
+        - antirheumatic
+        - antispasmodic
+        - carminative
+        - nervine
+        - relaxant
+        - sedative
+        - stomachic
+    energetics:
+      western:
+        temperature:
+          - cool
+        moisture:
+          - moist
+        tone:
+          - relaxing
+        taste:
+          - astringent
+          - sour
+          - sweet
     uses:
       - abdominal pain
       - gas
       - bloating
       - low mood
       - depression
+    preparations:
+      - infusion
+      - tincture
+    dosage:
+      - infusion, 1-2 tablespoons dried leaf per litre of boiling water for up to 10 minutes
+    safety:
+      - not recommended in pregnancy or breastfeeding, for lack of data
+    interactions:
+      - none known
+    contraindications:
+      - may cause drowsiness, more so with alcohol or sedatives
   citation:
     - cunningham-herbs
     - chevallier-herbal-medicine
     - riteofritual-apothecary
     - aspca-plants
+    - herbalreality-herbs
+    - gbif-backbone

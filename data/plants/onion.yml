@@ -1,4 +1,5 @@
 onion:
+  botanical name: Allium cepa
   planet: mars
   element: fire
   properties:
@@ -26,13 +27,14 @@ onion:
       - flavonoids
       - phenolic acids
       - sterols
-    key actions:
-      - diuretic
-      - antibacterial
-      - anti-inflammatory
-      - analgesic
-      - expectorant
-      - antirheumatic
+    herbal actions:
+      western:
+        - diuretic
+        - antibacterial
+        - anti-inflammatory
+        - analgesic
+        - expectorant
+        - antirheumatic
     uses:
       - colds
       - flu

@@ -1,4 +1,5 @@
 apricot:
+  botanical name: Prunus armeniaca
   parts used: fruit, blossoms
   planet: venus
   element: water
@@ -22,10 +23,11 @@ apricot:
       - iron
       - amygdalin in seeds
       - tannins in bark
-    key actions:
-      - nutritive
-      - laxative
-      - astringent
+    herbal actions:
+      western:
+        - nutritive
+        - laxative
+        - astringent
     uses:
       - constipation
       - inflamed skin

@@ -1,4 +1,5 @@
 honeysuckle:
+  botanical name: Lonicera caprifolium, Lonicera japonica
   type: herb & garden
   parts used: flowers
   planet: jupiter, mercury
@@ -80,14 +81,31 @@ honeysuckle:
     - beltane
     - ostara
   medicinal:
+    botanical name: Lonicera japonica
     parts used: flowers, leaves, bark
     key constituents:
       - volatile oil
       - antiseptic compounds
-    key actions:
-      - antimicrobial
-      - anti-inflammatory
-      - reduces fever
+    herbal actions:
+      western:
+        - alterative
+        - anti-inflammatory
+        - antipyretic
+        - diaphoretic
+        - febrifuge
+      chinese:
+        - clear heat and dry damp
+        - clear heat and relieve toxicity
+    energetics:
+      chinese:
+        temperature:
+          - cold
+        taste:
+          - sweet
+        channel:
+          - large intestine
+          - lung
+          - stomach
     uses:
       - fevers
       - colds
@@ -100,7 +118,25 @@ honeysuckle:
     preparations:
       - gargle
       - mouthwash
+      - decoction
+      - infusion
+      - hydrosol
+      - powder
+      - tablets
+      - lozenges
+      - poultice
+    dosage:
+      - dried flower, 9-20 g a day, up to 60 g in severe cases
+    safety:
+      - safe at prescribed doses; no data for pregnancy or breastfeeding
+    interactions:
+      - may interact with anticoagulant and antiplatelet drugs
+    contraindications:
+      - diarrhoea from cold in the digestion, in chinese medicine
+      - sores from qi or yin deficiency, in chinese medicine
   citation:
     - morgana-green-witch
     - kynes-correspondences
     - chevallier-herbal-medicine
+    - cunningham-herbs
+    - herbalreality-herbs

@@ -1,4 +1,5 @@
 goat's rue:
+  botanical name: Galega officinalis
   planet: mercury
   element: air
   zodiac sign: cancer
@@ -15,13 +16,32 @@ goat's rue:
     notes:
       - toxic to livestock; small amounts of the dried plant can kill sheep
   medicinal:
-    key actions:
-      - diuretic
-      - antibacterial
-      - digestive support
-      - raises metabolic rate
-      - detoxifying
-      - increases breast milk
+    herbal actions:
+      western:
+        - antihyperglycaemic
+        - antimicrobial
+        - diaphoretic
+        - diuretic
+        - galactagogue
+    preparations:
+      - infusion
+      - tincture
+      - capsules
+      - extract
+      - decoction
+    dosage:
+      - tincture 1:10 in 45%, 2-4 ml 3 times a day
+      - fluid extract 1:1 in 25%, 1-2 ml 3 times a day
+      - infusion, 3-6 g dried herb a day
+    safety:
+      - safe at recommended doses, including in pregnancy and breastfeeding
+      - has poisoned sheep at doses far above human ones
+    interactions:
+      - may add to diabetes medication such as insulin and metformin and cause low blood sugar
+    contraindications:
+      - none known
   citation:
     - riteofritual-apothecary
     - csu-poisonous-plants
+    - cunningham-herbs
+    - herbalreality-herbs

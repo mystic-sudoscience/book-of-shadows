@@ -1,0 +1,401 @@
+# Herbal energetics by tradition, from Herbal Reality (bibliography: herbalreality-herbs).
+# A plant's medicinal `energetics` lists keys from this file. See README.md.
+western:
+  temperature:
+    cold:
+      - opposite of hot
+      - the cold tissue state shows low activity, low metabolism and fatigue
+    cool:
+      - suit hot or inflamed conditions
+      - cool by reducing inflammation, cleansing the blood or lymph, or promoting sweating
+    hot:
+      - heat is inflammation and excitation in the tissues
+      - signs include swelling, irritation and redness
+    neutral:
+      - neither notably warming nor cooling
+      - mildly nourishing and restoring
+    warm:
+      - gently stimulate circulation and metabolism
+      - bring warmth to cold or sluggish states
+      - often pungent or aromatic
+  moisture:
+    dry:
+      - reduce fluids, as diuretics and astringents do
+      - the dry tissue state is atrophied or poorly nourished
+    moist:
+      - soothe and moisten dry or inflamed tissues
+      - often rich in mucilage or oils
+  tone:
+    neutralising:
+      - gently calm irritation and inflammation without shifting temperature or tone
+      - suit mixed presentations
+    relaxing:
+      - relax tense, excited or rigid tissues
+      - ease spasms and nervous overactivity
+    toning:
+      - strengthen lax, weak or depleted tissues
+      - restore firmness and tone
+      - often drying
+  taste:
+    aromatic:
+      - rich in volatile oils with a strong scent
+      - calm and warm digestion
+      - ease gas, colic and bloating
+    astringent:
+      - comes from tannins
+      - tighten tissues and form a protective layer
+      - calm inflamed surfaces
+    bitter:
+      - stimulate appetite and digestive secretions, including bile
+      - clear stagnation
+      - calming to the nervous system
+    pungent:
+      - hot and spicy
+      - invigorate the senses and disperse energy
+      - dry excess moisture
+    salty:
+      - moisten, relax and soften hardened tissues
+      - grounding
+      - support fluid balance
+    sour:
+      - comes from acids
+      - absorb excess moisture and increase saliva
+      - tonify the lungs
+    sweet:
+      - nourishing and tonic
+      - build energy and strengthen tissues
+      - soothe and replenish
+ayurvedic:
+  potency:
+    cooling:
+      sanskrit: shita
+      description:
+        - cool digestion and metabolism
+        - moisten tissues
+        - treat hot, inflamed conditions
+        - overuse can slow digestion
+    heating:
+      sanskrit: ushna
+      description:
+        - warm digestion and metabolism
+        - dry and invigorate tissues
+        - treat cold, sluggish or mucus conditions
+        - aggravate pitta
+  taste:
+    astringent:
+      sanskrit: kashaya
+      description:
+        - drying and rough
+        - reduce kapha and pitta, increase vata
+    bitter:
+      sanskrit: tikta
+      description:
+        - light, dry and cooling
+        - balance pitta and kapha
+        - cleanse and detoxify
+    pungent:
+      sanskrit: katu
+      description:
+        - hot, dry and light
+        - boost metabolism and clear mucus
+        - reduce kapha, can aggravate pitta and vata
+    sour:
+      sanskrit: amla
+      description:
+        - heating
+        - stimulate digestion and appetite
+    sweet:
+      sanskrit: madhura
+      description:
+        - heavy, cooling and oily
+        - nourish all tissues
+        - reduce vata and pitta, increase kapha
+  quality:
+    dry:
+      sanskrit: ruksha
+      description:
+        - drying, light and rough
+        - increase vata and pitta, reduce kapha
+    heavy:
+      sanskrit: guru
+      description:
+        - grounding and stabilising
+        - increase kapha, calm vata and pitta
+    light:
+      sanskrit: laghu
+      description:
+        - easily digested
+        - increase vata and pitta, reduce kapha
+    sharp:
+      sanskrit: tikshna
+      description:
+        - penetrating and fast acting
+        - stimulate digestion and break up stagnation
+    slimy:
+      sanskrit: shlakshna
+      description:
+        - smooth and slippery
+        - promote healing
+        - increase kapha, calm vata
+    unctuous:
+      sanskrit: snigdha
+      description:
+        - oily and moistening
+        - nourish and lubricate tissues
+        - counter the dryness of vata
+  dosha:
+    kapha balancing:
+      - balance kapha without increasing or reducing it
+      - warming, light and dry
+    kapha decreasing:
+      - warming, light, dry and stimulating
+      - counter the heavy, moist, cool nature of kapha
+      - clear mucus
+    kapha increasing:
+      - cooling, heavy, oily and nourishing
+      - build tissue and moisture
+    pitta balancing:
+      - balance pitta
+      - cooling, calming and anti-inflammatory
+    pitta decreasing:
+      - cooling and calming
+      - reduce heat, inflammation and irritability
+    pitta increasing:
+      - hot, sharp and stimulating
+      - increase internal heat and metabolism
+    vata balancing:
+      - balance vata
+      - warming, grounding and nourishing
+    vata decreasing:
+      - warming, grounding and nourishing
+      - counter the light, dry, cold nature of vata
+    vata increasing:
+      - dry, light, cold and mobile
+      - can cause restlessness and irregular digestion
+  tissue:
+    blood:
+      sanskrit: rakta
+      description:
+        - carry oxygen and nutrients
+        - govern vitality and skin colour
+        - closely linked to pitta
+    bone:
+      sanskrit: asthi
+      description:
+        - give the skeleton support and structure
+        - influenced by vata
+    fat:
+      sanskrit: meda
+      description:
+        - lubricate the organs, store energy and regulate temperature
+    muscle:
+      sanskrit: mamsa
+      description:
+        - give the body structure, protection and strength
+    nervous:
+      sanskrit: majja
+      description:
+        - bone marrow and nerve tissue
+        - influenced by vata
+        - support mental clarity
+    plasma:
+      sanskrit: rasa
+      description:
+        - the first tissue, which nourishes all others
+        - carry nutrients and support immunity
+    reproductive:
+      sanskrit: shukra
+      description:
+        - the final and most refined tissue
+        - sperm and ovum
+        - fertility and vitality
+  channel:
+    air:
+      sanskrit: pranavaha
+      description:
+        - carry breath and life force through the lungs and airways
+    blood:
+      sanskrit: raktavaha
+      description:
+        - carry blood, rooted in the liver and spleen
+    bone:
+      sanskrit: asthivaha
+      description:
+        - nourish the bones, teeth, nails and hair
+    faeces:
+      sanskrit: purisha vaha
+      description:
+        - form and excrete stool, rooted in the large intestine
+    fat:
+      sanskrit: medovaha
+      description:
+        - carry and regulate fat tissue
+    female reproductive:
+      sanskrit: artavavaha
+      description:
+        - carry the ovum and menstrual blood, rooted in the uterus
+    food:
+      sanskrit: anna vaha
+      description:
+        - carry food through digestion and absorption
+    mental:
+      sanskrit: mano vaha
+      description:
+        - carry thoughts and emotions, connecting the heart and brain
+    muscle:
+      sanskrit: mamsa vaha
+      description:
+        - carry nutrients to the muscles
+    nervous:
+      sanskrit: majjavaha
+      description:
+        - nourish the bone marrow, brain and nerves
+    plasma:
+      sanskrit: rasavaha
+      description:
+        - carry nutritive fluid through the heart and vessels
+    reproductive:
+      sanskrit: shukravaha
+      description:
+        - carry and nourish reproductive tissue
+    sweat:
+      sanskrit: sweda vaha
+      description:
+        - carry sweat
+        - regulate temperature and skin moisture
+    urine:
+      sanskrit: mutra vaha
+      description:
+        - form and excrete urine, rooted in the bladder
+chinese:
+  temperature:
+    aromatic:
+      pinyin: xiang
+      description:
+        - counted as a temperature in chinese medicine
+        - penetrate turbidity
+        - revive the spleen or the spirit and senses
+    cold:
+      pinyin: han
+      description:
+        - the coldest herbs
+        - clear heat strongly
+        - can harm the spleen and yang
+    cool:
+      pinyin: liang
+      description:
+        - slightly cold
+        - treat hot conditions with fewer cautions than cold herbs
+    hot:
+      pinyin: re
+      description:
+        - the warmest herbs
+        - disperse cold and warm the yang
+        - avoid in hot conditions
+    neutral:
+      pinyin: ping
+      description:
+        - neither warming nor cooling
+        - usable at any point on the temperature spectrum
+    warm:
+      pinyin: wen
+      description:
+        - slightly hot
+        - disperse cold and help qi and blood move
+  taste:
+    acrid:
+      pinyin: xin
+      description:
+        - also called pungent
+        - disperse and move outward
+        - promote sweating and move qi and blood
+        - linked to metal and the lungs
+    astringent:
+      pinyin: se
+      description:
+        - an extension of sour
+        - stabilise and bind the loss of fluids
+    bitter:
+      pinyin: ku
+      description:
+        - move downward
+        - purge heat and fire, settle rising qi and dry damp
+    bland:
+      pinyin: dan
+      description:
+        - leach out dampness through the urine
+        - affinity for the spleen and stomach
+    sour:
+      pinyin: suan
+      description:
+        - linked to wood and the liver
+        - restrain the leakage of fluids such as sweat, stool and discharge
+    sweet:
+      pinyin: gan
+      description:
+        - linked to earth and the spleen
+        - nourish, tonify and harmonise
+  channel:
+    bladder:
+      pinyin: pangguang
+      description:
+        - store and excrete fluids, including through sweat
+    gallbladder:
+      pinyin: dannang
+      description:
+        - store and release bile
+        - govern decisiveness and courage
+    heart:
+      pinyin: xin
+      description:
+        - store the spirit
+        - govern the blood and vessels
+        - open into the tongue
+    kidney:
+      pinyin: shen
+      description:
+        - store the essence that governs growth, reproduction and ageing
+        - rule the bones and marrow
+        - house the will
+    large intestine:
+      pinyin: dachang
+      description:
+        - receive waste from the small intestine
+        - reabsorb fluid and excrete stool
+    liver:
+      pinyin: gan
+      description:
+        - govern the smooth flow of qi
+        - store the blood
+        - rule the eyes and sinews
+    lung:
+      pinyin: fei
+      description:
+        - govern qi and breathing
+        - rule the skin and body hair
+        - open into the nose
+    pericardium:
+      pinyin: xinbao
+      description:
+        - protect the heart from outside harm
+    san jiao:
+      pinyin: sanjiao
+      description:
+        - the triple heater
+        - open the waterways
+        - spread warmth evenly through the body
+    small intestine:
+      pinyin: xiaochang
+      description:
+        - separate clear essences from turbid waste
+    spleen:
+      pinyin: pi
+      description:
+        - transform food into qi
+        - hold the blood in the vessels
+        - easily harmed by cold and damp
+    stomach:
+      pinyin: wei
+      description:
+        - rot and ripen food
+        - send qi downward

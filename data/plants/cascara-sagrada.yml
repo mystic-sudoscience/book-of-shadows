@@ -1,4 +1,5 @@
 cascara sagrada:
+  botanical name: Frangula purshiana
   parts used: bark
   planet: mercury, jupiter, sun
   element: fire
@@ -18,8 +19,11 @@ cascara sagrada:
   notes:
     - also known as sacred bark.
   medicinal:
-    key actions:
-      - laxative
-      - digestive support
+    herbal actions:
+      western:
+        - laxative
+        - digestive tonic
   citation:
     - riteofritual-apothecary
+    - cunningham-herbs
+    - gbif-backbone

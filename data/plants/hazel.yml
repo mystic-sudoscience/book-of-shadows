@@ -1,4 +1,5 @@
 hazel:
+  botanical name: Corylus avellana, Corylus cornuta
   type: tree
   parts used: leaves, catkins, bark, nuts
   planet: sun
@@ -41,6 +42,45 @@ hazel:
     humans: false
     dogs: false
     cats: false
+  medicinal:
+    botanical name: Corylus avellana, Corylus maxima
+    herbal actions:
+      western:
+        - anti-inflammatory
+        - antibacterial
+        - antioxidant
+        - antirheumatic
+        - astringent
+        - nutritive
+    energetics:
+      western:
+        temperature:
+          - hot
+          - warm
+        moisture:
+          - dry
+          - moist
+        tone:
+          - toning
+        taste:
+          - astringent
+          - sweet
+    preparations:
+      - tincture
+      - decoction
+      - infusion
+      - oil
+    dosage:
+      - infusion or decoction, 6-10 g leaf or bark
+    safety:
+      - mild, with little toxicity; patch test the oil before use
+      - little data for pregnancy and breastfeeding
+    interactions:
+      - none known
+    contraindications:
+      - tree nut allergy
   citation:
     - morgana-green-witch
     - kynes-correspondences
+    - cunningham-herbs
+    - herbalreality-herbs

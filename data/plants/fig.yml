@@ -1,4 +1,5 @@
 fig:
+  botanical name: Ficus carica
   planet: jupiter
   element: fire
   properties:
@@ -18,10 +19,11 @@ fig:
       - flavonoids
       - vitamins
       - enzymes
-    key actions:
-      - laxative
-      - emollient
-      - expectorant
+    herbal actions:
+      western:
+        - laxative
+        - emollient
+        - expectorant
     uses:
       - constipation
       - swelling

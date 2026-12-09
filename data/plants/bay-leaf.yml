@@ -1,4 +1,5 @@
 bay leaf:
+  botanical name: Laurus nobilis
   parts used: leaves, stems, branches
   planet: sun
   element: fire
@@ -89,15 +90,14 @@ bay leaf:
       - mucilage
       - tannin
       - resin
-    key actions:
-      - tonic
-      - digestive support
-      - promotes menstruation
-      - antibacterial
-      - antifungal
-      - stimulates appetite
-      - antirheumatic
-      - decongestant
+    herbal actions:
+      western:
+        - digestive tonic
+        - emmenagogue
+        - antibacterial
+        - antifungal
+        - stomachic
+        - antirheumatic
     uses:
       - digestive problems
       - poor appetite
@@ -116,3 +116,4 @@ bay leaf:
     - riteofritual-apothecary
     - johnson-mystical-stitches
     - kynes-correspondences
+    - cunningham-herbs

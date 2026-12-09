@@ -1,4 +1,5 @@
 solomon's seal:
+  botanical name: Polygonatum odoratum, Polygonatum multiflorum, Polygonatum biflorum
   parts used: root
   planet: saturn
   element: water
@@ -20,11 +21,81 @@ solomon's seal:
     notes:
       - berries are toxic and may cause vomiting
   medicinal:
-    key actions:
-      - demulcent
-      - astringent
-      - decongestant
-      - anti-inflammatory
+    botanical name: Polygonatum spp.
+    herbal actions:
+      western:
+        - anti-inflammatory
+        - astringent
+        - demulcent
+        - nutritive
+        - venotonic
+      ayurvedic:
+        - aphrodisiac
+        - rejuvenating
+      chinese:
+        - tonify the qi
+        - tonify the yin
+    energetics:
+      western:
+        temperature:
+          - cool
+        moisture:
+          - moist
+        tone:
+          - toning
+        taste:
+          - astringent
+          - sweet
+      ayurvedic:
+        potency:
+          - cooling
+        taste:
+          - sweet
+        dosha:
+          - kapha increasing
+        tissue:
+          - blood
+          - bone
+          - fat
+          - muscle
+          - nervous
+          - plasma
+          - reproductive
+      chinese:
+        temperature:
+          - cold
+          - neutral
+        taste:
+          - sweet
+        channel:
+          - kidney
+          - lung
+          - spleen
+          - stomach
+    preparations:
+      - infused oil
+      - ointment
+      - extract
+      - tincture
+      - poultice
+      - decoction
+      - infusion
+      - powder
+    dosage:
+      - tincture, 10-20 drops 3-5 times a day, for a few days up to a few months
+      - decoction, 1.5 teaspoons in 12 oz water simmered 20 minutes and steeped 40 more, 4 oz a day
+      - powder, 6-20 g a day
+      - oil, tincture, salve or fresh poultice on the skin twice a day
+    safety:
+      - the root has long been eaten and is very safe, including in pregnancy and breastfeeding
+      - the berries may cause vomiting
+    interactions:
+      - some species may add to diabetes medication such as metformin and insulin
+    contraindications:
+      - contains a trace of a cardiac glycoside, not enough to cause concern
   citation:
     - riteofritual-apothecary
     - kynes-correspondences
+    - cunningham-herbs
+    - herbalreality-herbs
+    - gbif-backbone

@@ -1,4 +1,5 @@
 calendula:
+  botanical name: Calendula officinalis
   type: herb & garden
   parts used: flowers
   planet: sun
@@ -95,18 +96,35 @@ calendula:
       - flavonoids
       - mucilage
       - carotenes
-    key actions:
-      - anti-inflammatory
-      - antispasmodic
-      - astringent
-      - stops bleeding
-      - wound healer
-      - antimicrobial
-      - detoxifying
-      - estrogenic
-      - antibacterial
-      - antioxidant
-      - immune support
+    herbal actions:
+      western:
+        - alterative
+        - antifungal
+        - antimicrobial
+        - antiseptic
+        - antispasmodic
+        - astringent
+        - cholagogue and choleretic
+        - depurative
+        - diaphoretic
+        - emmenagogue
+        - hepatic
+        - lymphatic
+        - styptic
+        - vulnerary
+    energetics:
+      western:
+        temperature:
+          - warm
+        moisture:
+          - dry
+        tone:
+          - toning
+        taste:
+          - astringent
+          - salty
+          - sour
+          - sweet
     uses:
       - cuts and scrapes
       - burns
@@ -134,9 +152,25 @@ calendula:
       - tincture
       - cream
       - ointment
+      - lotion
+      - extract
+    dosage:
+      - tincture 1:5 in 60%, 1-4 ml twice a day
+      - infusion, 1-2 teaspoons dried flowers per cup steeped 10-15 minutes, 3 times a day
+      - lotion or salve, up to 3 times a day on the skin
+      - use dried flowers for extracts; fresh flowers are best eaten in salads
+    safety:
+      - safe on the skin in pregnancy, but do not take internally
+      - rare allergic reactions; avoid with sensitivity to the daisy family
+    interactions:
+      - none known
+    contraindications:
+      - pregnancy, for internal use
   citation:
     - morgana-green-witch
     - kynes-correspondences
     - chevallier-herbal-medicine
     - riteofritual-apothecary
     - johnson-mystical-stitches
+    - cunningham-herbs
+    - herbalreality-herbs

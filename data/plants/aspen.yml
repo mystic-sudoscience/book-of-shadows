@@ -1,4 +1,5 @@
 aspen:
+  botanical name: Populus tremuloides
   type: tree
   parts used: leaves, bark
   planet: mercury
@@ -54,13 +55,13 @@ aspen:
       - salicin
       - populin
       - tannins
-    key actions:
-      - anti-inflammatory
-      - analgesic
-      - reduces fever
-      - astringent
-      - antiseptic
-      - tonic
+    herbal actions:
+      western:
+        - anti-inflammatory
+        - analgesic
+        - febrifuge
+        - astringent
+        - antiseptic
     uses:
       - arthritis
       - rheumatism

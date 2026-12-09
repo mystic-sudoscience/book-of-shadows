@@ -1,4 +1,5 @@
 datura:
+  botanical name: Datura stramonium, Datura metel, Datura spp.
   parts used: leaves, flowers, seeds
   planet: saturn
   element: water
@@ -44,9 +45,10 @@ datura:
       - may irritate sensitive skin on contact
       - use only under professional supervision
       - all parts are toxic, especially the seeds
-      - contains tropane alkaloids, hyoscyamine and hyoscine, which are toxic
       - contains tropane alkaloids, hyoscyamine and hyoscine, which are toxic to horses, livestock and birds
   medicinal:
+    botanical name: Datura stramonium, Datura metel
+    restriction: practitioner only
     parts used: leaves, flowering tops, seeds
     key constituents:
       - tropane alkaloids
@@ -57,9 +59,10 @@ datura:
       - withanolides
       - coumarins
       - tannins
-    key actions:
-      - antispasmodic
-      - astringent
+    herbal actions:
+      western:
+        - antispasmodic
+        - astringent
     uses:
       - asthma
       - whooping cough
@@ -67,6 +70,10 @@ datura:
       - parkinson's disease
       - rheumatism
       - neuralgia
+    safety:
+      - extremely toxic; all parts, especially the seeds
+      - use only under professional supervision
+      - may irritate sensitive skin
   citation:
     - morgana-green-witch
     - cunningham-herbs

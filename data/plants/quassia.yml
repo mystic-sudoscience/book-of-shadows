@@ -1,4 +1,5 @@
 quassia:
+  botanical name: Picrasma excelsa, Quassia amara
   parts used: bark
   planet: venus
   element: fire
@@ -12,10 +13,11 @@ quassia:
     - love
     - purification
   medicinal:
-    key actions:
-      - digestive support
-      - stimulates appetite
-      - bitter
-      - insect repellent
+    herbal actions:
+      western:
+        - digestive tonic
+        - stomachic
+        - bitter
   citation:
     - riteofritual-apothecary
+    - cunningham-herbs

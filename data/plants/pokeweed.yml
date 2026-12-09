@@ -1,4 +1,5 @@
 pokeweed:
+  botanical name: Phytolacca americana
   parts used: root
   planet: mars
   element: water, earth
@@ -17,11 +18,41 @@ pokeweed:
   notes:
     - also known as poke root.
   medicinal:
-    key actions:
-      - detoxifying
-      - immune support
-      - analgesic
-      - anti-inflammatory
-      - antiviral
+    herbal actions:
+      western:
+        - alterative
+        - analgesic
+        - anti-inflammatory
+        - antimicrobial
+        - antirheumatic
+        - bitter
+        - depurative
+        - diuretic
+        - immunomodulant
+        - lymphatic
+        - vermifuge
+    preparations:
+      - tincture
+      - poultice
+      - lotion
+    dosage:
+      - practitioner only; tincture 1:10 in 45%, 0.2-0.6 ml 2-3 times a day, at most 8 ml of a 1:5 tincture a week
+      - poultice or lotion on unbroken skin twice a day; the fresh root or herb can redden and blister the skin
+    safety:
+      - restricted in the uk; only a qualified medical herbalist may supply it
+      - overdose causes severe nausea, vomiting and purging, and may harm the liver, kidneys and nerves
+      - all parts may be toxic, and it builds up in the body; use for 1-2 weeks at most and stop at any side effect
+      - avoid fresh plant tinctures, the leaves and the berries; keep away from broken skin and eyes
+    interactions:
+      - do not take with immunosuppressants
+    contraindications:
+      - children
+      - pregnancy and breastfeeding
+      - kidney disease
+      - inflamed or irritated gut
+      - lymphocytic leukaemia
   citation:
     - riteofritual-apothecary
+    - cunningham-herbs
+    - herbalreality-herbs
+    - gbif-backbone

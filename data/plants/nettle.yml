@@ -1,4 +1,5 @@
 nettle:
+  botanical name: Urtica dioica
   parts used: leaves, stems
   planet: mars
   element: fire
@@ -80,19 +81,42 @@ nettle:
       - iron
       - plant sterols
       - phenols
-    key actions:
-      - diuretic
-      - tonic
-      - astringent
-      - stops bleeding
-      - anti-allergenic
-      - prostate support
-      - anti-inflammatory
-      - detoxifying
-      - nutritive
-      - urinary support
-      - skin support
-      - supports circulation
+    herbal actions:
+      western:
+        - anti-inflammatory
+        - antimicrobial
+        - antioxidant
+        - antirheumatic
+        - astringent
+        - bitter
+        - depurative
+        - diuretic
+        - expectorant
+        - galactagogue
+        - styptic
+      ayurvedic:
+        - binding
+        - cleanses the blood
+        - increase lactation
+        - nourishing
+        - rejuvenating
+        - skin disease curing
+        - stop allergies
+        - strengthening
+        - tissue scrubbing
+    energetics:
+      western:
+        temperature:
+          - neutral
+        moisture:
+          - dry
+        tone:
+          - neutralising
+        taste:
+          - astringent
+          - bitter
+          - salty
+          - sweet
     uses:
       - hay fever
       - allergies
@@ -114,9 +138,26 @@ nettle:
       - infusion
       - tincture
       - food
+      - powder
+      - juice
+    dosage:
+      - leaf tincture 1:5 in 25%, 2-6 ml 3 times a day
+      - leaf infusion, 6-30 g dried a day
+      - root decoction, 4-6 g dried a day
+      - fresh juice, 5-10 ml 3 times a day
+    safety:
+      - avoid the leaf in pregnancy; when breastfeeding use only under a medical herbalist
+      - the fresh plant stings
+    interactions:
+      - use with caution with diabetes and blood pressure medication and diuretics
+    contraindications:
+      - allergy to nettle stings, for use on the skin
+      - swelling from heart or kidney problems
   citation:
     - morgana-green-witch
     - kynes-correspondences
     - chevallier-herbal-medicine
     - riteofritual-apothecary
     - pubchem
+    - cunningham-herbs
+    - herbalreality-herbs

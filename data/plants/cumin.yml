@@ -1,4 +1,5 @@
 cumin:
+  botanical name: Cuminum cyminum
   type: misc
   planet: mars
   element: fire
@@ -35,10 +36,45 @@ cumin:
       - pinene
       - alpha-terpineol
       - flavonoids
-    key actions:
-      - carminative
-      - digestive support
-      - increases breast milk
+    herbal actions:
+      western:
+        - carminative
+        - diuretic
+        - galactagogue
+      ayurvedic:
+        - clear the head
+        - drying action
+        - enkindle digestion
+        - increase lactation
+        - toxin digester
+    energetics:
+      western:
+        temperature:
+          - hot
+        moisture:
+          - dry
+        tone:
+          - toning
+        taste:
+          - bitter
+          - pungent
+      ayurvedic:
+        potency:
+          - cooling
+        taste:
+          - pungent
+        quality:
+          - dry
+          - light
+        dosha:
+          - kapha balancing
+          - pitta balancing
+          - pitta increasing
+          - vata balancing
+        tissue:
+          - blood
+          - muscle
+          - plasma
     uses:
       - gas
       - bloating
@@ -47,7 +83,15 @@ cumin:
       - fevers
       - stings
       - low breast milk
+    preparations:
+      - tincture
+    dosage:
+      - tincture 1:3 in 45%, 3-15 ml a day
+      - dried, 0.5-5 g a day
+    interactions:
+      - none known
   citation:
     - cunningham-herbs
     - kynes-correspondences
     - chevallier-herbal-medicine
+    - herbalreality-herbs

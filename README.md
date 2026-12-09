@@ -25,6 +25,8 @@ A community-maintained collection of correspondences (plants, crystals, colors, 
 | [data/chakras.yml](data/chakras.yml)           | The seven chakras: color, location, meaning, and signs of blockage                                           |
 | [data/colors.yml](data/colors.yml)             | Colors and their shades (dark blue, royal blue, ...) with their properties                                   |
 | [data/compounds.yml](data/compounds.yml)       | Safety of plant constituents for people and animals, used for plant `toxicity` notes                      |
+| [data/herbalism-actions.yml](data/herbalism-actions.yml) | Western, Ayurvedic, and Chinese herbal actions, used for plant `herbal actions` |
+| [data/herbalism-energetics.yml](data/herbalism-energetics.yml) | Western, Ayurvedic, and Chinese energetics, used for plant `energetics` |
 | [data/bibliography.yml](data/bibliography.yml) | Every source, keyed by a short id that entries reference in `citation`                                     |
 | [load_db.py](scripts/load_db.py)               | Loads the data into PostgreSQL, with links between entries resolved                                          |
 | [export_json.py](scripts/export_json.py)       | Exports the data, with links resolved, as one JSON file                                                      |
@@ -61,6 +63,7 @@ Each plant gets its own file in `data/plants/`. The file holds a single entry wh
 
 ```yaml
 aconite:
+  botanical name: Aconitum napellus
   type: herb & garden
   parts used: leaves, flowers
   planet: saturn
@@ -88,7 +91,9 @@ aconite:
 *Llewellyn's Complete Book of Correspondences*), or `grain` for individual grains (barley, corn, oats, rice, rye, wheat).
 Kynes groups grains under one entry; here each grain has its own file so the spell builder can suggest the specific one. Leave it out if unsure.
 
-Only `parts used`, `planet`, `element`, `properties`, and `citation` are typically present. `moon phase`, `zodiac sign`, `chakra`, `toxicity`, `notes`, and `holidays` are optional.
+`botanical name` comes first. It is the scientific name, capitalized as botanists write it (the one exception to the lowercase rule). Start from the name in Cunningham's *Encyclopedia of Magical Herbs* (`cunningham-herbs`). Check other headings too: bee balm is under "Bergamot, Wild" and morning glory under "Morning Glory". Otherwise start from Herbal Reality's name (`herbalreality-herbs`). Then look the name up in the GBIF Backbone Taxonomy: if GBIF lists it as an outdated synonym, use the current accepted name instead (Cunningham's `Rosmarinus officinalis` becomes `Salvia rosmarinus`) and add `gbif-backbone` to the citations. Separate several species with commas (`Matricaria chamomilla, Chamaemelum nobile`), and write `Genus spp.` when a source names only the genus. For broad groups, write the group with `spp.` (`Polypodiopsida spp.` for fern). Leave it out if no species can be pinned down.
+
+Only `botanical name`, `parts used`, `planet`, `element`, `properties`, and `citation` are typically present. `moon phase`, `zodiac sign`, `chakra`, `toxicity`, `notes`, and `holidays` are optional.
 
 Safety is important. Record it in `toxicity`:
 
@@ -101,25 +106,79 @@ Medicinal (herbalism) information goes under `medicinal`, just before `citation`
 
 ```yaml
   medicinal:
+    botanical name: Matricaria chamomilla
     parts used: aerial parts, flowers, leaves
     key constituents:
       - volatile oil with linalool, camphor, sabinene, and azulene
       - flavonoids
-    key actions:
-      - antispasmodic
-      - astringent
+    herbal actions:
+      western:
+        - antispasmodic
+        - astringent
     uses:
       - cuts and scrapes
       - colds and flu
     preparations:
       - infusion
       - poultice
+    dosage:
+      - tincture 1:5 in 45%, 2-4 ml 3 times a day
+    safety:
+      - avoid in pregnancy
+    interactions:
+      - may add to sedatives
+    contraindications:
+      - allergy to the daisy family
 ```
 
+Fields go in this order: `botanical name`, `restriction`, `parts used`, `key constituents`, `herbal actions`, `energetics`, `uses`, `preparations`, `dosage`, `safety`, `interactions`, `contraindications`.
+
+- `botanical name` appears here only when the medicinal data covers a narrower set of species than the top-level `botanical name`: for example, chamomile is `Matricaria chamomilla, Chamaemelum nobile` at the top, but its medicinal data is for `Matricaria chamomilla`.
+- `restriction` says how the medicinal information may be used. It is required when the plant is toxic to humans (`toxicity: humans: true`) but lists medicinal `uses`, so the two never contradict each other:
+  - `practitioner only`: safe only when a trained practitioner controls the dose (aconite, belladonna, lily of the valley)
+  - `external only`: never taken internally (comfrey)
+  - `historical`: no longer used as an herbal remedy, or only as a purified drug (foxglove)
+  - `with caution`: safe at normal doses, toxic in large amounts (sweet woodruff, juniper)
 - `parts used` is a comma-separated string, like the top-level one, but lists the parts used medicinally.
-- `key constituents`, `key actions`, and `uses` are lists of short, lowercase phrases. They are checked against the vocabularies in [apothecary_validation.py](scripts/apothecary_validation.py), not `intentions.py`.
+- `key constituents` and `uses` are lists of short, lowercase phrases. They are checked against the vocabularies in [apothecary_validation.py](scripts/apothecary_validation.py), not `intentions.py`.
 - `preparations` lists the forms the plant is prepared in (`infusion`, `tincture`, `poultice`, ...).
-- Leave out any field the source does not cover, and leave out doses. Safety cautions still belong in `toxicity`.
+- `dosage`, `safety`, `interactions`, and `contraindications` are lists of short, lowercase notes, paraphrased from the source rather than copied. Write `none known` where the source says so. Keep the plant's general toxicity in `toxicity` as well.
+- Leave out any field the source does not cover.
+
+`herbal actions` and `energetics` are split by tradition (`western`, `ayurvedic`, `chinese`), and every value must be a key in [data/herbalism-actions.yml](data/herbalism-actions.yml) or [data/herbalism-energetics.yml](data/herbalism-energetics.yml), which define each term. Leave out a tradition or group the source does not cover:
+
+```yaml
+    herbal actions:
+      western:
+        - astringent
+        - diuretic
+      chinese:
+        - invigorate the blood
+    energetics:
+      western:
+        temperature:
+          - neutral
+        moisture:
+          - moist
+        tone:
+          - toning
+        taste:
+          - sour
+          - sweet
+      chinese:
+        temperature:
+          - warm
+        taste:
+          - sour
+        channel:
+          - liver
+```
+
+- Western energetics groups are `temperature`, `moisture`, `tone`, and `taste`; Chinese are `temperature`, `taste`, and `channel`; Ayurvedic are `potency`, `taste`, `quality`, `dosha`, `tissue`, and `channel`.
+- Every group is a list, since some herbs have more than one value (yarrow is both warm and cool).
+- Plants that Herbal Reality does not cover have no tradition split: their `herbal actions` is a plain list of terms from `ACTIONS` in [apothecary_validation.py](scripts/apothecary_validation.py). (This field replaced the old `key actions`.)
+- `python scripts/validate_intentions.py` reports any value that is not in the vocabulary files.
+- The terms and their tags come from [Herbal Reality](https://www.herbalreality.com/herbs/) (`herbalreality-herbs`). The descriptions in the vocabulary files are paraphrased, not copied.
 
 Every item in `properties` must be an intention listed in [intentions.py](scripts/intentions.py). If the intention you need is missing, add it there (lowercase, no parentheses, alphabetical order) before using it on a plant. `python scripts/validate_intentions.py` reports any property that is not in the list.
 

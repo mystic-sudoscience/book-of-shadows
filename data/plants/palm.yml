@@ -1,4 +1,5 @@
 palm:
+  botanical name: Phoenix dactylifera, Phoenix roebelenii
   properties:
     - abundance
     - anxiety
@@ -13,3 +14,4 @@ palm:
   citation:
     - johnson-mystical-stitches
     - kynes-correspondences
+    - cunningham-herbs

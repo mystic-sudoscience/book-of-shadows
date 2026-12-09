@@ -1,4 +1,5 @@
 wormwood:
+  botanical name: Artemisia absinthium
   type: misc
   parts used: leaves, flowers, stems
   planet: mars, saturn
@@ -74,6 +75,7 @@ wormwood:
   holidays:
     - samhain
   medicinal:
+    restriction: with caution
     parts used: aerial parts, leaves
     key constituents:
       - volatile oil
@@ -83,15 +85,46 @@ wormwood:
       - flavonoids
       - polyphenols
       - lignans
-    key actions:
-      - bitter
-      - increases bile flow
-      - anti-inflammatory
-      - digestive support
-      - antidepressant
-      - antimicrobial
-      - antiparasitic
-      - nervine
+    herbal actions:
+      western:
+        - analgesic
+        - anti-inflammatory
+        - antimicrobial
+        - antioxidant
+        - antipyretic
+        - antispasmodic
+        - bitter
+        - carminative
+        - cholagogue and choleretic
+        - depurative
+        - diaphoretic
+        - emmenagogue
+        - febrifuge
+        - hepatic
+        - hepatoprotective
+        - immunomodulant
+        - nervine
+        - stimulant
+        - stomachic
+        - vermifuge
+        - vulnerary
+    energetics:
+      western:
+        temperature:
+          - warm
+        moisture:
+          - dry
+        taste:
+          - bitter
+      ayurvedic:
+        potency:
+          - cooling
+        taste:
+          - bitter
+          - pungent
+        dosha:
+          - kapha decreasing
+          - pitta decreasing
     uses:
       - weak digestion
       - gas
@@ -106,6 +139,25 @@ wormwood:
     preparations:
       - infusion
       - tincture
+      - extract
+      - cream
+      - ointment
+    dosage:
+      - adults only, for up to 3 weeks unless supervised by a medical herbalist
+      - before meals to stir appetite, after meals for digestion
+      - tincture, 1-4 ml in a little water up to 3 times a day
+      - infusion, 1-2 teaspoons dried herb per cup steeped 10-15 minutes, drunk hot 3 times a day
+    safety:
+      - not for pregnancy or breastfeeding, because of thujone
+      - not for anyone under 18 except under a clinical herbalist
+      - large doses can cause vomiting, severe diarrhoea, stupor and convulsions
+      - the essential oil is especially toxic; teas contain little thujone
+    interactions:
+      - none known
+    contraindications:
+      - excess stomach acid or intestinal ulcers
+      - epilepsy or other seizure conditions
+      - allergy to the daisy family
   citation:
     - morgana-green-witch
     - cunningham-herbs
@@ -113,3 +165,4 @@ wormwood:
     - chevallier-herbal-medicine
     - riteofritual-apothecary
     - pubchem
+    - herbalreality-herbs

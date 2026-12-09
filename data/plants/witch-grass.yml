@@ -1,4 +1,5 @@
 witch grass:
+  botanical name: Elymus repens
   planet: jupiter
   element: earth, fire
   zodiac sign: sagittarius, aries
@@ -29,14 +30,28 @@ witch grass:
       - volatile oil
       - agropyrene
       - mucilage
-    key actions:
-      - diuretic
-      - demulcent
-      - antibacterial
-      - urinary support
-      - anti-inflammatory
-      - prostate support
-      - liver support
+    herbal actions:
+      western:
+        - anti-inflammatory
+        - antimicrobial
+        - antioxidant
+        - antirheumatic
+        - demulcent
+        - diaphoretic
+        - diuretic
+        - expectorant
+    energetics:
+      western:
+        temperature:
+          - cool
+        moisture:
+          - moist
+        tone:
+          - toning
+        taste:
+          - salty
+          - sour
+          - sweet
     uses:
       - cystitis
       - urethritis
@@ -49,7 +64,26 @@ witch grass:
     preparations:
       - decoction
       - poultice
+      - infusion
+      - tincture
+      - extract
+    dosage:
+      - tincture 1:5 in 40%, 5-15 ml 3 times a day
+      - fluid extract 1:1 in 25%, 3-8 ml 3 times a day
+      - infusion or decoction, 3-9 g dried root in 250 ml water, 3 times a day
+    safety:
+      - little safety data; avoid excessive amounts
+      - drink plenty of fluids while taking it
+    interactions:
+      - may add to diuretics and, in theory, deplete potassium with potassium-losing diuretics
+    contraindications:
+      - fluid retention from heart failure or kidney disease
+      - kidney failure or diabetes
+      - infusion not for children under 12; tincture and extract not for anyone under 18
+      - pregnancy, and breastfeeding unless guided by a practitioner
   citation:
     - cunningham-herbs
     - chevallier-herbal-medicine
     - riteofritual-apothecary
+    - herbalreality-herbs
+    - gbif-backbone

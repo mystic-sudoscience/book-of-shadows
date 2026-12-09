@@ -1,4 +1,5 @@
 skullcap:
+  botanical name: Scutellaria lateriflora, Scutellaria galericulata
   type: misc
   parts used: leaves, flowers
   planet: saturn, moon, mercury, neptune, pluto
@@ -27,6 +28,7 @@ skullcap:
   holidays:
     - mabon
   medicinal:
+    botanical name: Scutellaria lateriflora
     parts used: aerial parts
     key constituents:
       - flavonoids
@@ -35,14 +37,59 @@ skullcap:
       - catalpol
       - volatile oil
       - tannins
-    key actions:
-      - sedative
-      - nervine
-      - antispasmodic
-      - bitter
-      - antioxidant
-      - antibacterial
-      - antiviral
+    herbal actions:
+      western:
+        - analgesic
+        - anti-inflammatory
+        - antispasmodic
+        - anxiolytic
+        - nervine
+        - relaxant
+        - sedative
+        - thymoleptic
+        - trophorestorative
+      ayurvedic:
+        - cools burning
+        - pain relieving
+        - sleep inducing
+        - stops digestive spasms
+      chinese:
+        - calm the shen
+        - extinguish wind and stop tremors
+        - nourish the heart and calm the spirit
+    energetics:
+      western:
+        temperature:
+          - cool
+        moisture:
+          - dry
+        tone:
+          - relaxing
+        taste:
+          - bitter
+      ayurvedic:
+        potency:
+          - cooling
+        taste:
+          - bitter
+        quality:
+          - dry
+          - light
+        dosha:
+          - pitta balancing
+        tissue:
+          - nervous
+        channel:
+          - mental
+          - nervous
+      chinese:
+        temperature:
+          - cool
+        taste:
+          - bitter
+        channel:
+          - heart
+          - kidney
     uses:
       - stress
       - anxiety
@@ -59,8 +106,26 @@ skullcap:
       - infusion
       - tincture
       - capsules
+      - extract
+      - decoction
+    dosage:
+      - dried herb tincture 1:5, 2-4.5 ml up to 3 times a day
+      - fresh herb tincture 1:2 in 45%, 1-3 ml up to 3 times a day
+      - fluid extract 1:1 in 45%, 0.5-2 ml up to 3 times a day
+      - infusion, 1-6 g dried herb a day
+    safety:
+      - safe and well tolerated at correct doses
+      - avoid in the first trimester; otherwise consult a medical herbalist in pregnancy and breastfeeding
+      - liver problems were traced to adulteration with germander
+    interactions:
+      - may in theory add to sedatives
+      - monitor blood pressure if taking blood pressure medication
+    contraindications:
+      - none known
   citation:
     - morgana-green-witch
     - kynes-correspondences
     - chevallier-herbal-medicine
     - riteofritual-apothecary
+    - cunningham-herbs
+    - herbalreality-herbs

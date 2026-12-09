@@ -49,6 +49,59 @@ def check(where, entry, intentions, errors):
             errors.append(f"{where}: core property '{prop}' is not in its properties")
 
 
+def check_herbalism(errors):
+    """Plants' medicinal `herbal actions` and `energetics` must be keys in data/herbalism-*.yml.
+
+    A plain list of `herbal actions` (plants without Herbal Reality data) is
+    checked against ACTIONS in apothecary_validation.py instead.
+    """
+    from apothecary_validation import ACTIONS
+    actions = read_collection("herbalism-actions")
+    energetics = read_collection("herbalism-energetics")
+    for name, entry in read_collection("plants").items():
+        where = location("plants", name)
+        medicinal = (entry or {}).get("medicinal") or {}
+        herbal_actions = medicinal.get("herbal actions") or {}
+        if isinstance(herbal_actions, list):
+            errors += [f"{where}: herbal actions: '{a}' is not in ACTIONS in apothecary_validation.py"
+                       for a in herbal_actions if a not in ACTIONS]
+            herbal_actions = {}
+        for tradition, keys in herbal_actions.items():
+            if tradition not in actions:
+                errors.append(f"{where}: herbal actions: unknown tradition '{tradition}'")
+                continue
+            for key in keys or []:
+                if key not in actions[tradition]:
+                    errors.append(f"{where}: herbal actions: '{key}' is not a {tradition} action in herbalism-actions.yml")
+        for tradition, groups in (medicinal.get("energetics") or {}).items():
+            if tradition not in energetics:
+                errors.append(f"{where}: energetics: unknown tradition '{tradition}'")
+                continue
+            for group, keys in (groups or {}).items():
+                if group not in energetics[tradition]:
+                    errors.append(f"{where}: energetics: unknown {tradition} group '{group}'")
+                    continue
+                for key in keys or []:
+                    if key not in energetics[tradition][group]:
+                        errors.append(f"{where}: energetics: '{key}' is not a {tradition} {group} in herbalism-energetics.yml")
+
+
+RESTRICTIONS = ["practitioner only", "external only", "historical", "with caution"]
+
+
+def check_restrictions(errors):
+    """`medicinal.restriction` must be one of RESTRICTIONS, and plants that are toxic
+    to humans but list medicinal uses must have one, so the two never stand unexplained."""
+    for name, entry in read_collection("plants").items():
+        where = location("plants", name)
+        medicinal = (entry or {}).get("medicinal") or {}
+        restriction = medicinal.get("restriction")
+        if restriction is not None and restriction not in RESTRICTIONS:
+            errors.append(f"{where}: restriction '{restriction}' is not one of {', '.join(RESTRICTIONS)}")
+        if ((entry or {}).get("toxicity") or {}).get("humans") and medicinal.get("uses") and restriction is None:
+            errors.append(f"{where}: toxic to humans with medicinal uses, so medicinal needs a restriction")
+
+
 def check_groups(intentions, errors):
     """Check data/intention_groups.yml: known intentions, sorted, and no loops."""
     path = DATA_DIR / "intention_groups.yml"
@@ -88,6 +141,8 @@ def main():
     if INTENTIONS != sorted(INTENTIONS, key=str.lower) or len(intentions) != len(INTENTIONS):
         errors.append("intentions.py: INTENTIONS must be alphabetical with no duplicates")
     check_groups(intentions, errors)
+    check_herbalism(errors)
+    check_restrictions(errors)
 
     for collection in CHECKED:
         try:

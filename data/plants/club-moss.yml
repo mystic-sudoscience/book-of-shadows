@@ -1,4 +1,5 @@
 club moss:
+  botanical name: Lycopodium clavatum
   planet: moon
   element: water
   properties:
@@ -18,10 +19,11 @@ club moss:
       - polyphenols
       - flavonoids
       - triterpenes
-    key actions:
-      - diuretic
-      - sedative
-      - antispasmodic
+    herbal actions:
+      western:
+        - diuretic
+        - sedative
+        - antispasmodic
     uses:
       - urinary problems
       - indigestion

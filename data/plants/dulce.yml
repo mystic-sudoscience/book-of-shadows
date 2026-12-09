@@ -1,4 +1,5 @@
 dulce:
+  botanical name: Palmaria palmata
   planet: moon
   element: water
   zodiac sign: pisces, cancer
@@ -15,10 +16,12 @@ dulce:
   notes:
     - also known as dulse.
   medicinal:
-    key actions:
-      - emollient
-      - nutritive
-      - skin support
+    herbal actions:
+      western:
+        - emollient
+        - nutritive
+    uses:
+      - skin conditions
   citation:
     - cunningham-herbs
     - riteofritual-apothecary

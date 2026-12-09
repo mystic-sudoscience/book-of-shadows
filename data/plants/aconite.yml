@@ -1,4 +1,5 @@
 aconite:
+  botanical name: Aconitum napellus
   parts used: leaves, flowers
   planet: saturn
   element: water
@@ -48,21 +49,28 @@ aconite:
   holidays:
     - samhain
   medicinal:
+    restriction: practitioner only
     parts used: root
     key constituents:
       - terpenoid alkaloids
       - aconitine
-    key actions:
-      - analgesic
-      - sedative
+    herbal actions:
+      western:
+        - analgesic
+        - sedative
     uses:
       - bruises
       - neuralgia
       - asthma
       - heart failure
+    safety:
+      - all parts are toxic, especially the root and seeds
+      - use only under professional supervision
+      - wear gloves when handling
   citation:
     - morgana-green-witch
     - chevallier-herbal-medicine
     - kynes-correspondences
     - csu-poisonous-plants
     - pubchem
+    - cunningham-herbs

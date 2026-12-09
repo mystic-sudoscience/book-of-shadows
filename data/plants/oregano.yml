@@ -1,4 +1,5 @@
 oregano:
+  botanical name: Origanum vulgare
   parts used: leaves
   planet: venus, mercury
   element: air
@@ -19,10 +20,47 @@ oregano:
     notes:
       - avoid large amounts if pregnant
   medicinal:
-    key actions:
-      - antifungal
-      - antimicrobial
-      - expectorant
+    herbal actions:
+      western:
+        - anti-inflammatory
+        - antimicrobial
+        - antioxidant
+        - antispasmodic
+        - astringent
+        - carminative
+        - depurative
+        - nervine
+        - vermifuge
+        - vulnerary
+    energetics:
+      western:
+        temperature:
+          - warm
+        moisture:
+          - dry
+        taste:
+          - astringent
+          - bitter
+          - pungent
+    preparations:
+      - infusion
+      - tincture
+      - essential oil
+      - oil
+      - capsules
+    dosage:
+      - tincture 1:5 in 45%, 2-3 ml in a little water up to twice a day
+      - infusion, 1 teaspoon dried herb per cup steeped 10-15 minutes, drunk hot up to 3 times a day
+      - oregano oil capsules, about 600 mg a day for at most 2 weeks, following the product's directions
+    safety:
+      - safe in food amounts in pregnancy and breastfeeding; avoid concentrated forms in pregnancy
+      - never take the essential oil internally on its own; use prepared capsules or a professional's guidance
+    interactions:
+      - may reduce absorption of copper, iron and zinc; take it 2 hours apart from supplements
+      - may add to blood thinners and diabetes medication
+    contraindications:
+      - allergy to the mint family
   citation:
     - riteofritual-apothecary
     - aspca-plants
+    - herbalreality-herbs

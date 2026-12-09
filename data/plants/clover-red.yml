@@ -1,4 +1,5 @@
 clover, red:
+  botanical name: Trifolium pratense
   planet: mercury
   element: air
   zodiac sign: cancer
@@ -33,11 +34,42 @@ clover, red:
     notes:
       - clover infected with black-patch fungus causes heavy drooling in horses
   medicinal:
-    key actions:
-      - lymphatic support
-      - estrogenic
+    herbal actions:
+      western:
+        - antirheumatic
+        - depurative
+      ayurvedic:
+        - cleanses the blood
+        - skin disease curing
+        - tissue scrubbing
+    energetics:
+      western:
+        temperature:
+          - cool
+        moisture:
+          - moist
+        tone:
+          - neutralising
+        taste:
+          - astringent
+          - salty
+          - sweet
+    preparations:
+      - tincture
+      - infusion
+      - lotion
+      - gargle
+      - douche
+      - eyewash
+    dosage:
+      - tincture 1:5 in 40%, 2-4 ml 3 times a day
+      - infusion, 1-3 teaspoons dried flowers per cup
+      - crushed fresh flowers on bites and stings; infusion as a skin lotion, gargle or douche
+    interactions:
+      - use with caution with anticoagulants, salicylates and warfarin
   citation:
     - riteofritual-apothecary
     - johnson-mystical-stitches
     - kynes-correspondences
     - csu-poisonous-plants
+    - herbalreality-herbs

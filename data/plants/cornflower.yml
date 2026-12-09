@@ -1,4 +1,5 @@
 cornflower:
+  botanical name: Centaurea cyanus
   parts used: flowers
   planet: venus, sun
   element: water, air, fire
@@ -23,10 +24,12 @@ cornflower:
     dogs: false
     cats: false
   medicinal:
-    key actions:
-      - eye support
-      - anti-inflammatory
-      - nervine
+    herbal actions:
+      western:
+        - anti-inflammatory
+        - nervine
+    uses:
+      - eye health
   citation:
     - cunningham-herbs
     - riteofritual-apothecary

@@ -1,4 +1,5 @@
 jasmine:
+  botanical name: Jasminum grandiflorum, Jasminum officinale, Chrysojasminum odoratissimum
   type: herb & garden
   parts used: flowers, leaves
   planet: moon
@@ -87,6 +88,7 @@ jasmine:
     notes:
       - do not take essential oil internally
   medicinal:
+    botanical name: Jasminum grandiflorum
     parts used: flowers, essential oil
     key constituents:
       - volatile oil
@@ -94,10 +96,78 @@ jasmine:
       - benzyl acetate
       - linalool
       - linalyl acetate
-    key actions:
-      - sedative
-      - antidepressant
-      - relaxant
+    herbal actions:
+      western:
+        - anti-inflammatory
+        - antidepressant
+        - antimicrobial
+        - antispasmodic
+        - aphrodisiac
+        - astringent
+        - emmenagogue
+        - expectorant
+        - hepatic
+        - nervine
+        - relaxant
+        - stimulant
+        - thymoleptic
+        - uterine tonic
+      ayurvedic:
+        - aphrodisiac
+        - binding
+        - cleanses the blood
+      chinese:
+        - aromatically transform damp
+        - astringents to stabilise and bind
+        - drain dampness
+        - tonify the blood
+        - tonify the qi
+        - warm and transform phlegm-cold
+    energetics:
+      western:
+        temperature:
+          - cool
+        moisture:
+          - dry
+        tone:
+          - relaxing
+          - toning
+        taste:
+          - aromatic
+          - bitter
+      ayurvedic:
+        potency:
+          - cooling
+        taste:
+          - astringent
+          - bitter
+          - pungent
+        quality:
+          - dry
+          - light
+        dosha:
+          - pitta decreasing
+          - vata decreasing
+        tissue:
+          - blood
+          - nervous
+          - reproductive
+        channel:
+          - female reproductive
+          - mental
+          - nervous
+          - reproductive
+      chinese:
+        temperature:
+          - warm
+        taste:
+          - astringent
+          - bitter
+        channel:
+          - large intestine
+          - liver
+          - lung
+          - small intestine
     uses:
       - nervous tension
       - stress
@@ -107,8 +177,28 @@ jasmine:
     preparations:
       - infusion
       - essential oil
+      - oil
+      - cream
+      - poultice
+      - tincture
+      - inhalation
+    dosage:
+      - infusion, 5-30 g dried flowers in 300 ml water, covered, for 10 minutes
+      - tincture 1:3 in 35%, 1-3 ml a day
+      - diffuser, 1-5 drops in 50 ml water; massage oil, 3%; liniment, up to 4%, 2-3 times a day
+    safety:
+      - the essential oil is non-toxic but can sensitise the skin; keep it under 0.7% on the skin
+      - often adulterated; do not take the absolute internally
+    interactions:
+      - none known
+    contraindications:
+      - breastfeeding, as it can reduce milk supply, even when inhaled or used on the skin
+      - pregnancy
   citation:
     - morgana-green-witch
     - kynes-correspondences
     - chevallier-herbal-medicine
     - aspca-plants
+    - cunningham-herbs
+    - herbalreality-herbs
+    - gbif-backbone

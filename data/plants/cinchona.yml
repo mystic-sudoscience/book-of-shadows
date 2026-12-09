@@ -1,4 +1,5 @@
 cinchona:
+  botanical name: Cinchona calisaya, Cinchona pubescens
   properties:
     - luck
     - protection
@@ -12,6 +13,7 @@ cinchona:
       - contains quinine, which is toxic in large amounts
       - contains quinine and quinidine, which can interact with medicines
   medicinal:
+    restriction: practitioner only
     parts used: bark
     key constituents:
       - alkaloids
@@ -22,15 +24,14 @@ cinchona:
       - quinovin
       - tannins
       - quinic acid
-    key actions:
-      - bitter
-      - reduces fever
-      - antimalarial
-      - tonic
-      - stimulates appetite
-      - antispasmodic
-      - astringent
-      - antibacterial
+    herbal actions:
+      western:
+        - bitter
+        - febrifuge
+        - stomachic
+        - antispasmodic
+        - astringent
+        - antibacterial
     uses:
       - malaria
       - fevers
@@ -43,7 +44,15 @@ cinchona:
       - powder
       - decoction
       - tincture
+    safety:
+      - use only under professional supervision
+      - too much can cause cinchonism
+    interactions:
+      - quinine and quinidine can interact with medicines
+    contraindications:
+      - pregnancy
   citation:
     - cunningham-herbs
     - chevallier-herbal-medicine
     - pubchem
+    - gbif-backbone

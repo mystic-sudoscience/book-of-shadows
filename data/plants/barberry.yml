@@ -1,4 +1,5 @@
 barberry:
+  botanical name: Berberis vulgaris
   parts used: root bark
   planet: mars, jupiter
   element: fire
@@ -13,10 +14,47 @@ barberry:
     - psychic protection
     - purification
   medicinal:
-    key actions:
-      - bitter
-      - antimicrobial
-      - liver support
-      - increases bile flow
+    herbal actions:
+      western:
+        - anthelmintic
+        - anti-inflammatory
+        - antiallergic
+        - antimicrobial
+        - antioxidant
+        - antipyretic
+        - antirheumatic
+        - bitter
+        - cholagogue and choleretic
+        - depurative
+        - hepatic
+        - hepatoprotective
+        - immunomodulant
+        - laxative
+        - stomachic
+        - vermifuge
+    energetics:
+      western:
+        temperature:
+          - cool
+        tone:
+          - toning
+        taste:
+          - bitter
+    preparations:
+      - tincture
+      - infusion
+      - decoction
+      - capsules
+    dosage:
+      - tincture 1:5 in 60%, 1-2 ml in a little water up to 3 times a day
+      - decoction, 1 teaspoon dried root per cup of cold water brought to the boil and simmered 15-20 minutes, 3 times a day
+    safety:
+      - unsafe in pregnancy and breastfeeding
+      - not for children under 12
+    interactions:
+      - none known
+    contraindications:
+      - none known
   citation:
     - riteofritual-apothecary
+    - herbalreality-herbs

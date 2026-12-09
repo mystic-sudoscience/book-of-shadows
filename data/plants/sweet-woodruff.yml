@@ -1,4 +1,5 @@
 sweet woodruff:
+  botanical name: Galium odoratum
   type: herb & garden
   parts used: stems, leaves, flowers
   planet: mars
@@ -44,6 +45,7 @@ sweet woodruff:
     - beltane
     - walpurgis
   medicinal:
+    restriction: with caution
     parts used: aerial parts
     key constituents:
       - iridoids
@@ -51,16 +53,23 @@ sweet woodruff:
       - tannins
       - anthraquinones
       - flavonoids
-    key actions:
-      - tonic
-      - diuretic
-      - anti-inflammatory
-      - antispasmodic
+    herbal actions:
+      western:
+        - diuretic
+        - anti-inflammatory
+        - antispasmodic
     uses:
       - varicose veins
       - phlebitis
       - insomnia
+    safety:
+      - safe in small amounts; large doses can cause internal bleeding
+    interactions:
+      - medication for circulatory problems
+    contraindications:
+      - pregnancy
   citation:
     - morgana-green-witch
     - kynes-correspondences
     - chevallier-herbal-medicine
+    - cunningham-herbs

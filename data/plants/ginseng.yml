@@ -1,4 +1,5 @@
 ginseng:
+  botanical name: Panax ginseng
   type: misc
   planet: sun
   element: fire
@@ -65,9 +66,38 @@ ginseng:
       - acetylenic compounds
       - panaxans
       - sesquiterpenes
-    key actions:
-      - adaptogen
-      - tonic
+    herbal actions:
+      western:
+        - adaptogen
+        - aphrodisiac
+        - immunomodulant
+        - thymoleptic
+      chinese:
+        - nourish the heart and calm the spirit
+        - tonify the blood
+        - tonify the qi
+        - tonify the yang
+        - treat cough and stop wheezing
+    energetics:
+      western:
+        temperature:
+          - warm
+        moisture:
+          - moist
+        tone:
+          - neutralising
+        taste:
+          - sour
+          - sweet
+      chinese:
+        temperature:
+          - warm
+        taste:
+          - bitter
+          - sweet
+        channel:
+          - lung
+          - spleen
     uses:
       - stress
       - fatigue
@@ -82,9 +112,14 @@ ginseng:
       - capsules
       - food
       - tablets
+    dosage:
+      - 1-3 g a day for up to 14 days, or 0.5-0.8 g a day long term
+    safety:
+      - safe; reports of overstimulation were tied to overdose and mixing with caffeine
   holidays:
     - lughnasadh
   citation:
     - cunningham-herbs
     - kynes-correspondences
     - chevallier-herbal-medicine
+    - herbalreality-herbs

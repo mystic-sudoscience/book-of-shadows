@@ -1,4 +1,5 @@
 pepper:
+  botanical name: Piper nigrum
   planet: mars
   element: fire
   zodiac sign: aries, scorpio, capricorn
@@ -54,22 +55,59 @@ pepper:
       - piperine
       - proteins
       - minerals
-    key actions:
-      - stimulant
-      - antiseptic
-      - antibacterial
-      - reduces fever
-      - warming
-      - anti-inflammatory
-      - supports circulation
-      - respiratory support
-      - analgesic
-      - increases sweating
-      - expectorant
-      - carminative
-      - antispasmodic
-      - antioxidant
-      - antimicrobial
+    herbal actions:
+      western:
+        - analgesic
+        - anthelmintic
+        - antimicrobial
+        - carminative
+        - circulatory stimulant
+        - diaphoretic
+        - expectorant
+        - febrifuge
+        - stimulant
+      ayurvedic:
+        - clear the head
+        - destroying worms
+        - enkindle digestion
+        - eyesight improver
+        - moves vitality downwards
+        - rejuvenating
+        - stop coughing
+        - stops digestive spasms
+        - urine increasing
+      chinese:
+        - warm the interior and expel cold
+    energetics:
+      western:
+        temperature:
+          - hot
+        moisture:
+          - dry
+        taste:
+          - bitter
+          - pungent
+      ayurvedic:
+        potency:
+          - heating
+        taste:
+          - sweet
+        quality:
+          - dry
+          - light
+        dosha:
+          - kapha decreasing
+          - pitta increasing
+          - vata decreasing
+        tissue:
+          - blood
+          - muscle
+          - nervous
+          - plasma
+          - reproductive
+        channel:
+          - air
+          - food
     uses:
       - nausea
       - abdominal pain
@@ -82,8 +120,27 @@ pepper:
       - toothache
     preparations:
       - essential oil
+      - powder
+      - decoction
+      - tincture
+      - poultice
+    dosage:
+      - tincture 1:5 in 70%, 1-2 ml a day
+      - dried, 1-3 g a day
+      - taken with ghee or honey for congestion in the airways
+    safety:
+      - safe as a food; no more than 5 g a day over long periods, as it is heating
+      - piperine raises blood levels of some drugs and may slow how the liver breaks them down at high doses
+      - safe as a culinary spice in pregnancy, but avoid high doses
+    interactions:
+      - use with caution with sedatives, benzodiazepines and barbiturates
+      - increases absorption and effect of some medicines, including the painkillers diclofenac and pentazocine
+    contraindications:
+      - excess stomach acid or dryness, as it can irritate mucous membranes
+      - aggravates vata in excess
   citation:
     - cunningham-herbs
     - kynes-correspondences
     - chevallier-herbal-medicine
     - riteofritual-apothecary
+    - herbalreality-herbs

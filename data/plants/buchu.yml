@@ -1,4 +1,5 @@
 buchu:
+  botanical name: Agathosma betulina
   planet: moon
   element: water
   properties:
@@ -21,11 +22,11 @@ buchu:
       - diosmin
       - rutin
       - mucilage
-    key actions:
-      - urinary antiseptic
-      - diuretic
-      - stimulant
-      - uterine stimulant
+    herbal actions:
+      western:
+        - antiseptic
+        - diuretic
+        - stimulant
     uses:
       - cystitis
       - urethritis

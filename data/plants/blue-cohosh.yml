@@ -1,4 +1,5 @@
 blue cohosh:
+  botanical name: Caulophyllum thalictroides
   parts used: root
   planet: jupiter, mars
   element: fire
@@ -16,9 +17,49 @@ blue cohosh:
     notes:
       - avoid if pregnant unless advised by a practitioner
   medicinal:
-    key actions:
-      - uterine stimulant
-      - anti-inflammatory
-      - analgesic
+    herbal actions:
+      western:
+        - anti-inflammatory
+        - antirheumatic
+        - antispasmodic
+        - bitter
+        - diuretic
+        - emmenagogue
+        - febrifuge
+        - relaxant
+        - stimulant
+        - uterine tonic
+    energetics:
+      western:
+        temperature:
+          - cool
+        tone:
+          - neutralising
+        taste:
+          - bitter
+      chinese:
+        temperature:
+          - warm
+        taste:
+          - acrid
+          - sweet
+    preparations:
+      - decoction
+      - tincture
+    dosage:
+      - start low and increase slowly; high doses can cause headache, nausea and vomiting
+      - tincture 1:5 in 70%, 2-3 ml a day
+      - decoction, 3-10 g dried root per litre simmered 15-20 minutes, drunk hot over the day
+    safety:
+      - use for conception and pregnancy only under a qualified medical herbalist, and never in the first seven months of pregnancy
+      - use during labour has been linked in case reports to stroke, heart failure and organ damage in newborns
+      - safety in breastfeeding is unknown
+      - the berries are poisonous, and the plant can irritate the skin
+    interactions:
+      - may raise blood sugar and blood pressure, working against diabetes and blood pressure medication
+      - may increase the effects of nicotine
+    contraindications:
+      - none known
   citation:
     - riteofritual-apothecary
+    - herbalreality-herbs

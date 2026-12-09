@@ -1,4 +1,5 @@
 damiana:
+  botanical name: Turnera diffusa
   planet: mars, venus, pluto
   element: fire
   zodiac sign: libra, scorpio
@@ -25,16 +26,20 @@ damiana:
       - hydroquinones
       - arbutin
       - tannins
-    key actions:
-      - tonic
-      - nervine
-      - aphrodisiac
-      - stimulant
-      - antidepressant
-      - laxative
-      - diuretic
-      - headache relief
-      - sedative
+    herbal actions:
+      western:
+        - adaptogen
+        - antidepressant
+        - aphrodisiac
+        - astringent
+        - diuretic
+        - laxative
+        - nervine
+        - relaxant
+        - stimulant
+        - thymoleptic
+        - trophorestorative
+        - uterine tonic
     uses:
       - depression
       - nervous exhaustion
@@ -51,7 +56,18 @@ damiana:
       - tincture
       - tablets
       - infusion
+      - capsules
+    dosage:
+      - tincture 1:5 in 60%, 2-4 ml in a little water twice a day
+      - infusion, 1-4 g dried herb per cup steeped 10-15 minutes, drunk hot up to 3 times a day
+    safety:
+      - not for use in pregnancy, as it was traditionally used to cause abortion, or when breastfeeding
+    interactions:
+      - none known
+    contraindications:
+      - none known
   citation:
     - cunningham-herbs
     - chevallier-herbal-medicine
     - riteofritual-apothecary
+    - herbalreality-herbs

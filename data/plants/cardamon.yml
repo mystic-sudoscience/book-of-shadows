@@ -1,4 +1,5 @@
 cardamon:
+  botanical name: Elettaria cardamomum
   planet: venus
   element: water
   properties:
@@ -27,11 +28,65 @@ cardamon:
       - flavonoids
       - saponins
       - sterols
-    key actions:
-      - digestive support
-      - liver support
-      - stimulant
-      - antispasmodic
+    herbal actions:
+      western:
+        - anti-inflammatory
+        - antimicrobial
+        - antioxidant
+        - carminative
+        - diaphoretic
+        - diuretic
+        - expectorant
+        - galactagogue
+        - stimulant
+        - stomachic
+      ayurvedic:
+        - aphrodisiac
+        - clear the head
+        - help breathing
+        - moves vitality downwards
+        - stops nausea
+      chinese:
+        - aromatically transform damp
+        - regulate the qi
+    energetics:
+      western:
+        temperature:
+          - warm
+        moisture:
+          - dry
+        tone:
+          - relaxing
+        taste:
+          - pungent
+      ayurvedic:
+        potency:
+          - cooling
+        taste:
+          - sweet
+        quality:
+          - dry
+          - light
+        dosha:
+          - kapha decreasing
+          - pitta decreasing
+          - pitta increasing
+          - vata decreasing
+        tissue:
+          - blood
+          - nervous
+          - plasma
+        channel:
+          - nervous
+      chinese:
+        temperature:
+          - aromatic
+          - warm
+        taste:
+          - acrid
+        channel:
+          - spleen
+          - stomach
     uses:
       - indigestion
       - gas
@@ -48,7 +103,19 @@ cardamon:
       - infusion
       - tincture
       - essential oil
+      - food
+      - decoction
+    dosage:
+      - in food, or 250 mg-6 g ground seed simmered up to 15 minutes and drunk through the day
+      - tincture 1:3 in 45%, 1-10 ml a day
+    safety:
+      - safe in food amounts in pregnancy, but avoid large medicinal doses
+    interactions:
+      - none known
+    contraindications:
+      - aggravated pitta, ulcers or signs of excess heat or inflammation
   citation:
     - cunningham-herbs
     - kynes-correspondences
     - chevallier-herbal-medicine
+    - herbalreality-herbs

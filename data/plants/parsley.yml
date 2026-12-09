@@ -1,4 +1,5 @@
 parsley:
+  botanical name: Petroselinum crispum
   parts used: leaves
   planet: mercury
   element: air, earth
@@ -40,16 +41,24 @@ parsley:
       - vitamin c
       - vitamin e
       - iron
-    key actions:
-      - diuretic
-      - anti-inflammatory
-      - antioxidant
-      - carminative
-      - promotes menstruation
-      - antigalactagogue
-      - nutritive
-      - lowers blood pressure
-      - digestive support
+    herbal actions:
+      western:
+        - antimicrobial
+        - carminative
+        - diuretic
+        - emmenagogue
+        - expectorant
+        - laxative
+    energetics:
+      western:
+        temperature:
+          - cool
+        tone:
+          - neutralising
+        taste:
+          - bitter
+          - pungent
+          - salty
     uses:
       - nutritional supplement
       - gout
@@ -59,6 +68,17 @@ parsley:
       - cystitis
       - delayed periods
       - period pain
+    preparations:
+      - tincture
+      - lotion
+      - poultice
+    dosage:
+      - tincture 1:5 in 40%, 1-2 ml 3 times a day
+      - infusion, 1-2 teaspoons dried herb per cup
+      - poultice or compress for bruises, sprains, bites and stings, or a lotion for the skin
+    interactions:
+      - use with caution with diuretics, lithium and warfarin
+      - may raise blood levels of some drugs by slowing liver enzymes
   citation:
     - morgana-green-witch
     - cunningham-herbs
@@ -66,3 +86,4 @@ parsley:
     - riteofritual-apothecary
     - pubchem
     - aspca-plants
+    - herbalreality-herbs

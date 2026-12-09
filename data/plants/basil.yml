@@ -1,4 +1,5 @@
 basil:
+  botanical name: Ocimum basilicum
   type: herb & garden
   parts used: leaves
   planet: mars, venus
@@ -103,15 +104,28 @@ basil:
       - methylchavicol
       - methyl cinnamate
       - cineole
-    key actions:
-      - carminative
-      - antispasmodic
-      - sedative
-      - antibacterial
-      - expels worms
-      - headache relief
-      - relieves anxiety
-      - antifungal
+    herbal actions:
+      western:
+        - anti-inflammatory
+        - antimicrobial
+        - antioxidant
+        - antispasmodic
+        - carminative
+        - diuretic
+        - nervine
+        - stomachic
+        - vermifuge
+    energetics:
+      western:
+        temperature:
+          - warm
+        moisture:
+          - moist
+        tone:
+          - relaxing
+        taste:
+          - pungent
+          - sweet
     uses:
       - gas
       - cramps
@@ -131,6 +145,17 @@ basil:
       - stings
     preparations:
       - juice
+      - tincture
+      - infusion
+    dosage:
+      - tincture 1:3 in 45%, 4 ml in a little water up to twice a day
+      - infusion, 3 g dried herb per cup steeped 10-15 minutes, drunk hot twice a day
+    safety:
+      - avoid medicinal doses in pregnancy; considered safe when breastfeeding
+    interactions:
+      - none known
+    contraindications:
+      - none known
   citation:
     - morgana-green-witch
     - cunningham-herbs
@@ -138,3 +163,4 @@ basil:
     - chevallier-herbal-medicine
     - riteofritual-apothecary
     - aspca-plants
+    - herbalreality-herbs

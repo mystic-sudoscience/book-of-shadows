@@ -1,4 +1,5 @@
 lovage:
+  botanical name: Levisticum officinale
   parts used: all parts
   planet: sun
   element: fire
@@ -46,11 +47,20 @@ lovage:
       - sterols
       - resins
       - gums
-    key actions:
-      - warming
-      - diuretic
-      - antimicrobial
-      - promotes menstruation
+    herbal actions:
+      western:
+        - anti-inflammatory
+        - antimicrobial
+        - antioxidant
+        - antirheumatic
+        - antispasmodic
+        - carminative
+        - diaphoretic
+        - diuretic
+        - emmenagogue
+        - expectorant
+        - relaxant
+        - uterine tonic
     uses:
       - indigestion
       - poor appetite
@@ -61,6 +71,27 @@ lovage:
       - period pain
       - poor circulation
       - heavy menstrual bleeding
+    preparations:
+      - infusion
+      - tincture
+      - food
+      - extract
+      - decoction
+    dosage:
+      - tincture 1:3 in 45%, 1-3 ml 3 times a day
+      - fluid extract 1:1 in 45%, 0.5-2 ml up to 3 times a day
+      - infusion or decoction, 2-3 g in 150 ml water 2-3 times a day, up to 4-9 g dried root a day
+    safety:
+      - safe as a culinary herb
+      - the raw plant and essential oil can irritate the skin and make it sensitive to sunlight
+      - avoid in pregnancy, especially early; when breastfeeding use only under a practitioner
+    interactions:
+      - none known; may in theory add to diuretics and anticoagulants such as warfarin
+      - stop before surgery
+    contraindications:
+      - kidney failure or kidney or urinary inflammation
+      - sun exposure while taking it or using it on the skin
+      - skin prone to contact dermatitis
   citation:
     - morgana-green-witch
     - cunningham-herbs
@@ -68,3 +99,4 @@ lovage:
     - chevallier-herbal-medicine
     - pubchem
     - aspca-plants
+    - herbalreality-herbs

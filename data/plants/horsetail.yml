@@ -1,4 +1,5 @@
 horsetail:
+  botanical name: Equisetum arvense, Equisetum telmateia, Equisetum spp.
   parts used: leaves, stalk
   planet: saturn
   element: earth
@@ -20,6 +21,7 @@ horsetail:
       - take long term only with a b vitamin supplement
       - all species should be considered toxic to animals, especially when dried in hay
   medicinal:
+    botanical name: Equisetum arvense
     parts used: aerial parts
     key constituents:
       - silicic acid
@@ -29,11 +31,30 @@ horsetail:
       - alkaloids
       - nicotine
       - sterols
-    key actions:
-      - astringent
-      - diuretic
-      - stops bleeding
-      - tissue repair
+    herbal actions:
+      western:
+        - alterative
+        - anti-inflammatory
+        - antimicrobial
+        - astringent
+        - diuretic
+        - nutritive
+        - trophorestorative
+        - uterine tonic
+        - vulnerary
+    energetics:
+      western:
+        temperature:
+          - cool
+        moisture:
+          - dry
+        tone:
+          - toning
+        taste:
+          - astringent
+          - bitter
+          - salty
+          - sweet
     uses:
       - cuts and scrapes
       - nosebleeds
@@ -50,8 +71,26 @@ horsetail:
       - eczema
     preparations:
       - decoction
+      - tincture
+      - extract
+      - infusion
+    dosage:
+      - tincture 1:5 in 25%, 2-4 ml in a little water up to 3 times a day
+      - fluid extract 1:1 in 25%, 1-4 ml up to 3 times a day
+      - infusion, 2 teaspoons dried herb per cup steeped 15-20 minutes, 3 times a day
+    safety:
+      - avoid in pregnancy and breastfeeding unless guided by a medical herbalist
+      - limit use to about 4 weeks, as it can deplete nutrients
+    interactions:
+      - can lower vitamin b1; avoid alcohol during a course
+    contraindications:
+      - sensitivity to horsetail
+      - swelling from heart problems, without monitoring
+      - constipation
+      - liver or kidney disease
   citation:
     - morgana-green-witch
     - cunningham-herbs
     - chevallier-herbal-medicine
     - csu-poisonous-plants
+    - herbalreality-herbs

@@ -1,4 +1,5 @@
 balm of gilead:
+  botanical name: Commiphora gileadensis, Abies balsamea, Populus balsamifera, Populus × jackii
   planet: venus
   element: water
   properties:
@@ -11,18 +12,20 @@ balm of gilead:
       - avoid if nursing
       - do not take if allergic to aspirin
   medicinal:
+    botanical name: Populus balsamifera, Populus × jackii
     parts used: buds, stem bark
     key constituents:
       - flavonoids
       - phenolic glycosides
       - salicin
       - fatty acids
-    key actions:
-      - expectorant
-      - antiseptic
-      - analgesic
-      - anti-inflammatory
-      - antifungal
+    herbal actions:
+      western:
+        - expectorant
+        - antiseptic
+        - analgesic
+        - anti-inflammatory
+        - antifungal
     uses:
       - sore throats
       - dry coughs
@@ -41,3 +44,4 @@ balm of gilead:
   citation:
     - cunningham-herbs
     - chevallier-herbal-medicine
+    - gbif-backbone

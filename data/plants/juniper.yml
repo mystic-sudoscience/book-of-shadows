@@ -1,4 +1,5 @@
 juniper:
+  botanical name: Juniperus communis
   type: tree
   parts used: leaves, wood, berries
   planet: sun, jupiter
@@ -89,6 +90,7 @@ juniper:
     - walpurgis
     - yule
   medicinal:
+    restriction: with caution
     parts used: fruit, essential oil
     key constituents:
       - volatile oil
@@ -101,16 +103,71 @@ juniper:
       - sugars
       - resin
       - vitamin c
-    key actions:
-      - tonic
-      - diuretic
-      - urinary antiseptic
-      - warming
-      - promotes menstruation
-      - anti-inflammatory
-      - antioxidant
-      - lowers blood sugar
-      - antibacterial
+    herbal actions:
+      western:
+        - alterative
+        - antimicrobial
+        - antirheumatic
+        - circulatory stimulant
+        - depurative
+        - diuretic
+        - stimulant
+        - stomachic
+        - uterine tonic
+        - vasodilator
+      ayurvedic:
+        - cleanses the blood
+        - enkindle digestion
+        - poison destroying
+        - stop allergies
+        - toxin digester
+        - urine increasing
+      chinese:
+        - aromatically transform damp
+        - dispel wind-damp
+        - drain dampness
+        - tonify the yang
+        - warm and transform phlegm-cold
+        - warm the interior and expel cold
+    energetics:
+      western:
+        temperature:
+          - hot
+        moisture:
+          - dry
+        tone:
+          - toning
+        taste:
+          - aromatic
+          - astringent
+          - bitter
+      ayurvedic:
+        potency:
+          - heating
+        taste:
+          - astringent
+        quality:
+          - dry
+          - light
+        dosha:
+          - pitta increasing
+        tissue:
+          - blood
+          - nervous
+        channel:
+          - mental
+          - nervous
+      chinese:
+        temperature:
+          - warm
+        taste:
+          - astringent
+          - bitter
+        channel:
+          - bladder
+          - liver
+          - spleen
+          - stomach
     uses:
       - cystitis
       - urinary tract infections
@@ -121,6 +178,25 @@ juniper:
       - rheumatism
     preparations:
       - essential oil
+      - oil
+      - inhalation
+      - tincture
+      - infusion
+    dosage:
+      - tincture 1:5 in 45%, 1-2 ml 3 times a day
+      - fluid extract 1:1 in 25%, 2-4 ml a day
+      - infusion, up to 1 teaspoon crushed berries per cup, covered for 30 minutes, 3 times a day
+      - liniment, 5%; massage oil, 3-5%; diffuser, 2-3 drops in water
+    safety:
+      - do not take internally for more than 6 weeks at a time
+      - oxidised essential oil can sensitise the skin
+    interactions:
+      - may add to diabetes medication
+      - may raise lithium levels
+    contraindications:
+      - pregnancy and breastfeeding, in any form
+      - heavy menstrual bleeding
+      - kidney inflammation or infection, for internal use
   citation:
     - morgana-green-witch
     - cunningham-herbs
@@ -128,3 +204,4 @@ juniper:
     - chevallier-herbal-medicine
     - riteofritual-apothecary
     - johnson-mystical-stitches
+    - herbalreality-herbs

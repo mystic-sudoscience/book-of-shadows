@@ -1,4 +1,5 @@
 mace:
+  botanical name: Myristica fragrans
   planet: mercury
   element: air
   properties:
@@ -14,9 +15,10 @@ mace:
     parts used: aril
     key constituents:
       - volatile oil similar to nutmeg but higher in myristicin
-    key actions:
-      - stimulant
-      - carminative
+    herbal actions:
+      western:
+        - stimulant
+        - carminative
     uses:
       - gas
       - bloating

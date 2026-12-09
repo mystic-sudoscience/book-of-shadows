@@ -1,4 +1,5 @@
 lemon balm:
+  botanical name: Melissa officinalis
   type: herb & garden
   parts used: flowers, leaves
   planet: moon, venus, jupiter
@@ -66,16 +67,36 @@ lemon balm:
       - triterpenes
       - polyphenols
       - tannins
-    key actions:
-      - relaxant
-      - antispasmodic
-      - increases sweating
-      - carminative
-      - antiviral
-      - nervine
-      - digestive support
-      - anti-inflammatory
-      - sedative
+    herbal actions:
+      western:
+        - adaptogen
+        - alterative
+        - antimicrobial
+        - antioxidant
+        - astringent
+        - bitter
+        - bronchodilator
+        - carminative
+        - diuretic
+        - emmenagogue
+        - galactagogue
+        - nervine
+        - relaxant
+        - sedative
+        - stomachic
+        - trophorestorative
+        - uterine tonic
+        - vasodilator
+    energetics:
+      western:
+        temperature:
+          - cool
+        tone:
+          - relaxing
+        taste:
+          - astringent
+          - sour
+          - sweet
     uses:
       - anxiety
       - depression
@@ -101,9 +122,32 @@ lemon balm:
       - lotion
       - juice
       - ointment
+      - cream
+      - hydrosol
+      - extract
+      - decoction
+      - capsules
+    dosage:
+      - tincture 1:5 in 40%, 2-6 ml 3 times a day
+      - fluid extract 1:1 in 45%, 2-4 ml 3 times a day
+      - infusion, 3-6 g dried herb or a handful of fresh, covered, up to 4 times a day
+      - capsules, 300-500 mg dried herb 3 times a day
+      - cream, 3 times a day
+    safety:
+      - safe with low toxicity at therapeutic doses
+      - take care in pregnancy and breastfeeding, for lack of data
+      - safe for children at 3-6 mg per kg for up to 6 months
+    interactions:
+      - use with caution with thyroid hormone
+      - seek advice if taking sedatives or other nervous system depressants
+      - may in theory add to blood pressure medication
+    contraindications:
+      - underactive thyroid
   citation:
     - morgana-green-witch
     - kynes-correspondences
     - chevallier-herbal-medicine
     - riteofritual-apothecary
     - aspca-plants
+    - cunningham-herbs
+    - herbalreality-herbs

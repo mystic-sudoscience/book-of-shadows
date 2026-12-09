@@ -1,4 +1,5 @@
 wild geranium:
+  botanical name: Geranium maculatum
   type: herb & garden
   parts used: leaves, flowers
   planet: venus
@@ -20,9 +21,10 @@ wild geranium:
     parts used: root, aerial parts
     key constituents:
       - tannins
-    key actions:
-      - astringent
-      - stops bleeding
+    herbal actions:
+      western:
+        - astringent
+        - styptic
     uses:
       - irritable bowel syndrome
       - hemorrhoids
@@ -33,3 +35,4 @@ wild geranium:
     - morgana-green-witch
     - kynes-correspondences
     - chevallier-herbal-medicine
+    - gbif-backbone

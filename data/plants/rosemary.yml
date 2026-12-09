@@ -1,4 +1,5 @@
 rosemary:
+  botanical name: Salvia rosmarinus
   type: herb & garden
   parts used: leaves, branches
   planet: sun
@@ -106,16 +107,37 @@ rosemary:
       - diterpenes
       - carnosic acid
       - carnosol
-    key actions:
-      - tonic
-      - stimulant
-      - astringent
-      - nervine
-      - anti-inflammatory
-      - antioxidant
-      - digestive support
-      - cognitive support
-      - neuroprotective
+    herbal actions:
+      western:
+        - analgesic
+        - anti-inflammatory
+        - antihyperlipidaemic
+        - antimicrobial
+        - antioxidant
+        - antispasmodic
+        - bitter
+        - carminative
+        - circulatory stimulant
+        - diaphoretic
+        - emmenagogue
+        - hepatic
+        - hepatoprotective
+        - nervine
+        - rubefacient
+        - stimulant
+        - thymoleptic
+    energetics:
+      western:
+        temperature:
+          - warm
+        moisture:
+          - dry
+        tone:
+          - toning
+        taste:
+          - bitter
+          - pungent
+          - salty
     uses:
       - poor circulation
       - low blood pressure
@@ -135,6 +157,22 @@ rosemary:
       - tincture
       - infusion
       - essential oil
+      - powder
+      - decoction
+      - capsules
+      - tablets
+    dosage:
+      - tincture 1:2 in 45%, 3-6 ml a day
+      - infusion, 2-4 g 3 times a day
+      - capsules or tablets, 1.5-3 g powder a day
+    safety:
+      - safe in food amounts; avoid medicinal amounts in pregnancy
+      - rare allergy, including in people with salicylate allergy
+      - always dilute the essential oil in a carrier oil
+    interactions:
+      - none known
+    contraindications:
+      - none known
   citation:
     - morgana-green-witch
     - cunningham-herbs
@@ -143,3 +181,5 @@ rosemary:
     - riteofritual-apothecary
     - johnson-mystical-stitches
     - aspca-plants
+    - herbalreality-herbs
+    - gbif-backbone

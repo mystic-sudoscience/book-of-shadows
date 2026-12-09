@@ -1,4 +1,5 @@
 willow:
+  botanical name: Salix alba
   type: tree
   parts used: leaves, stems, branches, bark
   planet: moon, venus
@@ -87,12 +88,27 @@ willow:
       - salicin
       - flavonoids
       - polyphenols
-    key actions:
-      - anti-inflammatory
-      - analgesic
-      - reduces fever
-      - antirheumatic
-      - astringent
+    herbal actions:
+      western:
+        - analgesic
+        - anti-inflammatory
+        - antimicrobial
+        - antipyretic
+        - antirheumatic
+        - astringent
+        - febrifuge
+    energetics:
+      western:
+        temperature:
+          - cool
+        moisture:
+          - dry
+        tone:
+          - neutralising
+        taste:
+          - astringent
+          - bitter
+          - sour
     uses:
       - arthritis
       - joint pain
@@ -107,8 +123,21 @@ willow:
       - tincture
       - tablets
       - decoction
+      - capsules
+    dosage:
+      - tincture 1:5 in 25%, 2-8 ml 3 times a day
+      - decoction, 1-2 teaspoons dried bark per cup simmered up to 25 minutes, 3 times a day
+    safety:
+      - not for pregnancy or breastfeeding
+    interactions:
+      - may slightly add to anticoagulants; best avoided with them
+    contraindications:
+      - children, because of its likeness to aspirin and reye's syndrome
+      - aspirin allergy or salicylate sensitivity
   citation:
     - morgana-green-witch
     - kynes-correspondences
     - chevallier-herbal-medicine
     - riteofritual-apothecary
+    - cunningham-herbs
+    - herbalreality-herbs

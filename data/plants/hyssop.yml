@@ -1,4 +1,5 @@
 hyssop:
+  botanical name: Hyssopus officinalis
   planet: jupiter
   element: fire
   zodiac sign: cancer
@@ -28,15 +29,25 @@ hyssop:
       - flavonoids
       - tannins
       - resin
-    key actions:
-      - expectorant
-      - tonic
-      - sedative
-      - carminative
-      - antiseptic
-      - respiratory support
-      - cough suppressant
-      - immune support
+    herbal actions:
+      western:
+        - anti-inflammatory
+        - antimicrobial
+        - antioxidant
+        - carminative
+        - diaphoretic
+        - expectorant
+        - febrifuge
+        - sedative
+    energetics:
+      western:
+        temperature:
+          - warm
+        moisture:
+          - dry
+        taste:
+          - bitter
+          - pungent
     uses:
       - bronchitis
       - respiratory infections
@@ -46,7 +57,20 @@ hyssop:
       - gas
       - bloating
       - colic
+    preparations:
+      - infusion
+      - tincture
+    dosage:
+      - infusion, 2-4 g dried herb 3 times a day
+      - tincture 1:5, 2-4 ml 3 times a day
+    safety:
+      - the whole herb is much safer than the essential oil, which is neurotoxic and can cause fits and death
+      - the essential oil is legally restricted in some countries
+    contraindications:
+      - pregnancy and breastfeeding
+      - epilepsy
   citation:
     - cunningham-herbs
     - chevallier-herbal-medicine
     - riteofritual-apothecary
+    - herbalreality-herbs

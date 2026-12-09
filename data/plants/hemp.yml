@@ -1,4 +1,5 @@
 hemp:
+  botanical name: Cannabis sativa
   planet: saturn
   element: water
   properties:
@@ -27,13 +28,21 @@ hemp:
       - linoleic acid
       - alpha-linolenic acid
       - gamma-linolenic acid
-    key actions:
-      - analgesic
-      - sedative
-      - anti-inflammatory
-      - antiemetic
-      - antispasmodic
-      - lowers blood pressure
+    herbal actions:
+      western:
+        - analgesic
+        - anti-inflammatory
+        - sedative
+    energetics:
+      western:
+        temperature:
+          - warm
+        moisture:
+          - dry
+        tone:
+          - relaxing
+        taste:
+          - sweet
     uses:
       - pain
       - nausea
@@ -46,8 +55,15 @@ hemp:
       - insomnia
       - poor appetite
       - constipation
+    dosage:
+      - varies widely with the person, the condition and how it is taken
+    safety:
+      - can cause confusion, anxiety and paranoia
+      - regular use raises the risk of psychotic illness, especially with a personal or family history, early or heavy use, or strong strains
+      - illegal to grow or use in the uk unless prescribed by a specialist
   citation:
     - cunningham-herbs
     - chevallier-herbal-medicine
     - merck-vet-manual
     - pubchem
+    - herbalreality-herbs

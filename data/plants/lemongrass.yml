@@ -1,4 +1,5 @@
 lemongrass:
+  botanical name: Cymbopogon citratus
   planet: mercury
   element: air
   zodiac sign: gemini, virgo
@@ -22,16 +23,23 @@ lemongrass:
       - volatile oil
       - citral
       - citronellal
-    key actions:
-      - antispasmodic
-      - carminative
-      - reduces fever
-      - sedative
-      - antibacterial
-      - antifungal
-      - antimicrobial
-      - digestive support
-      - nervine
+    herbal actions:
+      western:
+        - analgesic
+        - carminative
+        - diaphoretic
+        - diuretic
+        - emmenagogue
+        - expectorant
+        - galactagogue
+      ayurvedic:
+        - enkindle digestion
+    energetics:
+      western:
+        temperature:
+          - cool
+        taste:
+          - sour
     uses:
       - digestive problems
       - cramps
@@ -44,7 +52,13 @@ lemongrass:
       - infusion
       - poultice
       - paste
+      - tincture
+    dosage:
+      - dried, 1-9 g a day, or tincture 1:5 in 45%, 5-15 ml a day
+    interactions:
+      - none known
   citation:
     - cunningham-herbs
     - chevallier-herbal-medicine
     - riteofritual-apothecary
+    - herbalreality-herbs

@@ -1,10 +1,12 @@
 sarsaparilla:
+  botanical name: Smilax aspera
   planet: jupiter
   element: fire
   properties:
     - love
     - money
   medicinal:
+    botanical name: Smilax spp.
     parts used: root
     key constituents:
       - steroidal saponins
@@ -14,12 +16,46 @@ sarsaparilla:
       - resin
       - sarsapic acid
       - minerals
-    key actions:
-      - anti-inflammatory
-      - detoxifying
-      - estrogenic
-      - antibacterial
-      - tonic
+    herbal actions:
+      western:
+        - alterative
+        - amphoteric
+        - analgesic
+        - anti-inflammatory
+        - antimicrobial
+        - antioxidant
+        - antipruritic
+        - antirheumatic
+        - antiseptic
+        - aphrodisiac
+        - astringent
+        - carminative
+        - cholagogue and choleretic
+        - diaphoretic
+        - digestive tonic
+        - diuretic
+        - expectorant
+        - hepatoprotective
+        - immunomodulant
+        - nutritive
+        - reproductive tonic
+    energetics:
+      western:
+        temperature:
+          - neutral
+          - warm
+        moisture:
+          - moist
+        tone:
+          - neutralising
+        taste:
+          - astringent
+          - bitter
+          - sour
+          - sweet
+      chinese:
+        channel:
+          - lung
     uses:
       - eczema
       - psoriasis
@@ -31,6 +67,33 @@ sarsaparilla:
       - menopausal symptoms
       - depression
       - virility
+    preparations:
+      - tincture
+      - infusion
+      - decoction
+      - capsules
+      - powder
+      - poultice
+      - wash
+      - douche
+      - extract
+    dosage:
+      - tincture 1:5, 1-5 ml 3 times a day
+      - decoction or infusion, 1-4 g dried root 3 times a day
+      - glycerite 1:5, 5-10 ml 2-3 times a day
+      - capsules, 500 mg 3 times a day
+      - poultice for external use
+    safety:
+      - large doses can irritate the gut and cause diarrhoea and vomiting
+    interactions:
+      - may raise absorption of some substances, such as digitalis and bismuth, and speed elimination of sleeping pills
+      - avoid with warfarin and cardiac glycosides such as digoxin
+      - may in theory raise lithium levels
+    contraindications:
+      - acid reflux, except under a medical herbalist
+      - kidney problems, with caution
+      - pregnancy; when breastfeeding use only under a practitioner
   citation:
     - cunningham-herbs
     - chevallier-herbal-medicine
+    - herbalreality-herbs

@@ -1,4 +1,5 @@
 myrtle:
+  botanical name: Myrtus communis
   planet: venus
   element: water
   properties:
@@ -53,11 +54,10 @@ myrtle:
       - alpha-pinene
       - cineole
       - myrtenol
-    key actions:
-      - astringent
-      - tonic
-      - antiseptic
-      - decongestant
+    herbal actions:
+      western:
+        - astringent
+        - antiseptic
     uses:
       - cuts and scrapes
       - skin ulcers

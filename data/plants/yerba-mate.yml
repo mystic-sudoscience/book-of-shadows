@@ -1,4 +1,5 @@
 yerba mate:
+  botanical name: Ilex paraguariensis
   properties:
     - fidelity
     - love
@@ -20,10 +21,33 @@ yerba mate:
       - theobromine
       - theophylline
       - tannins
-    key actions:
-      - stimulant
-      - analgesic
-      - diuretic
+    herbal actions:
+      western:
+        - analgesic
+        - anti-inflammatory
+        - antioxidant
+        - antirheumatic
+        - astringent
+        - bitter
+        - bronchodilator
+        - diuretic
+        - hepatic
+        - hepatoprotective
+        - laxative
+        - stimulant
+        - thymoleptic
+        - vasodilator
+    energetics:
+      western:
+        temperature:
+          - cool
+        moisture:
+          - dry
+        taste:
+          - astringent
+          - bitter
+          - salty
+          - sour
     uses:
       - fatigue
       - headaches
@@ -34,8 +58,29 @@ yerba mate:
       - type 2 diabetes
     preparations:
       - infusion
+      - tincture
+      - extract
+      - capsules
+    dosage:
+      - infusion, 2-4 g dried leaf 3 times a day
+      - tincture 1:5, up to 10 ml a day
+      - fluid extract 1:1, 2-4 ml 3 times a day
+      - capsules, 0.5-3 g a day
+    safety:
+      - safe in moderation, and up to 3 g a day for 12 weeks
+      - more than a litre a day of very hot mate is linked to oesophageal cancer
+      - too much caffeine causes sleeplessness, anxiety, tremor and palpitations; long use may deplete calcium and magnesium
+    interactions:
+      - avoid with other caffeine or ephedrine
+      - may weaken barbiturates, benzodiazepines, methotrexate and beta blockers
+    contraindications:
+      - pregnancy and breastfeeding, because of caffeine
+      - heart disorders or high blood pressure
+      - stomach or duodenal ulcers
+      - overactive thyroid
   citation:
     - cunningham-herbs
     - chevallier-herbal-medicine
     - merck-vet-manual
     - pubchem
+    - herbalreality-herbs

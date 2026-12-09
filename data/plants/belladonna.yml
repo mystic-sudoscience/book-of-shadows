@@ -1,4 +1,5 @@
 belladonna:
+  botanical name: Atropa belladonna
   type: misc
   parts used: flowers, leaves, fruit, root
   planet: saturn
@@ -33,6 +34,7 @@ belladonna:
       - contains tropane alkaloids, hyoscyamine and atropine, which are toxic
       - contains tropane alkaloids, hyoscyamine and atropine, which are toxic to horses, livestock and birds
   medicinal:
+    restriction: practitioner only
     parts used: leaves, root
     key constituents:
       - tropane alkaloids
@@ -42,11 +44,10 @@ belladonna:
       - coumarins
       - volatile bases
       - nicotine
-    key actions:
-      - antispasmodic
-      - narcotic
-      - reduces sweating
-      - sedative
+    herbal actions:
+      western:
+        - antispasmodic
+        - sedative
     uses:
       - colic
       - peptic ulcers
@@ -55,6 +56,9 @@ belladonna:
       - anesthetic in conventional medicine
     preparations:
       - tincture
+    safety:
+      - highly toxic and can be fatal at the wrong dose
+      - use only under professional supervision
   citation:
     - morgana-green-witch
     - cunningham-herbs

@@ -1,4 +1,5 @@
 yarrow:
+  botanical name: Achillea millefolium
   type: herb & garden
   parts used: leaves, flowers, root
   planet: venus, mars
@@ -83,6 +84,7 @@ yarrow:
   notes:
     - also known as soldier's woundwort.
   medicinal:
+    restriction: with caution
     parts used: aerial parts, flowers, leaves, essential oil
     key constituents:
       - volatile oil
@@ -97,20 +99,39 @@ yarrow:
       - triterpenes
       - phytosterols
       - tannins
-    key actions:
-      - antispasmodic
-      - astringent
-      - bitter
-      - increases sweating
-      - lowers blood pressure
-      - reduces fever
-      - diuretic
-      - urinary antiseptic
-      - stops bleeding
-      - promotes menstruation
-      - anti-inflammatory
-      - antimicrobial
-      - supports circulation
+    herbal actions:
+      western:
+        - alterative
+        - anti-inflammatory
+        - antimicrobial
+        - antioxidant
+        - antipyretic
+        - antispasmodic
+        - astringent
+        - bitter
+        - carminative
+        - cholagogue and choleretic
+        - diaphoretic
+        - diuretic
+        - emmenagogue
+        - hepatic
+        - relaxant
+        - stimulant
+        - styptic
+        - vasodilator
+        - vulnerary
+    energetics:
+      western:
+        temperature:
+          - warm
+        moisture:
+          - dry
+        tone:
+          - neutralising
+        taste:
+          - astringent
+          - bitter
+          - pungent
     uses:
       - cuts and scrapes
       - heavy menstrual bleeding
@@ -129,6 +150,15 @@ yarrow:
       - tincture
       - poultice
       - essential oil
+    dosage:
+      - tincture 1:4 fresh or 1:5 dried in 25%, 2-5 ml in a little water up to 3 times a day
+      - infusion, about 30 g dried or 60 g fresh herb in 500 ml water for 5-10 minutes; 3 cups a day long term, or a cup every 2 hours when acute
+    safety:
+      - often advised against in pregnancy; no limits suggested for breastfeeding
+    interactions:
+      - none known
+    contraindications:
+      - allergy to the daisy family
   citation:
     - morgana-green-witch
     - cunningham-herbs
@@ -138,3 +168,4 @@ yarrow:
     - johnson-mystical-stitches
     - pubchem
     - aspca-plants
+    - herbalreality-herbs

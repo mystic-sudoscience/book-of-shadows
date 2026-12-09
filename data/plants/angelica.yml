@@ -1,4 +1,5 @@
 angelica:
+  botanical name: Angelica archangelica
   type: herb & garden
   parts used: root, stems, leaves, seeds
   planet: sun, mercury
@@ -89,17 +90,22 @@ angelica:
       - beta-phellandrene
       - lactones
       - coumarins
-    key actions:
-      - warming
-      - carminative
-      - supports circulation
-      - expectorant
-      - anti-inflammatory
-      - digestive support
-      - liver support
-      - headache relief
-      - reduces fever
-      - energizing
+    herbal actions:
+      western:
+        - alterative
+        - analgesic
+        - anti-inflammatory
+        - antimicrobial
+        - antirheumatic
+        - antispasmodic
+        - astringent
+        - bitter
+        - carminative
+        - diaphoretic
+        - emmenagogue
+        - expectorant
+        - nervine
+        - stomachic
     uses:
       - indigestion
       - gas
@@ -109,9 +115,24 @@ angelica:
       - buerger's disease
       - bronchitis
       - chest complaints
+    preparations:
+      - tincture
+      - decoction
+    dosage:
+      - tincture 1:5 in 50%, 1-3 ml in a little water up to twice a day
+      - decoction, 1-3 g dried root per cup simmered 15-20 minutes, drunk hot twice a day
+    safety:
+      - avoid in pregnancy and breastfeeding
+      - use only for short periods, as its furocoumarins can make skin sensitive to sunlight
+    interactions:
+      - may interact with blood-thinning medication
+    contraindications:
+      - heavy menstrual bleeding or trying to conceive, because it strongly stimulates the uterus
+      - chronic inflammation of the digestive tract
   citation:
     - morgana-green-witch
     - cunningham-herbs
     - kynes-correspondences
     - chevallier-herbal-medicine
     - riteofritual-apothecary
+    - herbalreality-herbs

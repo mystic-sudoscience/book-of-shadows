@@ -10,6 +10,8 @@ Output shape:
 Each link is written once, on the item that names it. To find what names an
 item, build a reverse index when loading (see "Using the data" in README.md).
     bibliography {source id: full bibliography entry}
+    herbalism    {actions, energetics}: the vocabularies plants' `herbal actions`
+                 and `energetics` use (data/herbalism-*.yml)
     fieldLinks   which single-value fields name items in which collection
 
 Usage: python scripts/export_json.py [output path]   (default: dist/data.json)
@@ -38,6 +40,8 @@ def build():
         "groups": intention_groups(),
         "items": items,
         "bibliography": read_collection("bibliography"),
+        "herbalism": {"actions": read_collection("herbalism-actions"),
+                      "energetics": read_collection("herbalism-energetics")},
         "fieldLinks": FIELD_LINKS,
     }
 

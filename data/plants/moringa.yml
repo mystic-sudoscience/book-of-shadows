@@ -1,4 +1,5 @@
 moringa:
+  botanical name: Moringa oleifera
   parts used: leaves, flowers, pods, root
   planet: sun
   element: fire
@@ -13,5 +14,53 @@ moringa:
     humans: false
     dogs: false
     cats: false
+  medicinal:
+    herbal actions:
+      western:
+        - anthelmintic
+        - anti-inflammatory
+        - antiallergic
+        - antibacterial
+        - antifungal
+        - antihyperglycaemic
+        - antihyperlipidaemic
+        - antihypertensive
+        - antimicrobial
+        - antioxidant
+        - antiproliferative
+        - antiviral
+        - hepatoprotective
+        - immunomodulant
+        - nutritive
+    energetics:
+      western:
+        temperature:
+          - warm
+        moisture:
+          - dry
+        taste:
+          - bitter
+          - pungent
+          - salty
+    preparations:
+      - infusion
+      - powder
+      - food
+      - cream
+    dosage:
+      - leaf powder, 2.5-8 g a day; up to 30 g is safe but may upset the stomach
+      - seeds, 3 g twice a day
+      - infusion, 3-5 g dried leaf a day
+      - cream, 2%, 3 times a day
+    safety:
+      - leaf and seed are safe at recommended doses
+      - little is known about the bark and root, which may be harmful in large amounts
+    interactions:
+      - large doses may affect drugs broken down by liver enzymes, such as rifampicin, statins, benzodiazepines and some anticonvulsants
+      - may interfere with some diabetes medication
+    contraindications:
+      - diabetes, except under a medical herbalist
+      - pregnancy and breastfeeding, except under a medical herbalist
   citation:
     - morgana-green-witch
+    - herbalreality-herbs

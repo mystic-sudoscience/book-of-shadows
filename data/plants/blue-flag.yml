@@ -1,4 +1,5 @@
 blue flag:
+  botanical name: Iris versicolor
   planet: venus
   element: water
   properties:
@@ -14,6 +15,7 @@ blue flag:
       - may cause nausea and vomiting
       - excessive doses cause vomiting
   medicinal:
+    restriction: with caution
     parts used: rhizome
     key constituents:
       - triterpenoids
@@ -24,11 +26,29 @@ blue flag:
       - resin
       - oleoresin
       - tannins
-    key actions:
-      - detoxifying
-      - diuretic
-      - increases bile flow
-      - laxative
+    herbal actions:
+      western:
+        - alterative
+        - anti-inflammatory
+        - antirheumatic
+        - astringent
+        - bitter
+        - cholagogue and choleretic
+        - depurative
+        - emollient
+        - hepatic
+        - laxative
+        - lymphatic
+    energetics:
+      western:
+        temperature:
+          - warm
+        moisture:
+          - moist
+        tone:
+          - toning
+        taste:
+          - bitter
     uses:
       - acne
       - eczema
@@ -36,7 +56,23 @@ blue flag:
       - gallbladder problems
       - indigestion
       - gland problems
+    preparations:
+      - tincture
+      - decoction
+      - infusion
+    dosage:
+      - tincture 1:5 in 45%, 3 ml in a little water up to 3 times a day
+      - decoction, 2 g dried root per cup simmered 15-20 minutes, drunk hot 3 times a day
+    safety:
+      - not for breastfeeding; sources disagree on pregnancy, so work with a herbalist
+      - do not take the fresh root internally, as it causes vomiting
+      - large doses irritate the gut; keep to the dose
+    interactions:
+      - avoid with digoxin
+    contraindications:
+      - inflamed or irritated gut, such as ibs or inflammatory bowel disease
   citation:
     - cunningham-herbs
     - chevallier-herbal-medicine
     - aspca-plants
+    - herbalreality-herbs

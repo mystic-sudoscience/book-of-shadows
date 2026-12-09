@@ -1,4 +1,5 @@
 witch hazel:
+  botanical name: Hamamelis virginiana
   type: tree
   parts used: flowers, leaves, bark
   planet: saturn
@@ -50,10 +51,26 @@ witch hazel:
       - flavonoids
       - bitter principle
       - volatile oil
-    key actions:
-      - astringent
-      - anti-inflammatory
-      - stops bleeding
+    herbal actions:
+      western:
+        - analgesic
+        - anti-inflammatory
+        - antimicrobial
+        - antioxidant
+        - astringent
+        - trophorestorative
+        - uterine tonic
+        - vulnerary
+    energetics:
+      western:
+        temperature:
+          - cold
+        moisture:
+          - dry
+        tone:
+          - toning
+        taste:
+          - astringent
     uses:
       - eczema
       - inflamed skin
@@ -73,7 +90,35 @@ witch hazel:
       - ointment
       - infusion
       - eyewash
+      - cream
+      - decoction
+      - wash
+      - extract
+      - lotion
+      - poultice
+      - bath
+      - douche
+      - gargle
+      - mouthwash
+    dosage:
+      - infusion, 1-4 g dried leaf or bark 3 times a day
+      - tincture 1:5 in 40%, 1-4 ml 3 times a day
+      - decoction, 5-10 g in 250 ml water as a wash, compress or poultice
+      - ointment or lotion, 10%, for haemorrhoids, varicose veins and bites
+      - also as a bath, gargle, mouthwash, douche or eyebath
+    safety:
+      - mostly used externally; take internally only for short periods
+      - the tannins can irritate the stomach and reduce absorption of minerals and b vitamins
+      - rare skin redness or dermatitis
+    interactions:
+      - reduces absorption of ephedrine, pseudoephedrine, codeine, theophylline and atropine; take them, and b vitamin or mineral supplements, at another time
+    contraindications:
+      - long internal use, malnutrition or anaemia
+      - constipation, with caution
+      - breastfeeding, for internal use; considered safe in pregnancy
   citation:
     - morgana-green-witch
     - kynes-correspondences
     - chevallier-herbal-medicine
+    - cunningham-herbs
+    - herbalreality-herbs

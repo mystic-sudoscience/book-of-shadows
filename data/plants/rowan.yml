@@ -1,4 +1,5 @@
 rowan:
+  botanical name: Sorbus aucuparia
   type: tree
   parts used: bark, leaves, flowers, berries
   planet: sun
@@ -89,8 +90,29 @@ rowan:
       - sorbic acid
       - sugars
       - vitamin c
-    key actions:
-      - astringent
+    herbal actions:
+      western:
+        - anti-inflammatory
+        - antibacterial
+        - antihyperglycaemic
+        - antiproliferative
+        - diuretic
+        - febrifuge
+        - hepatic
+        - renal tonic
+        - vasodilator
+    energetics:
+      western:
+        temperature:
+          - hot
+        moisture:
+          - dry
+        tone:
+          - toning
+        taste:
+          - astringent
+          - bitter
+          - sour
     uses:
       - diarrhea
       - hemorrhoids
@@ -99,7 +121,26 @@ rowan:
     preparations:
       - food
       - infusion
+      - decoction
+      - gargle
+      - syrup
+      - tincture
+      - extract
+    dosage:
+      - no established medicinal dose; today it is mostly eaten as cooked jelly, syrup, wine or liqueur
+    safety:
+      - raw berries and leaves irritate the gut and contain cyanide-forming compounds; cooking breaks them down
+      - avoid medicinal doses in pregnancy and breastfeeding, for lack of data
+    interactions:
+      - may in theory add to diabetes medication, especially acarbose
+      - may in theory add to anticoagulants and antiplatelets
+      - avoid with drugs that strain the kidneys, such as cyclosporin, gentamicin and nsaids
+    contraindications:
+      - raw or unprocessed fruit, for anyone and especially children
+      - kidney disease
   citation:
     - morgana-green-witch
     - kynes-correspondences
     - chevallier-herbal-medicine
+    - cunningham-herbs
+    - herbalreality-herbs

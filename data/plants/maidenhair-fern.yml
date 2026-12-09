@@ -1,4 +1,5 @@
 maidenhair fern:
+  botanical name: Adiantum pedatum
   parts used: leaves
   planet: mercury
   element: earth
@@ -30,8 +31,9 @@ maidenhair fern:
       - tannin
       - proanthocyanidins
       - mucilage
-    key actions:
-      - expectorant
+    herbal actions:
+      western:
+        - expectorant
     uses:
       - coughs
       - bronchitis

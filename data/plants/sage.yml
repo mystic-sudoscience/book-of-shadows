@@ -1,4 +1,5 @@
 sage:
+  botanical name: Salvia officinalis
   type: herb & garden
   parts used: leaves
   planet: jupiter
@@ -105,15 +106,33 @@ sage:
       - phenolic compounds
       - rosmarinic acid
       - tannins
-    key actions:
-      - antiseptic
-      - astringent
-      - decongestant
-      - nervine
-      - estrogenic
-      - lowers blood sugar
-      - stimulates appetite
-      - cognitive support
+    herbal actions:
+      western:
+        - anti-inflammatory
+        - antimicrobial
+        - antioxidant
+        - antispasmodic
+        - astringent
+        - carminative
+        - expectorant
+        - immunomodulant
+        - nervine
+        - stimulant
+        - stomachic
+        - vulnerary
+    energetics:
+      western:
+        temperature:
+          - warm
+        moisture:
+          - dry
+        tone:
+          - toning
+        taste:
+          - astringent
+          - bitter
+          - pungent
+          - salty
     uses:
       - sore throats
       - throat infections
@@ -134,6 +153,22 @@ sage:
       - infusion
       - tincture
       - raw herb
+      - gargle
+      - mouthwash
+      - decoction
+    dosage:
+      - tincture 1:10 in 70%, 2-3 ml in a little water up to 3 times a day
+      - infusion, 1-2 g fresh or dried leaf per cup steeped up to 15 minutes, 3 times a day
+      - gargle or mouthwash, a slightly stronger infusion, twice a day
+    safety:
+      - safe in food amounts; avoid medicinal doses in pregnancy and breastfeeding
+      - keep to the dose and use for no more than 8 weeks, because of thujone; keep thujone under 6 mg a day
+      - rare allergy
+    interactions:
+      - not advised with drugs acting on gaba, such as barbiturates and benzodiazepines
+    contraindications:
+      - epilepsy
+      - breastfeeding, as it can dry up milk; it can help with weaning
   citation:
     - morgana-green-witch
     - cunningham-herbs
@@ -142,3 +177,4 @@ sage:
     - riteofritual-apothecary
     - johnson-mystical-stitches
     - aspca-plants
+    - herbalreality-herbs

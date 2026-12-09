@@ -1,4 +1,5 @@
 hydrangea:
+  botanical name: Hydrangea arborescens
   parts used: flowers
   planet: moon, jupiter, neptune
   element: water
@@ -31,16 +32,16 @@ hydrangea:
   notes:
     - also known as wild hydrangea, seven barks.
   medicinal:
+    restriction: practitioner only
     parts used: root
     key constituents:
       - flavonoids
       - cyanogenic glycoside hydrangein
       - saponins
       - volatile oil
-    key actions:
-      - diuretic
-      - urinary support
-      - prostate support
+    herbal actions:
+      western:
+        - diuretic
     uses:
       - kidney stones
       - bladder stones
@@ -48,6 +49,14 @@ hydrangea:
       - urethritis
       - enlarged prostate
       - prostatitis
+      - urinary problems
+      - prostate problems
+    safety:
+      - do not take internally except under professional supervision
+      - toxic in large amounts
+      - wear gloves when handling
+    contraindications:
+      - pregnancy and breastfeeding
   citation:
     - morgana-green-witch
     - cunningham-herbs

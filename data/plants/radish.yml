@@ -1,4 +1,5 @@
 radish:
+  botanical name: Raphanus sativus
   planet: mars
   element: fire
   properties:
@@ -14,11 +15,12 @@ radish:
       - raphanin
       - phenolic compounds
       - vitamin c
-    key actions:
-      - digestive support
-      - laxative
-      - antibacterial
-      - antioxidant
+    herbal actions:
+      western:
+        - digestive tonic
+        - laxative
+        - antibacterial
+        - antioxidant
     uses:
       - poor appetite
       - weak digestion

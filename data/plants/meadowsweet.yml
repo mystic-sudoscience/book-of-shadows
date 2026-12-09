@@ -1,4 +1,5 @@
 meadowsweet:
+  botanical name: Filipendula ulmaria
   type: misc
   parts used: flowers, leaves, root
   planet: jupiter, mercury, saturn
@@ -53,17 +54,29 @@ meadowsweet:
       - volatile oil
       - salicylaldehyde
       - tannins
-    key actions:
-      - anti-inflammatory
-      - antirheumatic
-      - astringent
-      - diuretic
-      - increases sweating
-      - analgesic
-      - antacid
-      - digestive support
-      - skin support
-      - tissue repair
+    herbal actions:
+      western:
+        - analgesic
+        - anti-inflammatory
+        - antiemetic
+        - antimicrobial
+        - antioxidant
+        - antirheumatic
+        - astringent
+        - cholagogue and choleretic
+        - diuretic
+        - stomachic
+    energetics:
+      western:
+        temperature:
+          - cool
+        moisture:
+          - moist
+        tone:
+          - toning
+        taste:
+          - astringent
+          - sweet
     uses:
       - heartburn
       - gastritis
@@ -83,8 +96,22 @@ meadowsweet:
       - infusion
       - decoction
       - powder
+      - extract
+    dosage:
+      - tincture 1:5 in 45%, 2-4 ml 3 times a day
+      - fluid extract 1:1 in 25%, 2-6 ml 3 times a day
+      - infusion, 2-6 g dried herb 3 times a day
+    safety:
+      - take care with salicylate sensitivity
+      - avoid in pregnancy and breastfeeding
+    interactions:
+      - use with caution with aspirin, warfarin and other anticoagulants
+    contraindications:
+      - constipation, iron deficiency anaemia and malnutrition
   citation:
     - morgana-green-witch
     - kynes-correspondences
     - chevallier-herbal-medicine
     - riteofritual-apothecary
+    - cunningham-herbs
+    - herbalreality-herbs

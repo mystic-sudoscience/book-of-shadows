@@ -1,4 +1,5 @@
 avocado:
+  botanical name: Persea americana
   parts used: fruit, pit, leaves
   planet: venus
   element: water
@@ -27,13 +28,14 @@ avocado:
       - vitamin a
       - vitamin b1
       - vitamin b2
-    key actions:
-      - astringent
-      - carminative
-      - cough suppressant
-      - promotes menstruation
-      - emollient
-      - expels worms
+    herbal actions:
+      western:
+        - astringent
+        - carminative
+        - antitussive
+        - emmenagogue
+        - emollient
+        - anthelmintic
     uses:
       - diarrhea
       - dysentery

@@ -1,4 +1,5 @@
 celandine:
+  botanical name: Chelidonium majus
   planet: sun
   element: fire
   properties:
@@ -14,6 +15,7 @@ celandine:
       - may cause liver damage in rare cases
       - contains chelidonine, which is toxic in large amounts
   medicinal:
+    restriction: practitioner only
     parts used: aerial parts, latex
     key constituents:
       - isoquinoline alkaloids
@@ -21,11 +23,30 @@ celandine:
       - berberine
       - chelidonine
       - sparteine
-    key actions:
-      - sedative
-      - antispasmodic
-      - analgesic
-      - increases bile flow
+    herbal actions:
+      western:
+        - alterative
+        - anti-inflammatory
+        - antimicrobial
+        - antiproliferative
+        - antispasmodic
+        - bitter
+        - carminative
+        - cholagogue and choleretic
+        - depurative
+        - diaphoretic
+        - diuretic
+        - laxative
+        - vulnerary
+    energetics:
+      western:
+        temperature:
+          - hot
+        tone:
+          - relaxing
+        taste:
+          - bitter
+          - sour
     uses:
       - bronchitis
       - whooping cough
@@ -38,8 +59,32 @@ celandine:
       - ringworm
     preparations:
       - sap
+      - tincture
+      - extract
+      - infusion
+      - capsules
+      - ointment
+      - cream
+    dosage:
+      - tincture 1:10 in 40%, 2-4 ml 3 times a day; professional bodies advise no more than 50 ml a week
+      - fluid extract 1:1, 1-2 ml 3 times a day
+      - infusion, 1-2 g dried or 2-5 g fresh 3 times a day, up to 6 g dried a day, short term
+      - ointment, cream, oil or tincture on the skin twice a day
+    safety:
+      - in the uk, only a medical herbalist may supply it, after a consultation
+      - too much causes nausea, strong purging and possible liver damage; keep to the dose
+      - do not use continuously for more than 4 weeks without liver tests
+    interactions:
+      - avoid with other drugs or herbs that can harm the liver
+      - can worsen liver reactions to anaesthetics, steroids, oestrogen and chlorpromazine
+    contraindications:
+      - blocked bile ducts, gallstones or bile duct inflammation
+      - current or past liver disease
+      - pregnancy and breastfeeding
+      - children
   citation:
     - cunningham-herbs
     - chevallier-herbal-medicine
     - csu-poisonous-plants
     - pubchem
+    - herbalreality-herbs

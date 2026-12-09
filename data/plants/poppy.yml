@@ -1,4 +1,5 @@
 poppy:
+  botanical name: Papaver spp.
   type: herb & garden
   parts used: flowers, leaves, seeds
   planet: moon, neptune
@@ -55,13 +56,16 @@ poppy:
     dogs: true
     cats: true
   medicinal:
-    key actions:
-      - sedative
-      - digestive support
-      - skin support
-      - cardiotonic
+    herbal actions:
+      western:
+        - sedative
+        - digestive tonic
+        - cardiotonic
+    uses:
+      - skin conditions
   citation:
     - morgana-green-witch
     - kynes-correspondences
     - riteofritual-apothecary
     - johnson-mystical-stitches
+    - cunningham-herbs

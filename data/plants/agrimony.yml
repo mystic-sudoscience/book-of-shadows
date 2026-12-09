@@ -1,4 +1,5 @@
 agrimony:
+  botanical name: Agrimonia eupatoria
   type: herb & garden
   parts used: whole herb
   planet: jupiter, mercury
@@ -35,14 +36,28 @@ agrimony:
       - flavonoids
       - luteolin
       - polysaccharides
-    key actions:
-      - astringent
-      - bitter
-      - stops bleeding
-      - anti-inflammatory
-      - relaxant
-      - digestive support
-      - nervine
+    herbal actions:
+      western:
+        - anti-inflammatory
+        - antimicrobial
+        - antioxidant
+        - astringent
+        - cholagogue and choleretic
+        - diuretic
+        - hepatoprotective
+        - relaxant
+        - uterine tonic
+        - vulnerary
+    energetics:
+      western:
+        temperature:
+          - cool
+        moisture:
+          - dry
+        tone:
+          - toning
+        taste:
+          - astringent
     uses:
       - cuts and scrapes
       - diarrhea
@@ -54,8 +69,28 @@ agrimony:
       - hoarseness
       - rheumatism
       - osteoarthritis
+    preparations:
+      - tincture
+      - infusion
+      - decoction
+      - gargle
+      - wash
+      - mouthwash
+    dosage:
+      - tincture 1:5 in 45%, 5-10 ml in a little water up to 3 times a day
+      - infusion, 3-12 g dried herb per cup of boiling water steeped 15 minutes, 3 times a day
+      - decoction for a gargle or mouthwash, up to 2 heaped teaspoons per cup simmered 15-20 minutes, up to 3 times a day
+      - children, 1-2 g a day aged 1-4, 2-3 g aged 4-10, 3-6 g aged 10-16
+    safety:
+      - avoid in pregnancy and breastfeeding unless advised by a medical herbalist
+    interactions:
+      - weakly lowers blood sugar and blood pressure and is mildly diuretic, so may add to drugs with those effects
+    contraindications:
+      - none known
   citation:
     - morgana-green-witch
     - kynes-correspondences
     - chevallier-herbal-medicine
     - riteofritual-apothecary
+    - cunningham-herbs
+    - herbalreality-herbs

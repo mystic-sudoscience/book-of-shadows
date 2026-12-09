@@ -1,4 +1,5 @@
 echinacea:
+  botanical name: Echinacea angustifolia
   parts used: flowers, root
   planet: mars
   element: earth
@@ -13,6 +14,7 @@ echinacea:
     notes:
       - may cause allergic reaction in rare cases
   medicinal:
+    botanical name: Echinacea purpurea, Echinacea angustifolia
     parts used: root, flowers
     key constituents:
       - alkylamides
@@ -20,13 +22,29 @@ echinacea:
       - echinacoside
       - cynarin
       - polysaccharides
-    key actions:
-      - immune support
-      - antimicrobial
-      - anti-inflammatory
-      - detoxifying
-      - wound healer
-      - stimulates saliva
+    herbal actions:
+      western:
+        - alterative
+        - anti-inflammatory
+        - antimicrobial
+        - antioxidant
+        - antirheumatic
+        - bitter
+        - hepatoprotective
+        - immunomodulant
+        - lymphatic
+        - vulnerary
+    energetics:
+      western:
+        temperature:
+          - cool
+        moisture:
+          - dry
+        tone:
+          - toning
+        taste:
+          - bitter
+          - pungent
     uses:
       - colds
       - flu
@@ -52,6 +70,23 @@ echinacea:
       - tincture
       - capsules
       - tablets
+      - infusion
+    dosage:
+      - tincture 1:5 in 45%, 1-4 ml in a little water 3 times a day
+      - decoction, 1-2 teaspoons root per cup simmered 15-20 minutes, up to 3 times a day
+    safety:
+      - safe for most people; use with caution in asthma, pregnancy and breastfeeding
+      - a 2012 uk warning advised against use in children under 12, though later research found benefits for children
+    interactions:
+      - consult a medical herbalist if taking immunosuppressants or hiv medication
+      - may strengthen the effects of caffeine
+      - may interact with drugs broken down by liver enzymes
+    contraindications:
+      - transplant patients taking immunosuppressants
+      - allergy to the daisy family
+      - autoimmune conditions, where evidence is conflicting
   citation:
     - morgana-green-witch
     - chevallier-herbal-medicine
+    - cunningham-herbs
+    - herbalreality-herbs

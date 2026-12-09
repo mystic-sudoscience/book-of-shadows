@@ -1,4 +1,5 @@
 pennyroyal:
+  botanical name: Mentha pulegium
   type: herb & garden
   parts used: leaves, stems, flowers
   planet: mars, earth
@@ -55,6 +56,7 @@ pennyroyal:
       - contains pulegone and isopulegone, which are toxic
       - contains pulegone, which is toxic to dogs and cats
   medicinal:
+    restriction: with caution
     parts used: aerial parts
     key constituents:
       - volatile oil
@@ -63,14 +65,13 @@ pennyroyal:
       - menthol
       - bitters
       - tannins
-    key actions:
-      - digestive support
-      - carminative
-      - uterine stimulant
-      - promotes menstruation
-      - headache relief
-      - antispasmodic
-      - antimicrobial
+    herbal actions:
+      western:
+        - digestive tonic
+        - carminative
+        - emmenagogue
+        - antispasmodic
+        - antimicrobial
     uses:
       - gas
       - colic
@@ -85,6 +86,12 @@ pennyroyal:
       - gout
     preparations:
       - infusion
+    safety:
+      - the essential oil is highly toxic; never use it
+      - wear gloves when handling
+    contraindications:
+      - pregnancy
+      - heavy menstrual bleeding
   holidays:
     - walpurgis
   citation:

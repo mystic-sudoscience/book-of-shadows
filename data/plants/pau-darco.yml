@@ -1,4 +1,5 @@
 pau d'arco:
+  botanical name: Handroanthus impetiginosus
   parts used: bark
   planet: moon, saturn, pluto
   element: fire
@@ -12,11 +13,12 @@ pau d'arco:
   notes:
     - also known as lapacho, taheebo.
   medicinal:
-    key actions:
-      - anticancer
-      - antifungal
-      - antiseptic
-      - astringent
-      - anti-inflammatory
+    herbal actions:
+      western:
+        - antifungal
+        - antiseptic
+        - astringent
+        - anti-inflammatory
   citation:
     - riteofritual-apothecary
+    - gbif-backbone

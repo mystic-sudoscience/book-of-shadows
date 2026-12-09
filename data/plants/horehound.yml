@@ -1,4 +1,5 @@
 horehound:
+  botanical name: Marrubium vulgare
   type: misc
   parts used: leaves, flowers
   planet: mercury
@@ -39,6 +40,7 @@ horehound:
       - nontoxic to humans in small amounts
       - avoid if pregnant
   medicinal:
+    restriction: with caution
     parts used: leaves
     key constituents:
       - diterpenes
@@ -46,12 +48,15 @@ horehound:
       - marrubenol
       - tannins
       - volatile oil
-    key actions:
-      - expectorant
-      - bitter
-      - regulates heart rhythm
-      - digestive support
-      - cardiotonic
+    herbal actions:
+      western:
+        - antispasmodic
+        - antitussive
+        - bitter
+        - emmenagogue
+        - expectorant
+        - vermifuge
+        - vulnerary
     uses:
       - wheeziness
       - bronchitis
@@ -62,9 +67,27 @@ horehound:
       - poor appetite
       - type 2 diabetes
       - irregular heartbeat
+    preparations:
+      - infusion
+      - tincture
+      - juice
+      - syrup
+      - extract
+    dosage:
+      - infusion, 1-2 g dried herb 3 times a day
+      - fluid extract 1:1 in 20%, 1-2 ml
+      - tincture 1:5 in 25%, 3-6 ml
+      - syrup, 2-4 ml
+    safety:
+      - laxative in large doses
+    interactions:
+      - none known
+    contraindications:
+      - pregnancy, unless professionally advised
   citation:
     - morgana-green-witch
     - cunningham-herbs
     - kynes-correspondences
     - chevallier-herbal-medicine
     - riteofritual-apothecary
+    - herbalreality-herbs

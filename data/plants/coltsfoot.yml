@@ -1,4 +1,5 @@
 coltsfoot:
+  botanical name: Tussilago farfara
   planet: venus
   element: water
   zodiac sign: gemini
@@ -44,6 +45,7 @@ coltsfoot:
       - contains pyrrolizidine alkaloids, which are toxic
       - contains pyrrolizidine alkaloids, which are toxic to horses and livestock
   medicinal:
+    restriction: practitioner only
     parts used: leaves, flowers
     key constituents:
       - flavonoids
@@ -52,17 +54,37 @@ coltsfoot:
       - pyrrolizidine alkaloids
       - vitamin c
       - zinc
-    key actions:
-      - demulcent
-      - expectorant
-      - anti-inflammatory
-      - antispasmodic
-      - immune support
-      - cough suppressant
-      - reduces fever
-      - skin support
-      - anti-itch
-      - diuretic
+    herbal actions:
+      western:
+        - anti-inflammatory
+        - antimicrobial
+        - antioxidant
+        - antispasmodic
+        - antitussive
+        - bitter
+        - bronchodilator
+        - demulcent
+        - diuretic
+        - expectorant
+        - hepatoprotective
+        - immunomodulant
+        - relaxant
+        - vulnerary
+    energetics:
+      western:
+        temperature:
+          - cool
+          - warm
+        moisture:
+          - dry
+          - moist
+        tone:
+          - toning
+        taste:
+          - astringent
+          - bitter
+          - salty
+          - sweet
     uses:
       - chest complaints
       - asthma
@@ -70,6 +92,30 @@ coltsfoot:
     preparations:
       - decoction
       - syrup
+      - infusion
+      - tincture
+      - extract
+      - ointment
+    dosage:
+      - tincture 1:5 in 45%, 2-8 ml 3 times a day
+      - fluid extract 1:1, 0.6-2 ml 3 times a day
+      - infusion, 0.6-2 g dried leaf 3 times a day, no more than 10 g a day
+      - syrup, 2-8 ml 3 times a day
+      - ointment, 5-10%
+      - keep pyrrolizidine alkaloids under 100 micrograms a day and use the lowest effective dose
+    safety:
+      - contains pyrrolizidine alkaloids, especially in the flowers, which can damage the liver
+      - limit use to 2 weeks at a time and 4-6 weeks a year
+      - cannot be prescribed for internal use in australia and new zealand
+      - not for children under 18; use under a qualified herbalist
+    interactions:
+      - avoid with anything that speeds up liver enzyme cyp3a, such as st john's wort, schisandra and epilepsy drugs
+      - avoid with drugs that use up liver glutathione
+      - avoid with other herbs that contain pyrrolizidine alkaloids, such as comfrey, borage, boneset and tansy
+    contraindications:
+      - pregnancy and breastfeeding
+      - liver disease
+      - heavy catarrh, unless guided by a medical herbalist
   citation:
     - cunningham-herbs
     - kynes-correspondences
@@ -77,3 +123,4 @@ coltsfoot:
     - riteofritual-apothecary
     - merck-vet-manual
     - nccih-herbs
+    - herbalreality-herbs

@@ -1,4 +1,5 @@
 figwort:
+  botanical name: Scrophularia nodosa, Scrophularia marilandica
   planet: venus
   element: water
   properties:
@@ -19,10 +20,11 @@ figwort:
       - flavonoids
       - cardioactive glycosides
       - phenolic acids
-    key actions:
-      - detoxifying
-      - diuretic
-      - antirheumatic
+    herbal actions:
+      western:
+        - depurative
+        - diuretic
+        - antirheumatic
     uses:
       - eczema
       - psoriasis

@@ -1,4 +1,5 @@
 saffron:
+  botanical name: Crocus sativus
   type: misc
   parts used: flower stigmas
   planet: sun
@@ -68,12 +69,62 @@ saffron:
       - volatile oil
       - safranal
       - bitter substances
-    key actions:
-      - neuroprotective
-      - antidepressant
-      - antispasmodic
-      - aphrodisiac
-      - digestive support
+    herbal actions:
+      western:
+        - alterative
+        - aphrodisiac
+        - bitter
+        - carminative
+        - diuretic
+        - emmenagogue
+        - nervine
+        - thymoleptic
+      ayurvedic:
+        - catalysing
+        - enhance complexion
+        - enkindle digestion
+        - rejuvenating
+        - reproductive strength increasing
+        - skin disease curing
+        - stop bleeding
+    energetics:
+      western:
+        temperature:
+          - warm
+        moisture:
+          - moist
+        tone:
+          - neutralising
+        taste:
+          - bitter
+          - pungent
+          - salty
+          - sweet
+      ayurvedic:
+        potency:
+          - heating
+        taste:
+          - pungent
+        quality:
+          - light
+          - unctuous
+        dosha:
+          - kapha balancing
+          - kapha decreasing
+          - pitta balancing
+          - vata balancing
+          - vata decreasing
+        tissue:
+          - blood
+          - bone
+          - fat
+          - muscle
+          - nervous
+          - plasma
+          - reproductive
+        channel:
+          - female reproductive
+          - reproductive
     uses:
       - low mood
       - depression
@@ -88,9 +139,21 @@ saffron:
     preparations:
       - raw herb
       - capsules
+      - decoction
+      - tincture
+    dosage:
+      - 100-250 mg a day, about 1-5 strands
+    interactions:
+      - may affect blood pressure medication of either kind
+      - may slow the breakdown of caffeine
+      - may add to diabetes medication
+      - may add to sedatives
+    contraindications:
+      - pregnancy
   citation:
     - morgana-green-witch
     - cunningham-herbs
     - kynes-correspondences
     - chevallier-herbal-medicine
     - pubchem
+    - herbalreality-herbs

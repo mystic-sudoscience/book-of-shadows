@@ -1,4 +1,5 @@
 arabic, gum:
+  botanical name: Senegalia senegal, Vachellia nilotica
   planet: sun
   element: air
   properties:
@@ -6,3 +7,4 @@ arabic, gum:
     - purification
   citation:
     - cunningham-herbs
+    - gbif-backbone

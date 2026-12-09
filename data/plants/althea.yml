@@ -1,4 +1,5 @@
 althea:
+  botanical name: Althaea officinalis
   parts used: roots, leaves, flowers
   planet: moon, venus
   element: water
@@ -25,15 +26,28 @@ althea:
       - phenolic acids
       - sucrose
       - asparagine
-    key actions:
-      - demulcent
-      - laxative
-      - diuretic
-      - emollient
-      - nutritive
-      - wound healer
-      - digestive support
-      - respiratory support
+    herbal actions:
+      western:
+        - alterative
+        - analgesic
+        - anti-inflammatory
+        - antiseptic
+        - bronchodilator
+        - demulcent
+        - depurative
+        - emollient
+        - expectorant
+        - vulnerary
+    energetics:
+      western:
+        temperature:
+          - cool
+        moisture:
+          - moist
+        tone:
+          - relaxing
+        taste:
+          - sweet
     uses:
       - heartburn
       - gastritis
@@ -56,7 +70,27 @@ althea:
       - ointment
       - mouthwash
       - raw herb
+      - powder
+      - capsules
+      - tincture
+      - essential oil
+      - poultice
+      - extract
+      - decoction
+    dosage:
+      - tincture 1:5 in 25%, 2-15 ml 3 times a day
+      - fluid extract 1:1 in 25%, 2-5 ml 3 times a day
+      - cold infusion, root steeped 1 hour in warm water or up to 12 hours in cold, as heat above 60°C harms the mucilage
+      - dried leaf or root, 6-15 g a day
+    safety:
+      - very safe; seek advice from a medical herbalist in pregnancy and breastfeeding
+    interactions:
+      - may slow absorption of other medicines; take it 1-2 hours apart
+      - may in theory raise lithium levels
+    contraindications:
+      - none known
   citation:
     - cunningham-herbs
     - chevallier-herbal-medicine
     - riteofritual-apothecary
+    - herbalreality-herbs

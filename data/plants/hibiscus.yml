@@ -1,4 +1,5 @@
 hibiscus:
+  botanical name: Hibiscus sabdariffa, Hibiscus rosa-sinensis
   type: herb & garden
   planet: venus
   element: water
@@ -48,14 +49,51 @@ hibiscus:
     key constituents:
       - flavonoids
       - anthocyanins
-    key actions:
-      - cooling
-      - sedative
-      - demulcent
-      - lowers cholesterol
-      - lowers blood pressure
-      - antioxidant
-      - cardiotonic
+    herbal actions:
+      western:
+        - alterative
+        - anti-inflammatory
+        - antihyperlipidaemic
+        - antioxidant
+        - antirheumatic
+        - antispasmodic
+        - astringent
+        - demulcent
+        - emmenagogue
+        - expectorant
+        - febrifuge
+        - galactagogue
+        - relaxant
+    energetics:
+      western:
+        temperature:
+          - cool
+        moisture:
+          - dry
+        tone:
+          - toning
+        taste:
+          - astringent
+          - sour
+          - sweet
+      ayurvedic:
+        potency:
+          - cooling
+        taste:
+          - astringent
+          - sour
+        quality:
+          - light
+        dosha:
+          - kapha decreasing
+          - pitta decreasing
+          - vata increasing
+        tissue:
+          - blood
+          - muscle
+          - nervous
+          - plasma
+          - reproductive
     uses:
       - fevers
       - colds
@@ -67,9 +105,19 @@ hibiscus:
       - high blood pressure
     preparations:
       - infusion
+    dosage:
+      - infusion, 1.25-1.5 g dried per 240 ml boiling water for 5-10 minutes, drunk hot 3 times a day
+    safety:
+      - not recommended in pregnancy or breastfeeding, for lack of data
+    interactions:
+      - avoid with blood pressure medication
+      - may weaken chloroquine, simvastatin and diabetes medication
+    contraindications:
+      - allergy to the mallow family
   citation:
     - cunningham-herbs
     - kynes-correspondences
     - chevallier-herbal-medicine
     - riteofritual-apothecary
     - aspca-plants
+    - herbalreality-herbs

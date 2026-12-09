@@ -1,4 +1,5 @@
 spikenard:
+  botanical name: Pentanema squarrosum, Aralia racemosa
   type: misc
   parts used: leaves, flowers, root, berries
   planet: venus
@@ -47,3 +48,4 @@ spikenard:
     - morgana-green-witch
     - cunningham-herbs
     - kynes-correspondences
+    - gbif-backbone

@@ -1,4 +1,5 @@
 white oak:
+  botanical name: Quercus alba
   type: tree
   parts used: leaves, bark, twigs, acorns
   planet: sun
@@ -86,3 +87,4 @@ white oak:
     - morgana-green-witch
     - kynes-correspondences
     - csu-poisonous-plants
+    - cunningham-herbs

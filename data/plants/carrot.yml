@@ -1,4 +1,5 @@
 carrot:
+  botanical name: Daucus carota
   type: herb & garden
   parts used: root, seeds, leaves
   planet: mars, mercury
@@ -38,3 +39,4 @@ carrot:
       - plain carrots are safe for dogs and cats
   citation:
     - awesomeon20-herbs
+    - cunningham-herbs

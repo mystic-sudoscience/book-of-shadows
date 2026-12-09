@@ -1,4 +1,5 @@
 fennel:
+  botanical name: Foeniculum vulgare
   type: herb & garden
   parts used: leaves, seeds, root
   planet: mercury
@@ -65,14 +66,65 @@ fennel:
       - coumarins
       - bergapten
       - sterols
-    key actions:
-      - carminative
-      - antispasmodic
-      - diuretic
-      - anti-inflammatory
-      - expectorant
-      - estrogenic
-      - increases breast milk
+    herbal actions:
+      western:
+        - antimicrobial
+        - antispasmodic
+        - carminative
+        - expectorant
+        - galactagogue
+      ayurvedic:
+        - enkindle digestion
+        - increase lactation
+        - moves vitality downwards
+        - stops digestive spasms
+        - stops nausea
+        - toxin digester
+      chinese:
+        - regulate the qi
+        - warm the interior and expel cold
+    energetics:
+      western:
+        temperature:
+          - warm
+        moisture:
+          - dry
+        tone:
+          - toning
+        taste:
+          - bitter
+          - sour
+          - sweet
+      ayurvedic:
+        potency:
+          - heating
+        taste:
+          - sweet
+        quality:
+          - dry
+          - light
+        dosha:
+          - kapha balancing
+          - pitta balancing
+          - vata balancing
+        tissue:
+          - blood
+          - muscle
+          - nervous
+          - plasma
+        channel:
+          - nervous
+          - reproductive
+      chinese:
+        temperature:
+          - warm
+        taste:
+          - acrid
+        channel:
+          - kidney
+          - liver
+          - spleen
+          - stomach
     uses:
       - bloating
       - gas
@@ -96,6 +148,10 @@ fennel:
       - infusion
       - syrup
       - eyewash
+    dosage:
+      - dried seed, 0.5-9 g a day depending on the effect wanted
+    safety:
+      - very safe at recommended doses; rare contact allergy
   holidays:
     - walpurgis
   citation:
@@ -103,3 +159,5 @@ fennel:
     - kynes-correspondences
     - chevallier-herbal-medicine
     - aspca-plants
+    - cunningham-herbs
+    - herbalreality-herbs

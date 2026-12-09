@@ -1,4 +1,5 @@
 strawberry:
+  botanical name: Fragaria vesca
   type: herb & garden
   parts used: leaves, fruit
   planet: venus
@@ -35,10 +36,14 @@ strawberry:
       - methyl salicylate
       - borneol
       - fruit acids
-    key actions:
-      - astringent
-      - diuretic
-      - cooling
+    herbal actions:
+      western:
+        - astringent
+        - diuretic
+    energetics:
+      western:
+        temperature:
+          - cool
     uses:
       - diarrhea
       - dysentery
@@ -56,3 +61,4 @@ strawberry:
     - kynes-correspondences
     - chevallier-herbal-medicine
     - aspca-plants
+    - cunningham-herbs

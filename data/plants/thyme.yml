@@ -1,4 +1,5 @@
 thyme:
+  botanical name: Thymus vulgaris
   type: herb & garden
   parts used: leaves
   planet: venus
@@ -80,14 +81,32 @@ thyme:
       - carvacrol
       - flavonoids
       - phenolic acids
-    key actions:
-      - antiseptic
-      - tonic
-      - antispasmodic
-      - expectorant
-      - expels worms
-      - antioxidant
-      - digestive support
+    herbal actions:
+      western:
+        - anthelmintic
+        - anti-inflammatory
+        - antifungal
+        - antimicrobial
+        - antioxidant
+        - antipyretic
+        - antispasmodic
+        - antiviral
+        - bitter
+        - carminative
+        - expectorant
+        - rubefacient
+    energetics:
+      western:
+        temperature:
+          - warm
+        moisture:
+          - dry
+        tone:
+          - neutralising
+        taste:
+          - astringent
+          - bitter
+          - pungent
     uses:
       - throat infections
       - chest infections
@@ -115,9 +134,25 @@ thyme:
       - tincture
       - infusion
       - syrup
+      - infused oil
+      - gargle
+      - decoction
+      - mouthwash
+    dosage:
+      - tincture 1:2 in 45%, 2-6 ml a day
+      - infusion, 3-12 g aerial parts a day
+      - 5% infusion as a gargle or mouthwash
+    safety:
+      - safe, including for children; avoid high doses of the oil inside or out
+    interactions:
+      - none known
+    contraindications:
+      - allergy to the mint family
   citation:
     - morgana-green-witch
     - kynes-correspondences
     - chevallier-herbal-medicine
     - riteofritual-apothecary
     - aspca-plants
+    - cunningham-herbs
+    - herbalreality-herbs

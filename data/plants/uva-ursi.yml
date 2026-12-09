@@ -1,4 +1,5 @@
 uva ursi:
+  botanical name: Arctostaphylos uva-ursi
   parts used: leaves, flowers, branches
   planet: saturn, jupiter, pluto
   element: earth
@@ -27,6 +28,7 @@ uva ursi:
       - not suitable for children under 12
       - do not take for more than 7 to 10 days at a time
   medicinal:
+    restriction: with caution
     parts used: leaves, berries
     key constituents:
       - hydroquinones
@@ -34,18 +36,57 @@ uva ursi:
       - tannins
       - phenolic glycosides
       - flavonoids
-    key actions:
-      - urinary antiseptic
-      - astringent
-      - antibacterial
-      - antiseptic
-      - diuretic
-      - urinary support
+    herbal actions:
+      western:
+        - alterative
+        - anti-inflammatory
+        - antimicrobial
+        - antirheumatic
+        - astringent
+        - bitter
+        - carminative
+        - depurative
+        - diuretic
+        - stomachic
+        - uterine tonic
+    energetics:
+      western:
+        temperature:
+          - cold
+        moisture:
+          - dry
+        tone:
+          - toning
+        taste:
+          - astringent
+          - bitter
     uses:
       - cystitis
       - urethritis
+    preparations:
+      - infusion
+      - decoction
+      - extract
+      - tincture
+    dosage:
+      - infusion, 9-12 g dried leaf per cup steeped up to 15 minutes, cooled and split into 4 doses through the day
+      - decoction, 1.5-2.5 g dried leaf per cup simmered up to 30 minutes, 3 times a day
+      - tincture 1:5 in 25%, 2-4 ml up to 3 times a day
+      - drink plenty of fluid and use for no more than two weeks
+    safety:
+      - use for no more than two weeks
+      - can turn urine bright yellow or green, which is harmless; large doses can cause nausea
+      - see a doctor if a urinary infection does not improve, or with fever, kidney pain or blood in the urine
+    interactions:
+      - avoid with medication that acidifies the urine, which can inactivate it
+    contraindications:
+      - pregnancy and breastfeeding
+      - children under 12, due to reports of liver toxicity
+      - kidney disorders, unless supervised by a medical herbalist
+      - use with caution with iron deficiency anaemia or electrolyte imbalance
   citation:
     - morgana-green-witch
     - cunningham-herbs
     - chevallier-herbal-medicine
     - riteofritual-apothecary
+    - herbalreality-herbs

@@ -1,4 +1,5 @@
 rose:
+  botanical name: Rosa spp.
   type: herb & garden
   parts used: flowers, fruit, leaves
   planet: venus
@@ -115,6 +116,7 @@ rose:
     notes:
       - do not take essential oil internally except under professional supervision
   medicinal:
+    botanical name: Rosa × centifolia, Rosa × damascena
     parts used: flowers, essential oil
     key constituents:
       - volatile oil
@@ -122,13 +124,48 @@ rose:
       - nerol
       - citronellol
       - geranic acid
-    key actions:
-      - sedative
-      - antidepressant
-      - anti-inflammatory
-      - astringent
-      - antioxidant
-      - relaxant
+    herbal actions:
+      western:
+        - aphrodisiac
+        - astringent
+        - cholagogue and choleretic
+        - hepatic
+        - laxative
+        - trophorestorative
+      ayurvedic:
+        - enkindle digestion
+        - heart tonics
+        - reproductive strength increasing
+    energetics:
+      western:
+        temperature:
+          - cool
+        moisture:
+          - dry
+        tone:
+          - neutralising
+        taste:
+          - astringent
+          - salty
+          - sour
+      ayurvedic:
+        potency:
+          - cooling
+        quality:
+          - dry
+          - light
+        dosha:
+          - kapha balancing
+          - pitta balancing
+          - vata balancing
+        tissue:
+          - blood
+          - nervous
+          - plasma
+          - reproductive
+        channel:
+          - female reproductive
+          - nervous
     uses:
       - depression
       - high cholesterol
@@ -136,6 +173,12 @@ rose:
     preparations:
       - hydrosol
       - essential oil
+      - tincture
+    dosage:
+      - 1-10 g a day, or fresh tincture 1:2 in 50%, 5-15 ml a day
+      - rosewater, freely, 5-50 ml a day
+    safety:
+      - may reduce iron absorption
   holidays:
     - ostara
     - rosalia
@@ -146,3 +189,5 @@ rose:
     - riteofritual-apothecary
     - johnson-mystical-stitches
     - aspca-plants
+    - cunningham-herbs
+    - herbalreality-herbs

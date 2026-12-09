@@ -1,4 +1,5 @@
 arnica:
+  botanical name: Arnica montana
   parts used: flowers
   planet: sun
   element: fire
@@ -14,11 +15,44 @@ arnica:
     - strength
     - vitality
   medicinal:
-    key actions:
-      - anti-inflammatory
-      - analgesic
-      - supports circulation
-      - soothes bruises
-      - soothes sprains
+    herbal actions:
+      western:
+        - analgesic
+        - anti-inflammatory
+        - antimicrobial
+        - antirheumatic
+        - immunomodulant
+        - lymphatic
+        - vulnerary
+    energetics:
+      western:
+        temperature:
+          - warm
+        moisture:
+          - dry
+    preparations:
+      - ointment
+      - cream
+      - poultice
+      - mouthwash
+      - tincture
+      - lotion
+      - extract
+    dosage:
+      - external use only
+      - tincture 1:10 in 45%, diluted, 2-4 ml a day on the skin
+      - creams, ointments, gels and oils should contain no more than 10% arnica
+      - poultice, 2-3 g flowers in 150 ml boiling water for 10 minutes, soaked into a pad
+      - mouthwash, tincture diluted five to ten times with water
+    safety:
+      - do not take internally except as a homeopathic dilution; it is toxic to the liver, kidneys and heart and can be fatal
+      - prolonged use on the skin can cause allergic dermatitis
+      - do not use in pregnancy; do not apply near the nipple when breastfeeding
+    interactions:
+      - may in theory add to anticoagulant and antiplatelet drugs, though little is absorbed through the skin
+    contraindications:
+      - broken or sensitive skin
+      - undiluted application
   citation:
     - riteofritual-apothecary
+    - herbalreality-herbs

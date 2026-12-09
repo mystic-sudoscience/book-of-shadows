@@ -1,4 +1,5 @@
 butcher's broom:
+  botanical name: Ruscus aculeatus
   parts used: root
   planet: mars
   element: air, fire
@@ -11,11 +12,40 @@ butcher's broom:
     - psychic ability
     - weather
   medicinal:
-    key actions:
-      - supports circulation
-      - antispasmodic
-      - anti-inflammatory
-      - venous tonic
-      - anti-itch
+    herbal actions:
+      western:
+        - anti-inflammatory
+        - antioxidant
+        - astringent
+        - diaphoretic
+        - diuretic
+        - lymphatic
+    preparations:
+      - tincture
+      - infusion
+      - decoction
+      - capsules
+      - tablets
+      - ointment
+      - cream
+      - bath
+      - wash
+      - extract
+      - powder
+      - lotion
+    dosage:
+      - decoction, 1.5-3 g dried root a day
+      - tincture 1:5 in 60%, 7-15 ml a day
+      - fluid extract 1:1, 3-6 ml a day
+      - capsules, 300-1000 mg powdered root a day
+    safety:
+      - little evidence on pregnancy and breastfeeding, so use then only under medical guidance
+    interactions:
+      - none known
+    contraindications:
+      - broken or ulcerated skin, as its saponins irritate
+      - severe kidney or heart disease, unless supervised by a medical herbalist
+      - use with caution with coeliac disease, fat malabsorption, fat-soluble vitamin deficiency or cholestasis
   citation:
     - riteofritual-apothecary
+    - herbalreality-herbs

@@ -1,4 +1,5 @@
 eryngo:
+  botanical name: Eryngium maritimum, Eryngium planum, Eryngium yuccifolium, Eryngium campestre, Eryngium foetidum
   planet: venus
   element: water
   properties:
@@ -7,14 +8,16 @@ eryngo:
     - love
     - lust
   medicinal:
+    botanical name: Eryngium maritimum, Eryngium campestre
     parts used: root
     key constituents:
       - saponins
       - coumarins
       - flavonoids
       - plant acids
-    key actions:
-      - diuretic
+    herbal actions:
+      western:
+        - diuretic
     uses:
       - cystitis
       - urethritis

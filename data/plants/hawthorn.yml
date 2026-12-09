@@ -1,4 +1,5 @@
 hawthorn:
+  botanical name: Crataegus laevigata
   type: tree
   parts used: flowers, leaves, fruit
   planet: mars
@@ -82,6 +83,7 @@ hawthorn:
     - beltane
     - walpurgis
   medicinal:
+    botanical name: Crataegus spp.
     parts used: flowering tops, berries
     key constituents:
       - polyphenols
@@ -91,12 +93,41 @@ hawthorn:
       - coumarins
       - amines
       - trimethylamine
-    key actions:
-      - cardiotonic
-      - supports circulation
-      - lowers blood pressure
-      - antioxidant
-      - diuretic
+    herbal actions:
+      western:
+        - anti-inflammatory
+        - antihyperlipidaemic
+        - antioxidant
+        - astringent
+        - diuretic
+        - relaxant
+        - vasodilator
+      chinese:
+        - invigorate the blood
+        - relieve food stagnation
+    energetics:
+      western:
+        temperature:
+          - neutral
+        moisture:
+          - moist
+        tone:
+          - relaxing
+          - toning
+        taste:
+          - astringent
+          - sour
+          - sweet
+      chinese:
+        temperature:
+          - warm
+        taste:
+          - sour
+          - sweet
+        channel:
+          - liver
+          - spleen
+          - stomach
     uses:
       - angina
       - heart disease
@@ -110,6 +141,19 @@ hawthorn:
       - decoction
       - tablets
       - infusion
+    dosage:
+      - tincture 1:5 in 40%, 2.5-5 ml in a little water up to 3 times a day
+      - flower and leaf infusion or berry decoction, 1.5-3.5 g a day, drunk hot in 3 doses
+    safety:
+      - a gentle, very safe tonic
+      - avoid in pregnancy; use only under a medical herbalist when breastfeeding
+      - heart conditions need medical diagnosis and care; do not use it instead of them
+    interactions:
+      - may add to blood pressure medication, heart medication and beta blockers
+      - avoid with nitrates and pde5 inhibitors
+      - do not take with heart prescriptions without expert supervision
+    contraindications:
+      - none known
   citation:
     - morgana-green-witch
     - cunningham-herbs
@@ -117,3 +161,5 @@ hawthorn:
     - chevallier-herbal-medicine
     - riteofritual-apothecary
     - aspca-plants
+    - herbalreality-herbs
+    - gbif-backbone

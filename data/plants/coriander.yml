@@ -1,4 +1,5 @@
 coriander:
+  botanical name: Coriandrum sativum
   type: misc
   planet: mars
   element: fire
@@ -54,10 +55,47 @@ coriander:
       - coumarins
       - phthalides
       - phenolic acids
-    key actions:
-      - carminative
-      - antispasmodic
-      - expectorant
+    herbal actions:
+      western:
+        - alterative
+        - carminative
+        - diaphoretic
+        - diuretic
+        - expectorant
+      ayurvedic:
+        - destroying worms
+        - enkindle digestion
+        - heart tonics
+        - skin disease curing
+        - stops digestive spasms
+    energetics:
+      western:
+        temperature:
+          - cool
+        moisture:
+          - dry
+        taste:
+          - astringent
+          - salty
+          - sweet
+      ayurvedic:
+        potency:
+          - cooling
+          - heating
+        taste:
+          - sweet
+        quality:
+          - light
+        dosha:
+          - kapha decreasing
+          - pitta decreasing
+          - vata decreasing
+        tissue:
+          - blood
+          - bone
+          - plasma
+        channel:
+          - nervous
     uses:
       - gas
       - bloating
@@ -72,8 +110,14 @@ coriander:
     preparations:
       - infusion
       - powder
+      - tincture
+    dosage:
+      - 1-30 g a day, or 3-15 ml a day of a 1:3 tincture in 45%
+    interactions:
+      - none known
   citation:
     - cunningham-herbs
     - kynes-correspondences
     - chevallier-herbal-medicine
     - aspca-plants
+    - herbalreality-herbs

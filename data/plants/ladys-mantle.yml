@@ -1,4 +1,5 @@
 lady's mantle:
+  botanical name: Alchemilla vulgaris
   parts used: flowers, leaves
   planet: venus
   element: water
@@ -26,10 +27,27 @@ lady's mantle:
       - tannins
       - a glycoside
       - salicylic acid
-    key actions:
-      - astringent
-      - wound healer
-      - progesterogenic
+    herbal actions:
+      western:
+        - anti-inflammatory
+        - antimicrobial
+        - antiseptic
+        - astringent
+        - reproductive tonic
+        - styptic
+        - uterine tonic
+        - vulnerary
+    energetics:
+      western:
+        temperature:
+          - cool
+        moisture:
+          - dry
+        tone:
+          - toning
+        taste:
+          - astringent
+          - bitter
     uses:
       - cuts and scrapes
       - heavy menstrual bleeding
@@ -39,7 +57,25 @@ lady's mantle:
       - endometriosis
       - diarrhea
       - gastroenteritis
+    preparations:
+      - infusion
+      - tincture
+      - extract
+      - decoction
+    dosage:
+      - tincture 1:5 in 25%, 2-4 ml in a little water up to 3 times a day
+      - fluid extract 1:1, 2-3 ml up to 3 times a day
+      - infusion, 2-4 g dried herb per cup steeped up to 15 minutes, 3 times a day
+    safety:
+      - well tolerated, but high doses can upset the stomach and long use may constipate
+      - avoid in pregnancy and breastfeeding unless guided by a medical herbalist
+    interactions:
+      - none known
+    contraindications:
+      - anaemia, except with caution and short term
   citation:
     - morgana-green-witch
     - kynes-correspondences
     - chevallier-herbal-medicine
+    - cunningham-herbs
+    - herbalreality-herbs

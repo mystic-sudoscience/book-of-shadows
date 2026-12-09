@@ -1,4 +1,5 @@
 st. john's wort:
+  botanical name: Hypericum perforatum
   type: herb & garden
   parts used: flowers
   planet: sun
@@ -84,6 +85,7 @@ st. john's wort:
     - midsummer's eve
     - summer solstice
   medicinal:
+    restriction: with caution
     parts used: flowering tops
     key constituents:
       - phloroglucinols
@@ -91,15 +93,34 @@ st. john's wort:
       - polycyclic diones
       - hypericin
       - flavonoids
-    key actions:
-      - antidepressant
-      - relieves anxiety
-      - antiviral
-      - wound healer
-      - anti-inflammatory
-      - sedative
-      - menopause support
-      - headache relief
+    herbal actions:
+      western:
+        - anti-inflammatory
+        - antibacterial
+        - antidepressant
+        - antimicrobial
+        - antispasmodic
+        - antiviral
+        - anxiolytic
+        - emmenagogue
+        - hepatic
+        - nervine
+        - neuroprotective
+        - sedative
+        - thymoleptic
+        - trophorestorative
+    energetics:
+      western:
+        temperature:
+          - warm
+        moisture:
+          - dry
+        tone:
+          - neutralising
+        taste:
+          - astringent
+          - bitter
+          - sweet
     uses:
       - depression
       - nervous exhaustion
@@ -122,6 +143,24 @@ st. john's wort:
       - cream
       - infusion
       - tincture
+      - extract
+      - decoction
+    dosage:
+      - tincture 1:5 in 40%, 2-4 ml 3 times a day
+      - fluid extract 1:1 in 25%, 2-4 ml a day
+      - infusion, 1-2 teaspoons dried herb per cup steeped up to 15 minutes, up to 3 times a day
+    safety:
+      - avoid in pregnancy and breastfeeding
+      - can make the skin sensitive to sunlight, especially when used on the skin or at large doses
+    interactions:
+      - speeds liver breakdown of many medicines and can make them less effective
+      - of special concern with immunosuppressants, blood thinners, oral contraceptives, and drugs for severe depression, epilepsy or heart disease
+      - can cause serotonin syndrome with other serotonergic drugs
+    contraindications:
+      - organ transplant
+      - hiv treatment with protease inhibitors
+      - bipolar disorder, schizophrenia or psychotic depression
+      - stop 2 weeks before surgery
   citation:
     - morgana-green-witch
     - cunningham-herbs
@@ -131,3 +170,4 @@ st. john's wort:
     - csu-poisonous-plants
     - nccih-herbs
     - aspca-plants
+    - herbalreality-herbs

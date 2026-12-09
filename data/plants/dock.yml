@@ -1,4 +1,5 @@
 dock:
+  botanical name: Rumex crispus, Rumex obtusifolius
   parts used: leaves, seeds, root
   planet: jupiter
   element: air, earth
@@ -29,18 +30,26 @@ dock:
   notes:
     - also known as yellow dock, curled dock.
   medicinal:
+    botanical name: Rumex crispus
     parts used: root
     key constituents:
       - anthraquinones
       - tannins
       - flavonoids
       - oxalates
-    key actions:
-      - laxative
-      - detoxifying
-      - increases bile flow
-      - liver support
-      - digestive support
+    herbal actions:
+      western:
+        - alterative
+        - anti-inflammatory
+        - antimicrobial
+        - antioxidant
+        - antirheumatic
+        - astringent
+        - bitter
+        - cholagogue and choleretic
+        - depurative
+        - hepatic
+        - laxative
     uses:
       - constipation
       - detoxification
@@ -48,6 +57,28 @@ dock:
       - eczema
       - fungal infections
       - arthritis
+    preparations:
+      - infusion
+      - decoction
+      - poultice
+      - food
+      - tincture
+      - extract
+      - capsules
+      - powder
+    dosage:
+      - root decoction, 5-10 g dried root a day
+      - root tincture 1:5, 1-4 ml 3 times a day; 1-2 ml a day for 6 weeks to build iron
+      - fluid extract 1:1, 2-4 ml 3 times a day
+      - powder or capsules, 0.8-2 g a day
+    safety:
+      - all parts are safe, but the leaf is high in oxalates; cook it in water and do not eat it to excess
+    interactions:
+      - heavy use may lower potassium, so take care with thiazide diuretics
+      - may add to stimulant laxatives
+    contraindications:
+      - bowel obstruction or inflammatory bowel disease, except under a medical herbalist
+      - pregnancy and breastfeeding
   citation:
     - morgana-green-witch
     - cunningham-herbs
@@ -56,3 +87,4 @@ dock:
     - csu-poisonous-plants
     - merck-vet-manual
     - aspca-plants
+    - herbalreality-herbs

@@ -1,4 +1,5 @@
 aloe:
+  botanical name: Aloe vera, Aloe spp.
   type: misc
   parts used: leaves, root
   planet: moon, venus
@@ -50,6 +51,7 @@ aloe:
       - bitter aloes restricted in some countries
       - contains aloin, which is toxic in large amounts
   medicinal:
+    botanical name: Aloe vera
     parts used: leaves, gel, dried leaf sap
     key constituents:
       - anthraquinones
@@ -59,11 +61,78 @@ aloe:
       - tannins
       - polysaccharides
       - aloectin b
-    key actions:
-      - wound healer
-      - emollient
-      - increases bile flow
-      - laxative
+    herbal actions:
+      western:
+        - analgesic
+        - anti-inflammatory
+        - antihyperglycaemic
+        - antimicrobial
+        - antiviral
+        - bitter
+        - cholagogue and choleretic
+        - demulcent
+        - immunomodulant
+        - laxative
+        - vulnerary
+      ayurvedic:
+        - enkindle digestion
+        - poison destroying
+        - promotes the menses
+        - rejuvenating
+        - stop bleeding
+        - strong laxative
+        - strong purgatives
+      chinese:
+        - drain fire
+        - expel parasites
+        - purgatives
+    energetics:
+      western:
+        temperature:
+          - cool
+        moisture:
+          - moist
+        tone:
+          - toning
+        taste:
+          - astringent
+          - bitter
+          - sweet
+      ayurvedic:
+        potency:
+          - cooling
+        taste:
+          - bitter
+          - sweet
+        quality:
+          - heavy
+          - slimy
+          - unctuous
+        dosha:
+          - kapha balancing
+          - pitta balancing
+          - vata balancing
+        tissue:
+          - blood
+          - bone
+          - fat
+          - muscle
+          - nervous
+          - plasma
+          - reproductive
+        channel:
+          - blood
+          - faeces
+          - female reproductive
+          - food
+      chinese:
+        temperature:
+          - cold
+        taste:
+          - bitter
+        channel:
+          - large intestine
+          - liver
     uses:
       - burns
       - sunburn
@@ -80,6 +149,36 @@ aloe:
       - juice
       - tincture
       - powder
+      - capsules
+      - extract
+      - infusion
+      - decoction
+    dosage:
+      - inner leaf gel or decolourised juice, adults only, 10-200 ml a day in ayurvedic practice
+      - leaf latex as a laxative, the smallest dose that softens the stool, powder 100-500 mg a day, short term only
+      - resin extract 1:10, 10-30 ml a week
+      - gel on the skin, apply twice a day or as needed
+    safety:
+      - the clear inner gel is well tolerated; the bitter yellow latex is a stimulant laxative
+      - do not use latex preparations for more than one to two weeks, as they can deplete potassium and calcium
+      - long-term or excessive use has been linked to kidney damage, malabsorption, bone loss and liver inflammation
+      - whole leaf extract is classed as possibly carcinogenic to humans
+      - patch test the gel on sensitive skin, as it can cause burning, itching or dermatitis
+      - do not take internally in pregnancy or breastfeeding except under medical supervision; topical gel is fine in pregnancy
+      - do not give by mouth to children under 10
+    interactions:
+      - latex speeds gut transit, so take it apart from other oral medicines
+      - low potassium from long-term use can strengthen digoxin and affect antiarrhythmic drugs
+      - adds to potassium loss from thiazide diuretics, corticosteroids and liquorice
+      - oral gel lowers blood sugar, so may add to diabetes medication
+      - stop oral aloe two weeks before surgery, as excess bleeding has been reported
+      - may inhibit liver enzymes that break down some drugs
+    contraindications:
+      - intestinal obstruction, inflammatory bowel disease, appendicitis or unexplained abdominal pain
+      - chronic constipation or haemorrhoids
+      - kidney disorders or severe dehydration
+      - pregnancy, trying to conceive and breastfeeding, for internal use
+      - children under 10, for internal use
   holidays:
     - lughnasadh
   citation:
@@ -88,3 +187,5 @@ aloe:
     - chevallier-herbal-medicine
     - pubchem
     - aspca-plants
+    - cunningham-herbs
+    - herbalreality-herbs

@@ -1,4 +1,5 @@
 chamomile:
+  botanical name: Matricaria chamomilla, Chamaemelum nobile
   type: herb & garden
   parts used: leaves, flowers
   planet: sun, venus
@@ -73,6 +74,7 @@ chamomile:
       - take on professional advice if using blood-thinning medication
       - do not use essential oil externally if pregnant
   medicinal:
+    botanical name: Matricaria chamomilla
     parts used: flower heads
     key constituents:
       - volatile oil
@@ -84,14 +86,35 @@ chamomile:
       - bitter glycosides
       - anthemic acid
       - coumarins
-    key actions:
-      - anti-inflammatory
-      - anti-allergenic
-      - antispasmodic
-      - relaxant
-      - carminative
-      - relieves anxiety
-      - digestive support
+    herbal actions:
+      western:
+        - analgesic
+        - anti-inflammatory
+        - antiemetic
+        - antimicrobial
+        - antioxidant
+        - antispasmodic
+        - anxiolytic
+        - bitter
+        - carminative
+        - diaphoretic
+        - nervine
+        - relaxant
+        - sedative
+        - stomachic
+        - vulnerary
+    energetics:
+      western:
+        temperature:
+          - cool
+        moisture:
+          - dry
+        tone:
+          - relaxing
+        taste:
+          - aromatic
+          - bitter
+          - sweet
     uses:
       - indigestion
       - heartburn
@@ -121,6 +144,24 @@ chamomile:
       - ointment
       - essential oil
       - tincture
+      - extract
+      - hydrosol
+      - decoction
+      - gargle
+      - wash
+    dosage:
+      - tincture 1:2 in 45%, 3-6 ml a day
+      - infusion, 6-12 g a day
+      - compresses, washes and gargles with 3-10% chamomile flowers
+    safety:
+      - very safe and well tolerated, including for children, in pregnancy and when breastfeeding
+      - rare allergic reactions, mostly from adulterated products; avoid with sensitivity to the daisy family
+      - can rarely cause contact dermatitis
+    interactions:
+      - weakly inhibits some liver enzymes, unlikely to matter clinically
+      - may in theory add to sedative drugs
+    contraindications:
+      - none known
   holidays:
     - summer solstice
     - walpurgis
@@ -131,3 +172,5 @@ chamomile:
     - chevallier-herbal-medicine
     - riteofritual-apothecary
     - aspca-plants
+    - cunningham-herbs
+    - herbalreality-herbs

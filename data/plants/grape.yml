@@ -1,4 +1,5 @@
 grape:
+  botanical name: Vitis vinifera
   type: herb & garden
   parts used: leaves, fruit
   planet: moon
@@ -40,11 +41,12 @@ grape:
       - vitamin b1
       - vitamin b2
       - vitamin c
-    key actions:
-      - astringent
-      - anti-inflammatory
-      - antioxidant
-      - laxative
+    herbal actions:
+      western:
+        - astringent
+        - anti-inflammatory
+        - antioxidant
+        - laxative
     uses:
       - diarrhea
       - heavy menstrual bleeding
@@ -62,3 +64,4 @@ grape:
     - morgana-green-witch
     - kynes-correspondences
     - chevallier-herbal-medicine
+    - cunningham-herbs

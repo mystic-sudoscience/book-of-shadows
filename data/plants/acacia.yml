@@ -1,4 +1,5 @@
 acacia:
+  botanical name: Senegalia senegal
   type: tree
   parts used: gum, bark, flowers
   planet: sun
@@ -59,3 +60,4 @@ acacia:
   citation:
     - cunningham-herbs
     - kynes-correspondences
+    - gbif-backbone

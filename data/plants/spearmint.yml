@@ -1,4 +1,5 @@
 spearmint:
+  botanical name: Mentha spicata
   planet: venus
   element: water
   zodiac sign: libra
@@ -44,12 +45,13 @@ spearmint:
   notes:
     - also known as garden mint.
   medicinal:
-    key actions:
-      - amphoteric
-      - digestive support
-      - respiratory support
-      - nervine
-      - flavoring agent
+    herbal actions:
+      western:
+        - amphoteric
+        - digestive tonic
+        - nervine
+    uses:
+      - respiratory problems
   citation:
     - cunningham-herbs
     - kynes-correspondences

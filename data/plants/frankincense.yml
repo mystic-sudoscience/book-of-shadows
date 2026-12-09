@@ -1,4 +1,5 @@
 frankincense:
+  botanical name: Boswellia sacra
   type: misc
   planet: sun
   element: fire
@@ -60,6 +61,105 @@ frankincense:
     - love
     - psychic ability
     - purification
+  medicinal:
+    herbal actions:
+      western:
+        - analgesic
+        - anti-inflammatory
+        - antidepressant
+        - antimicrobial
+        - antioxidant
+        - astringent
+        - expectorant
+        - immunomodulant
+        - nervine
+        - relaxant
+        - stimulant
+        - thymoleptic
+        - trophorestorative
+        - vulnerary
+      ayurvedic:
+        - aphrodisiac
+        - bone mending
+        - heart tonics
+        - moves vitality downwards
+        - pain relieving
+        - scraping wastes
+      chinese:
+        - aromatically transform damp
+        - calm the shen
+        - dispel wind-damp
+        - nourish the heart and calm the spirit
+        - tonify the blood
+        - tonify the qi
+        - treat cough and stop wheezing
+        - warm and transform phlegm-cold
+    energetics:
+      western:
+        temperature:
+          - warm
+        moisture:
+          - dry
+        tone:
+          - relaxing
+          - toning
+        taste:
+          - aromatic
+          - astringent
+      ayurvedic:
+        potency:
+          - cooling
+          - heating
+        taste:
+          - astringent
+          - bitter
+          - pungent
+        quality:
+          - dry
+          - light
+        dosha:
+          - kapha decreasing
+          - vata decreasing
+        tissue:
+          - blood
+          - fat
+          - nervous
+          - plasma
+          - reproductive
+        channel:
+          - nervous
+          - reproductive
+      chinese:
+        temperature:
+          - neutral
+          - warm
+        taste:
+          - astringent
+          - bitter
+        channel:
+          - bladder
+          - heart
+          - lung
+          - san jiao
+    preparations:
+      - inhalation
+      - capsules
+      - hydrosol
+      - oil
+    dosage:
+      - diffuser, 2-4 drops of essential oil in water
+      - massage oil, 2% in a carrier oil; liniment, 3-10%
+      - capsule, 2-3 drops of oil in olive oil
+      - hydrosol, 1 tablespoon in hot water up to 3 times a day
+    safety:
+      - mainly used on the skin or inhaled as essential oil; no known toxicity
+      - oxidised oil can irritate the skin
+    interactions:
+      - none known for this species; some caution may be wise as related boswellia species have shown lab interactions
+    contraindications:
+      - pregnancy, and use with babies and children, according to some sources
   citation:
     - cunningham-herbs
     - kynes-correspondences
+    - herbalreality-herbs
+    - gbif-backbone

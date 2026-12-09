@@ -1,4 +1,5 @@
 ash:
+  botanical name: Fraxinus excelsior, Fraxinus americana
   type: tree
   parts used: leaves, bark
   planet: sun
@@ -66,6 +67,7 @@ ash:
   notes:
     - burn ash at yule for a prosperous new year
   medicinal:
+    botanical name: Fraxinus excelsior
     parts used: leaves, bark, seeds
     key constituents:
       - flavonoids
@@ -73,11 +75,11 @@ ash:
       - mucilage
       - triterpenes
       - iridoids
-    key actions:
-      - tonic
-      - astringent
-      - laxative
-      - diuretic
+    herbal actions:
+      western:
+        - astringent
+        - laxative
+        - diuretic
     uses:
       - fevers
       - constipation
@@ -89,3 +91,4 @@ ash:
     - morgana-green-witch
     - kynes-correspondences
     - chevallier-herbal-medicine
+    - cunningham-herbs

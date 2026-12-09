@@ -1,4 +1,5 @@
 blackberry:
+  botanical name: Rubus villosus
   type: herb & garden
   parts used: leaves, fruit
   planet: venus
@@ -48,6 +49,7 @@ blackberry:
     - lughnasadh
     - mabon
   medicinal:
+    botanical name: Rubus fruticosus
     parts used: leaves, berries
     key constituents:
       - tannins
@@ -56,10 +58,21 @@ blackberry:
       - anthocyanins
       - pectin
       - vitamin c
-    key actions:
-      - astringent
-      - antioxidant
-      - anti-inflammatory
+    herbal actions:
+      western:
+        - anti-inflammatory
+        - antimicrobial
+        - antioxidant
+        - antispasmodic
+        - astringent
+        - carminative
+        - depurative
+        - diuretic
+        - galactagogue
+        - immunomodulant
+        - stomachic
+        - uterine tonic
+        - vulnerary
     uses:
       - gingivitis
       - mouth ulcers
@@ -71,7 +84,20 @@ blackberry:
       - mouthwash
       - gargle
       - decoction
+      - infusion
+      - tincture
+    dosage:
+      - tincture 1:5 in 40%, 3-5 ml up to 3 times a day
+      - infusion, 1-4.5 g dried leaf in 150 ml boiling water steeped up to 15 minutes, 3 times a day
+    safety:
+      - little information on safety in pregnancy and breastfeeding, so use with caution
+    interactions:
+      - none known
+    contraindications:
+      - none known
   citation:
     - morgana-green-witch
     - kynes-correspondences
     - chevallier-herbal-medicine
+    - cunningham-herbs
+    - herbalreality-herbs

@@ -1,4 +1,5 @@
 cinnamon:
+  botanical name: Cinnamomum verum
   type: misc
   parts used: leaves, bark
   planet: sun
@@ -80,6 +81,7 @@ cinnamon:
       - do not take essential oil internally
       - avoid large amounts if pregnant
   medicinal:
+    botanical name: Cinnamomum spp.
     parts used: inner bark, essential oil
     key constituents:
       - volatile oil
@@ -89,15 +91,80 @@ cinnamon:
       - procyanidins
       - coumarins
       - mucilage
-    key actions:
-      - stimulant
-      - carminative
-      - lowers blood sugar
-      - antimicrobial
-      - antifungal
-      - digestive support
-      - supports circulation
-      - antiemetic
+    herbal actions:
+      western:
+        - antihyperglycaemic
+        - antimicrobial
+        - antioxidant
+        - antipyretic
+        - antirheumatic
+        - antispasmodic
+        - astringent
+        - carminative
+        - diaphoretic
+        - expectorant
+        - galactagogue
+        - nervine
+        - stimulant
+        - stomachic
+      ayurvedic:
+        - enkindle digestion
+        - heart tonics
+        - reproductive strength increasing
+        - strengthening
+      chinese:
+        - invigorate the blood
+        - release the exterior
+        - warm the interior and expel cold
+    energetics:
+      western:
+        temperature:
+          - hot
+        moisture:
+          - dry
+        tone:
+          - toning
+        taste:
+          - astringent
+          - bitter
+          - pungent
+          - sweet
+      ayurvedic:
+        potency:
+          - heating
+        taste:
+          - sweet
+        quality:
+          - dry
+          - unctuous
+        dosha:
+          - kapha decreasing
+          - pitta increasing
+          - vata decreasing
+        tissue:
+          - blood
+          - fat
+          - muscle
+          - nervous
+          - plasma
+          - reproductive
+        channel:
+          - nervous
+          - reproductive
+      chinese:
+        temperature:
+          - hot
+          - warm
+        taste:
+          - acrid
+          - sweet
+        channel:
+          - bladder
+          - heart
+          - kidney
+          - liver
+          - lung
+          - spleen
     uses:
       - colds
       - flu
@@ -118,6 +185,13 @@ cinnamon:
       - tincture
       - powder
       - essential oil
+      - decoction
+    dosage:
+      - dried bark, 1.5-8 g a day; medicinal doses are higher than food amounts
+      - tincture 1:3 in 45%, 2-4 ml up to twice a day in a little water
+    safety:
+      - safe as a cooking spice
+      - avoid large amounts of cassia cinnamon, which is high in coumarin
   citation:
     - morgana-green-witch
     - cunningham-herbs
@@ -125,3 +199,4 @@ cinnamon:
     - chevallier-herbal-medicine
     - riteofritual-apothecary
     - aspca-plants
+    - herbalreality-herbs

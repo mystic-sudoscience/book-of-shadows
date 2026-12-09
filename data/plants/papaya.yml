@@ -1,4 +1,5 @@
 papaya:
+  botanical name: Carica papaya
   planet: moon
   element: water
   zodiac sign: cancer
@@ -20,14 +21,15 @@ papaya:
       - papain
       - chymopapain
       - alkaloid carpaine
-    key actions:
-      - digestive support
-      - laxative
-      - expels worms
-      - anti-inflammatory
-      - antioxidant
-      - liver support
-      - lowers blood sugar
+    herbal actions:
+      western:
+        - digestive tonic
+        - laxative
+        - anthelmintic
+        - anti-inflammatory
+        - antioxidant
+        - hepatic
+        - antihyperglycaemic
     uses:
       - weak digestion
       - cuts and scrapes

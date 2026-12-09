@@ -1,4 +1,5 @@
 motherwort:
+  botanical name: Leonurus cardiaca
   planet: venus, moon
   element: water
   zodiac sign: leo
@@ -13,10 +14,66 @@ motherwort:
     - nurture
     - protection
   medicinal:
-    key actions:
-      - regulates heart rhythm
-      - lowers blood pressure
-      - sedative
-      - vasodilator
+    herbal actions:
+      western:
+        - analgesic
+        - antidepressant
+        - antimicrobial
+        - antispasmodic
+        - antitussive
+        - astringent
+        - bitter
+        - emmenagogue
+        - hepatic
+        - nervine
+        - thymoleptic
+        - uterine tonic
+      ayurvedic:
+        - cleanses the blood
+        - fever alleviating
+        - heart tonics
+        - sleep inducing
+      chinese:
+        - clear heat and relieve toxicity
+        - cool the blood
+        - drain dampness
+    energetics:
+      western:
+        temperature:
+          - cool
+        moisture:
+          - dry
+        tone:
+          - relaxing
+        taste:
+          - aromatic
+          - bitter
+          - pungent
+      chinese:
+        temperature:
+          - cool
+        taste:
+          - acrid
+          - bitter
+        channel:
+          - kidney
+          - liver
+          - spleen
+    preparations:
+      - tincture
+      - infusion
+      - decoction
+    dosage:
+      - tincture 1:5 in 25%, 6-18 ml a day
+      - infusion, 2-4 g dried herb per cup steeped up to 10 minutes, drunk hot 3 times a day
+    safety:
+      - safe and well tolerated at recommended doses
+      - avoid in early pregnancy; consult a herbalist about any use in pregnancy
+      - may increase menstrual flow
+    interactions:
+      - may in theory add to sedatives
+    contraindications:
+      - heavy menstrual bleeding, with caution
   citation:
     - riteofritual-apothecary
+    - herbalreality-herbs

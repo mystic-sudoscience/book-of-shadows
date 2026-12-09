@@ -1,0 +1,652 @@
+# Herbal actions by tradition, from Herbal Reality (bibliography: herbalreality-herbs).
+# A plant's medicinal `herbal actions` lists keys from this file. See README.md.
+western:
+  adaptogen:
+    - build resilience to physical, emotional and environmental stress
+    - improve stamina and reduce fatigue
+    - support low energy and immunity
+  alterative:
+    - restore systemic health by supporting metabolism, tissue function and waste elimination
+    - enhance elimination through the liver, kidneys, lungs, bowel and lymph
+    - stimulate digestion and lymph flow
+    - used for chronic skin and immune conditions
+  amphoteric:
+    - normalise an organ's function in whichever direction is needed
+    - promote hormonal balance
+    - can raise or lower functions such as blood pressure
+  analgesic:
+    - relieve pain without loss of consciousness
+    - reduce inflammation or dampen pain signalling
+    - used internally or on the skin for acute and chronic pain
+  anthelmintic:
+    - expel parasitic worms
+    - paralyse parasites or stop them attaching
+    - disrupt parasite metabolism
+  anti-inflammatory:
+    - reduce inflammation
+    - block enzymes that make inflammatory mediators
+    - often antioxidant as well
+  antiallergic:
+    - calm allergic and hypersensitivity reactions
+    - stabilise mast cells and lower histamine release
+    - used for hay fever, asthma, eczema and hives
+  antibacterial:
+    - kill or stop the growth of harmful bacteria
+    - used for respiratory, urinary and gut infections
+  antidepressant:
+    - ease depression and low mood
+    - increase availability of mood-regulating neurotransmitters
+    - help balance stress hormones
+  antiemetic:
+    - prevent or reduce nausea and vomiting
+    - calm the vomiting reflex
+    - used for nausea in illness and pregnancy
+  antifungal:
+    - kill or stop the growth of yeasts and moulds
+    - break down fungal biofilms
+    - used for thrush, ringworm and athlete's foot
+  antihyperglycaemic:
+    - lower blood sugar
+    - improve insulin release and sensitivity
+    - used for metabolic syndrome, diabetes and pcos
+  antihyperlipidaemic:
+    - lower blood cholesterol and triglycerides
+    - promote bile flow and fat metabolism
+    - support heart health
+  antihypertensive:
+    - lower high blood pressure
+    - relax blood vessels and promote fluid loss
+    - support the heart and circulation
+  antimicrobial:
+    - inhibit bacteria, fungi and viruses
+    - support immune defence
+    - protect against skin, respiratory, gut and urinary infections
+  antioxidant:
+    - protect cells from free radical damage
+    - reduce oxidative stress and inflammation
+    - support heart, brain and immune health
+  antiproliferative:
+    - slow abnormal or rapid cell growth
+    - promote the death of damaged cells
+    - used for growths such as warts, cysts and psoriasis
+  antipruritic:
+    - relieve itching
+    - soothe irritated, inflamed skin
+    - usually applied externally
+  antipyretic:
+    - help bring down a fever
+    - regulate body temperature through sweating and circulation
+    - reduce inflammatory causes of fever
+  antirheumatic:
+    - relieve joint pain, stiffness and swelling
+    - reduce inflammation and support circulation to the joints
+    - help clear metabolic waste
+  antiseptic:
+    - prevent infection by suppressing microbes
+    - often applied to cuts, skin infections and gum infections
+  antispasmodic:
+    - relax smooth muscle spasms
+    - ease cramping in the gut, bladder and uterus
+    - used for colic, period pain and tension
+  antitussive:
+    - calm the urge to cough
+    - soothe irritated airways and relax the bronchi
+    - best for dry, unproductive coughs
+  antiviral:
+    - interfere with viruses entering and replicating in cells
+    - stimulate immune activity
+    - aid recovery from viral infection
+  anxiolytic:
+    - ease anxiety, tension and restlessness
+    - calm the stress response
+    - used for anxiety, insomnia, burnout and pms
+  aphrodisiac:
+    - increase sexual desire and potency
+    - improve blood flow and support sex hormones
+    - build stamina
+  astringent:
+    - tighten and tone tissues
+    - reduce secretions, discharge and bleeding
+    - form a protective layer that aids healing
+    - used for diarrhoea and minor wounds
+  bitter:
+    - stimulate saliva, stomach acid and bile
+    - improve appetite and nutrient absorption
+    - cooling in nature
+  bronchodilator:
+    - relax and widen the airways
+    - ease breathing
+    - used for asthma and congestion
+  cardiotonic:
+    - strengthen the force of the heartbeat
+    - steady heart rhythm
+    - support circulation
+  carminative:
+    - relieve gas, bloating and gut spasms
+    - relax the smooth muscle of the gut
+    - often aromatic and gently warming
+  cholagogue and choleretic:
+    - increase bile production in the liver and its release from the gallbladder
+    - aid fat digestion and elimination
+    - avoid with blocked bile ducts, painful gallstones or acute liver failure
+  circulatory stimulant:
+    - increase blood flow, especially to the extremities
+    - improve delivery of oxygen and nutrients
+    - used for cold constitutions and poor circulation
+  demulcent:
+    - soothe, moisten and protect irritated tissues
+    - coat mucous membranes with mucilage
+    - used for sore throats, burns and gastritis
+  depurative:
+    - support detoxification and elimination of waste
+    - promote lymph, liver and kidney function
+    - used for chronic skin and joint conditions
+  diaphoretic:
+    - promote sweating by bringing blood to the skin
+    - help relieve fevers
+    - support elimination through the skin
+  digestive tonic:
+    - strengthen and normalise digestion
+    - support the stomach, liver and gallbladder
+    - used for bloating, sluggish digestion and poor appetite
+  diuretic:
+    - increase urine flow
+    - reduce fluid retention
+    - support urinary health and elimination of waste
+  emmenagogue:
+    - stimulate or promote menstruation
+    - increase blood flow to the pelvis
+    - used for absent, painful or irregular periods
+  emollient:
+    - soften and protect the skin
+    - help the skin hold moisture
+    - used for dry, itchy or inflamed skin
+  expectorant:
+    - help clear mucus from the airways
+    - thin sticky mucus so it is easier to cough up
+  febrifuge:
+    - reduce fever
+    - promote heat loss through sweating
+    - aid recovery from acute infection
+  galactagogue:
+    - increase breast milk supply
+    - support the hormones of milk production
+  hepatic:
+    - support liver function and repair
+    - aid detoxification and metabolism
+    - often bitter, promoting bile flow
+  hepatoprotective:
+    - protect the liver from damage
+    - reduce oxidative stress and inflammation in the liver
+    - support liver cell regeneration
+  immunomodulant:
+    - rebalance the immune system, boosting it when weak and calming it when overactive
+    - used for chronic immune conditions
+  laxative:
+    - promote bowel movements and relieve constipation
+    - range from gentle to bulk-forming to stimulant
+  lymphatic:
+    - promote lymph flow
+    - reduce tissue congestion
+    - support immunity and recovery from infection
+  nervine:
+    - soothe and nourish the nervous system
+    - calm physical and emotional tension
+    - support emotional balance
+  neuroprotective:
+    - protect nerve cells from damage and degeneration
+    - support memory and cognition
+  nootropic:
+    - enhance memory, learning and mental clarity
+    - improve blood flow to the brain
+  nutritive:
+    - supply vitamins, minerals and other nutrients
+    - nourish tissues and restore vitality
+    - used for deficiency, fatigue and convalescence
+  relaxant:
+    - ease physical and mental tension
+    - relieve muscle spasms
+    - promote restful sleep
+  renal tonic:
+    - strengthen and protect the kidneys
+    - support fluid balance and waste elimination
+  reproductive tonic:
+    - nourish and strengthen the reproductive organs
+    - support menstrual health, fertility and libido
+  rubefacient:
+    - draw blood to the skin when applied externally
+    - create warmth and redness
+    - relieve muscle and joint pain
+  sedative:
+    - calm the central nervous system
+    - reduce excitability and anxiety
+    - aid sleep
+  stimulant:
+    - increase energy, alertness and performance
+    - stimulate the nervous system and circulation
+  stomachic:
+    - stimulate appetite
+    - support healthy digestion
+    - used for poor appetite and sluggish digestion
+  styptic:
+    - stop bleeding when applied locally
+    - contract tissues and blood vessels
+  thymoleptic:
+    - lift the mood and spirits
+    - counter low mood and depressive states
+  trophorestorative:
+    - nourish and restore a specific organ or tissue
+    - restore vitality after prolonged stress
+  uterine tonic:
+    - strengthen and tone the uterus
+    - support reproductive health through all life stages
+    - ease menstrual pain
+  vasodilator:
+    - widen blood vessels
+    - increase circulation and lower blood pressure
+  venotonic:
+    - strengthen and tone the veins
+    - improve venous circulation
+    - used for varicose veins and haemorrhoids
+  vermifuge:
+    - expel worms from the gut
+  vulnerary:
+    - promote wound healing, internally and externally
+    - repair tissue and help prevent infection
+ayurvedic:
+  aphrodisiac:
+    sanskrit: vajikarana
+    description:
+      - increase sexual desire and vitality
+      - strengthen the reproductive organs and stamina
+      - nourish reproductive tissue
+  binding:
+    sanskrit: stambhana
+    description:
+      - arrest excess flow such as bleeding, sweating, diarrhoea or mucus
+      - drying, cooling and astringent
+      - can aggravate vata when overused
+  bone mending:
+    sanskrit: sandhaniya
+    description:
+      - support healing of fractures and damaged bone
+      - improve circulation to injured areas
+  catalysing:
+    sanskrit: yogavahi
+    description:
+      - enhance and direct the action of other herbs
+      - improve absorption and tissue penetration
+  cathartics:
+    sanskrit: rechana
+    description:
+      - strongly clear the bowels
+      - used for excess kapha or pitta
+  cleanses the blood:
+    sanskrit: rakta shodhana, rakta prasadana
+    description:
+      - purify the blood tissue
+      - cool and calm heat-driven inflammation in the blood
+  clear the head:
+    sanskrit: shirovirechana
+    description:
+      - clear the nose, sinuses and head of excess kapha
+      - relieve congestion and sharpen the senses
+  cools burning:
+    sanskrit: daha prasamana
+    description:
+      - relieve burning sensations from excess pitta
+      - cool heat in the blood, skin and gut
+  destroying worms:
+    sanskrit: krumighna
+    description:
+      - clear worms and pathogens from the gut and blood
+      - reduce kapha and pitta
+  drying action:
+    sanskrit: grahi
+    description:
+      - dry excess moisture
+      - firm loose stools and reduce mucus
+      - strengthen digestion and absorption
+  enhance complexion:
+    sanskrit: varnya
+    description:
+      - improve the radiance and lustre of the skin
+      - cool and nourish the blood
+      - used for blemishes and burning skin
+  enkindle digestion:
+    sanskrit: dipaniya
+    description:
+      - kindle the digestive fire
+      - help digest food more efficiently
+      - reduce kapha and vata, increase pitta
+  eyesight improver:
+    sanskrit: chakshushya
+    description:
+      - nourish and strengthen the eyes
+      - soothe heat in the eyes
+  fever alleviating:
+    sanskrit: jwarahara
+    description:
+      - reduce fever
+      - clear heat by pacifying pitta
+  heart tonics:
+    sanskrit: hridaya
+    description:
+      - nourish and protect the heart
+      - calm stress
+      - support the emotional heart
+  help breathing:
+    sanskrit: swasahara
+    description:
+      - open the airways and reduce congestion
+      - ease breathing difficulty
+  increase lactation:
+    sanskrit: stanya janana
+    description:
+      - increase breast milk
+      - nourish plasma tissue
+      - can increase kapha in excess
+  intoxicating:
+    sanskrit: madakari
+    description:
+      - cloud the mind and cause intoxication
+      - increase tamas, or mental dullness
+  life-bringing:
+    sanskrit: jeevaniya
+    description:
+      - enhance vitality, strength and longevity
+      - nourish plasma tissue
+      - calm vata and pitta
+  moves vitality downwards:
+    sanskrit: anuloma
+    description:
+      - support the downward movement of vata
+      - ease gas and abdominal tension
+      - gently encourage bowel movements
+  nourishing:
+    sanskrit: brmhaniya
+    description:
+      - build and nourish tissues
+      - restore depleted vitality and ojas
+      - calm vata
+  pain relieving:
+    sanskrit: vedana sthapana
+    description:
+      - relieve pain
+      - pacify aggravated vata
+      - reduce inflammation
+  poison destroying:
+    sanskrit: vishaghna
+    description:
+      - neutralise toxins
+      - clear heat and purify the blood
+      - calm pitta
+  prevents miscarriage:
+    sanskrit: praja sthapana
+    description:
+      - support the continuation of pregnancy
+      - strengthen and nourish the uterus
+      - calm vata in the pelvis
+  promotes the menses:
+    sanskrit: artava janana
+    description:
+      - stimulate and regulate menstrual flow
+      - clear stagnation in the pelvis
+  purify breast milk:
+    sanskrit: stanya shodhana
+    description:
+      - purify breast milk
+      - calm pitta in the lactation channels
+  reducing hemorrhoids:
+    sanskrit: arsoghna
+    description:
+      - reduce swelling and congestion of haemorrhoids
+      - improve circulation and digestion
+  rejuvenating:
+    sanskrit: rasayani
+    description:
+      - rejuvenate tissues and promote longevity
+      - strengthen immunity
+      - clear metabolic waste
+  reproductive strength increasing:
+    sanskrit: shukrala
+    description:
+      - nourish reproductive tissue in all sexes
+      - support fertility
+      - build ojas
+  scraping wastes:
+    sanskrit: lekhaniya
+    description:
+      - scrape away accumulated waste
+      - reduce kapha and ama
+  skin disease curing:
+    sanskrit: kushtaghna
+    description:
+      - treat skin disorders
+      - purify the blood and calm pitta
+      - ease heat, itching and irritation
+  sleep inducing:
+    sanskrit: nidrajnana
+    description:
+      - promote deep, restorative sleep
+      - calm the nervous system, vata and pitta
+  sperm increasing:
+    sanskrit: shukra janana
+    description:
+      - increase sperm production
+      - strengthen reproductive tissue
+  stop allergies:
+    sanskrit: udara prasamana
+    description:
+      - calm allergic reactions
+      - balance pitta and kapha
+  stop bleeding:
+    sanskrit: shonita sthapana
+    description:
+      - stop bleeding
+      - strengthen vessel walls
+      - cool heat-driven bleeding
+  stop coughing:
+    sanskrit: kasahara
+    description:
+      - soothe coughing and clear mucus
+      - calm airway irritation
+  stop diarrhoea:
+    sanskrit: purisha sangrahaniya
+    description:
+      - firm loose stools
+      - strengthen digestion without aggravating vata
+  stop hiccoughs:
+    sanskrit: hikka nigrahana
+    description:
+      - relieve hiccups
+      - calm spasms of the diaphragm
+  stop itching:
+    sanskrit: kandughna
+    description:
+      - relieve itching
+      - soothe hypersensitive skin
+  stops digestive spasms:
+    sanskrit: shula prasamana
+    description:
+      - relieve colic and abdominal cramps
+      - calm vata in the gut
+      - disperse gas
+  stops nausea:
+    sanskrit: chhardi nigrahana
+    description:
+      - reduce nausea and vomiting
+      - settle the stomach
+  strengthening:
+    sanskrit: balya
+    description:
+      - build strength and resilience
+      - nourish depleted tissues
+      - used for weakness and convalescence
+  strong laxative:
+    sanskrit: virechana
+    description:
+      - purge the bowels downward
+      - clear excess pitta and ama from the gut and liver
+  strong purgatives:
+    sanskrit: bhedaniya
+    description:
+      - forcefully empty the bowels
+      - clear deep pitta and bile congestion
+  throat soothing:
+    sanskrit: kanthya
+    description:
+      - soothe the throat and voice
+      - relieve dryness and irritation
+  tissue scrubbing:
+    sanskrit: chedana
+    description:
+      - draw out toxins lodged deep in the tissues
+      - penetrating and mobilising
+  toxin digester:
+    sanskrit: pachana
+    description:
+      - digest ama, the residue of incomplete digestion
+      - clear sluggishness in the gut
+  urine increasing:
+    sanskrit: mutravirechana
+    description:
+      - increase urine flow
+      - reduce fluid retention
+      - clear excess pitta
+chinese:
+  aromatically transform damp:
+    pinyin: fang xiang hua shi
+    description:
+      - dry and disperse dampness with fragrant herbs
+      - strengthen the spleen's transforming function
+      - avoid long-term use where yin or fluids are deficient
+  astringents to stabilise and bind:
+    pinyin: gu se
+    description:
+      - restrain abnormal loss of qi, blood, essence and fluids
+      - stop excess sweating, diarrhoea, urination and discharge
+      - avoid while pathogens are present
+  calm the shen:
+    pinyin: an shen
+    description:
+      - settle a disturbed spirit
+      - ease restlessness, anxiety, palpitations and insomnia
+  calms the foetus:
+    - calm a restless foetus
+    - may signal threatened miscarriage, so consult a primary care provider
+  clear heat and dry damp:
+    pinyin: qing re, zhao shi
+    description:
+      - clear damp-heat
+      - treat hot, painful swellings, infections and jaundice
+      - bitter, cold and drying
+  clear heat and relieve toxicity:
+    pinyin: qing re, re du
+    description:
+      - clear toxic heat
+      - treat abscesses, boils, ulcers and suppurative infections
+  cool and transform phlegm-heat:
+    pinyin: qing re, hua tan re
+    description:
+      - clear thick, yellow or green phlegm that is hard to cough up
+      - cold in nature
+  cool the blood:
+    pinyin: liang xue
+    description:
+      - clear heat that has reached the blood level
+      - treat severe fevers and heat-driven bleeding
+      - often nourish yin
+  dispel wind-damp:
+    pinyin: qu feng shi
+    description:
+      - clear pathogens from the muscles and joints
+      - relieve pain, stiffness and numbness
+  drain dampness:
+    pinyin: xie shi
+    description:
+      - promote urination and leach out dampness
+      - reduce oedema and damp-heat
+  drain fire:
+    pinyin: xie huo
+    description:
+      - clear severe heat
+      - treat high fever, strong thirst and irritability
+  expel parasites:
+    pinyin: qu chong
+    description:
+      - expel internal and external parasites
+  extinguish wind and stop tremors:
+    pinyin: xi feng, zhi jing
+    description:
+      - subdue internal wind
+      - ease tremors, dizziness, twitches and seizures
+  invigorate the blood:
+    pinyin: huo xue
+    description:
+      - move the blood and disperse stasis
+      - treat fixed, stabbing pain and clotted bleeding
+  nourish the heart and calm the spirit:
+    pinyin: yang xin an shen
+    description:
+      - nourish heart blood and yin
+      - ease restlessness, anxiety, palpitations and insomnia
+  purgatives:
+    pinyin: gong xia
+    description:
+      - drain downward through the bowels
+      - clear constipation and expel pathogens
+  regulate the qi:
+    pinyin: li qi
+    description:
+      - move stagnant qi and restore its normal flow
+      - ease chest, liver and digestive complaints
+  release the exterior:
+    pinyin: jie biao
+    description:
+      - expel pathogens from the surface of the body
+      - treat fever, chills, headache and congestion
+      - often promote sweating
+  relieve food stagnation:
+    pinyin: xiao shi
+    description:
+      - clear food stuck in the digestive tract
+      - ease distension, bad breath, nausea and gas
+  stop bleeding:
+    pinyin: zhi xue
+    description:
+      - stop internal and external bleeding
+  tonify the blood:
+    pinyin: yang xue
+    description:
+      - treat blood deficiency with pallor, dizziness, palpitations and scanty periods
+  tonify the qi:
+    pinyin: bu qi
+    description:
+      - strengthen weak qi, especially of the lungs and spleen
+      - ease fatigue, breathlessness and poor appetite
+  tonify the yang:
+    pinyin: bu yang
+    description:
+      - warm and strengthen kidney yang
+      - ease exhaustion, cold limbs and a weak lower back
+  tonify the yin:
+    pinyin: bu yin
+    description:
+      - nourish depleted yin
+      - ease dryness, thirst, night sweats and hot flushes
+  treat cough and stop wheezing:
+    pinyin: zhi ke, ping chuan
+    description:
+      - open and moisten the lungs
+      - direct qi downward to calm cough and wheezing
+  warm and transform phlegm-cold:
+    pinyin: wen, hua tan han
+    description:
+      - resolve cold, watery phlegm
+      - warm and dry the lungs and digestion
+  warm the interior and expel cold:
+    pinyin: wen li, qu han
+    description:
+      - expel cold from the organs
+      - ease cold abdominal pain, diarrhoea and cold limbs

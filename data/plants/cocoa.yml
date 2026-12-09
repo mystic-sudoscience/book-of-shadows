@@ -1,4 +1,5 @@
 cocoa:
+  botanical name: Theobroma cacao
   parts used: seeds, nibs, powder
   planet: venus, earth, moon, mars, saturn
   element: water, earth, fire
@@ -46,5 +47,45 @@ cocoa:
       - generally safe for humans as food; contains caffeine and theobromine
       - consult a professional before using medicinally
       - toxic to dogs and cats (theobromine); dark chocolate and cocoa powder are the most dangerous
+  medicinal:
+    herbal actions:
+      western:
+        - antioxidant
+        - bitter
+        - cardiotonic
+        - circulatory stimulant
+        - diuretic
+        - emollient
+        - nootropic
+        - nutritive
+        - vasodilator
+    energetics:
+      western:
+        temperature:
+          - warm
+        moisture:
+          - moist
+        tone:
+          - toning
+        taste:
+          - astringent
+          - bitter
+          - sweet
+    preparations:
+      - tincture
+      - powder
+      - food
+    dosage:
+      - as dark chocolate, nibs or powder, up to 30 g a day for medicinal use
+      - about 42 g raw cacao for a ceremonial dose, taken only occasionally
+    safety:
+      - safe in food amounts; it contains caffeine, so keep total caffeine under 400 mg a day, or 200 mg in pregnancy
+      - large amounts can trigger migraine, anxiety, insomnia and palpitations
+      - avoid large amounts in pregnancy and in children, due to possible lead and cadmium
+    interactions:
+      - may in theory interact with ace inhibitors, alcohol, adenosine, anticoagulants, blood pressure drugs and beta agonists
+    contraindications:
+      - none known
   citation:
     - awesomeon20-herbs
+    - herbalreality-herbs

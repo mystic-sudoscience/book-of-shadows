@@ -1,4 +1,5 @@
 chicory:
+  botanical name: Cichorium intybus
   parts used: flowers, stems, leaves, root, seeds
   planet: sun
   element: earth
@@ -18,10 +19,32 @@ chicory:
       - polyynes
       - essential oil
       - sesquiterpene lactones
-    key actions:
-      - bitter
-      - liver support
-      - laxative
+    herbal actions:
+      western:
+        - anti-inflammatory
+        - antipyretic
+        - antirheumatic
+        - astringent
+        - bitter
+        - cholagogue and choleretic
+        - depurative
+        - diuretic
+        - galactagogue
+        - hepatic
+        - hepatoprotective
+        - laxative
+        - stomachic
+    energetics:
+      western:
+        temperature:
+          - cool
+        moisture:
+          - dry
+        tone:
+          - toning
+        taste:
+          - astringent
+          - bitter
     uses:
       - liver support
       - digestive problems
@@ -30,6 +53,20 @@ chicory:
       - constipation
     preparations:
       - infusion
+      - tincture
+      - capsules
+      - decoction
+    dosage:
+      - best taken before meals
+      - dried root, 3-6 g a day
+      - infusion, 6 g chopped root per 200 ml water
+      - tincture, 2-4 ml a day for up to 3 weeks, then a break of at least a week before repeating
+    interactions:
+      - avoid with warfarin, salicylates and other anticoagulants
+    contraindications:
+      - pregnancy and breastfeeding
   citation:
     - morgana-green-witch
     - chevallier-herbal-medicine
+    - cunningham-herbs
+    - herbalreality-herbs

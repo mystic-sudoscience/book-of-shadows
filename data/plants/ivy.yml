@@ -1,4 +1,5 @@
 ivy:
+  botanical name: Hedera helix, Hedera spp.
   type: herb & garden
   parts used: leaves, stems
   planet: saturn
@@ -53,6 +54,8 @@ ivy:
     notes:
       - fresh leaves can irritate the skin
   medicinal:
+    botanical name: Hedera helix
+    restriction: with caution
     parts used: leaves, berries
     key constituents:
       - saponins
@@ -60,16 +63,73 @@ ivy:
       - polyacetylenes
       - volatile oil
       - flavonoids
-    key actions:
-      - expectorant
-      - antifungal
-      - antiparasitic
+    herbal actions:
+      western:
+        - anti-inflammatory
+        - antimicrobial
+        - antirheumatic
+        - antispasmodic
+        - antitussive
+        - bronchodilator
+        - expectorant
+        - stimulant
+      chinese:
+        - clear heat and relieve toxicity
+        - cool and transform phlegm-heat
+        - dispel wind-damp
+        - release the exterior
+        - treat cough and stop wheezing
+    energetics:
+      western:
+        temperature:
+          - cool
+        moisture:
+          - dry
+        taste:
+          - astringent
+          - bitter
+          - pungent
+      ayurvedic:
+        potency:
+          - cooling
+        taste:
+          - pungent
+        quality:
+          - dry
+          - light
+        dosha:
+          - kapha decreasing
+          - pitta decreasing
+          - vata increasing
+      chinese:
+        taste:
+          - acrid
+          - astringent
+          - bitter
     uses:
       - earache
       - nasal congestion
       - throat congestion
       - bronchitis
       - cellulite
+    preparations:
+      - mouthwash
+      - decoction
+      - tincture
+      - extract
+    dosage:
+      - about 300 mg dried leaf a day, roughly 1.5 ml of a 1:5 tincture
+    safety:
+      - not recommended in pregnancy or breastfeeding
+      - handling the fresh plant can cause allergic dermatitis; wear gloves
+      - patch test before using on the skin
+      - large amounts can cause nausea, vomiting, diarrhoea and agitation
+      - well tolerated at therapeutic doses by children over 2 and older people
+    interactions:
+      - none known
+    contraindications:
+      - gastritis or stomach ulcers
+      - children under 2
   holidays:
     - beltane
     - hunting of the wren
@@ -81,3 +141,4 @@ ivy:
     - cunningham-herbs
     - kynes-correspondences
     - chevallier-herbal-medicine
+    - herbalreality-herbs

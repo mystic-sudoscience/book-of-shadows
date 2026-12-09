@@ -1,4 +1,5 @@
 ginger:
+  botanical name: Zingiber officinale
   type: misc
   planet: mars
   element: fire
@@ -72,14 +73,75 @@ ginger:
       - oleoresin
       - gingerol
       - shogaols
-    key actions:
-      - anti-inflammatory
-      - supports circulation
-      - antiemetic
-      - antiviral
-      - digestive support
-      - warming
-      - immune support
+    herbal actions:
+      western:
+        - anti-inflammatory
+        - antibacterial
+        - antiemetic
+        - carminative
+        - circulatory stimulant
+        - diaphoretic
+      ayurvedic:
+        - drying action
+        - enkindle digestion
+        - pain relieving
+        - reducing hemorrhoids
+        - rejuvenating
+        - stop hiccoughs
+        - stops nausea
+        - toxin digester
+      chinese:
+        - release the exterior
+        - stop bleeding
+        - tonify the yang
+        - treat cough and stop wheezing
+        - warm and transform phlegm-cold
+        - warm the interior and expel cold
+    energetics:
+      western:
+        temperature:
+          - hot
+        moisture:
+          - dry
+        tone:
+          - toning
+        taste:
+          - astringent
+          - bitter
+          - pungent
+      ayurvedic:
+        potency:
+          - heating
+        taste:
+          - sweet
+        quality:
+          - dry
+          - heavy
+          - light
+          - unctuous
+        dosha:
+          - kapha decreasing
+          - pitta increasing
+          - vata decreasing
+        tissue:
+          - blood
+          - bone
+          - fat
+          - muscle
+          - nervous
+          - plasma
+          - reproductive
+      chinese:
+        temperature:
+          - hot
+          - warm
+        taste:
+          - acrid
+        channel:
+          - heart
+          - lung
+          - spleen
+          - stomach
     uses:
       - nausea
       - motion sickness
@@ -106,8 +168,15 @@ ginger:
       - capsules
       - tincture
       - essential oil
+    dosage:
+      - dried root, 0.75-3 g a day; up to 6 g for nausea, or 3 g in pregnancy
+      - fresh root, 2-3 times the dried amount
+    safety:
+      - very safe as food; large doses can cause indigestion
+      - safe in pregnancy at recommended doses and compatible with breastfeeding
   citation:
     - cunningham-herbs
     - kynes-correspondences
     - chevallier-herbal-medicine
     - riteofritual-apothecary
+    - herbalreality-herbs

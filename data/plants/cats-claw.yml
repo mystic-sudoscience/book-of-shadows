@@ -1,4 +1,5 @@
 cat's claw:
+  botanical name: Uncaria tomentosa
   parts used: bark
   planet: jupiter, mars, uranus
   element: fire
@@ -12,8 +13,54 @@ cat's claw:
     - psychic ability
     - shamanic work
   medicinal:
-    key actions:
-      - anti-inflammatory
-      - immune support
+    herbal actions:
+      western:
+        - adaptogen
+        - anti-inflammatory
+        - antimicrobial
+        - antioxidant
+        - antirheumatic
+        - antitussive
+        - astringent
+        - bitter
+        - diuretic
+        - febrifuge
+        - immunomodulant
+        - nervine
+        - styptic
+        - vulnerary
+    energetics:
+      western:
+        temperature:
+          - cool
+        tone:
+          - toning
+        taste:
+          - astringent
+          - bitter
+          - sour
+    preparations:
+      - tincture
+      - infusion
+      - extract
+      - decoction
+    dosage:
+      - liquid extract 1:2, 4.5-11 ml a day
+      - decoction, 2-30 g dried bark a day
+    safety:
+      - generally safe, with few side effects in studies
+      - occasional side effects include diarrhoea, constipation, indigestion and worsening acne
+      - stop before surgery, as it may thin the blood
+    interactions:
+      - raises blood levels of drugs broken down by the liver enzyme cyp3a4, such as cyclosporine and some benzodiazepines
+      - may interact with antihistamines, cancer drugs, antifungals, antivirals and oral contraceptives
+      - avoid with immunosuppressant drugs or after organ or bone marrow transplant
+      - may add to diuretics and blood pressure, cholesterol and blood-thinning drugs
+    contraindications:
+      - pregnancy, breastfeeding or trying to conceive
+      - children
+      - autoimmune conditions, unless advised by a practitioner
+      - bleeding disorders, kidney disease, leukaemia or low blood pressure
   citation:
     - riteofritual-apothecary
+    - herbalreality-herbs

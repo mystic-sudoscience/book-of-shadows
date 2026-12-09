@@ -1,4 +1,5 @@
 mustard:
+  botanical name: Brassica spp.
   parts used: seeds, leaves
   planet: mars
   element: fire
@@ -48,12 +49,67 @@ mustard:
     dogs: true
     cats: true
   medicinal:
-    key actions:
-      - digestive support
-      - cardiotonic
-      - antioxidant
-      - anti-inflammatory
+    herbal actions:
+      western:
+        - anti-inflammatory
+        - antimicrobial
+        - antioxidant
+        - antipyretic
+        - antirheumatic
+        - carminative
+        - demulcent
+        - diaphoretic
+        - diuretic
+        - expectorant
+        - febrifuge
+        - rubefacient
+        - stimulant
+        - vasodilator
+      chinese:
+        - clear heat and dry damp
+    energetics:
+      ayurvedic:
+        potency:
+          - heating
+        taste:
+          - pungent
+        quality:
+          - dry
+          - light
+        dosha:
+          - kapha decreasing
+          - pitta increasing
+          - vata decreasing
+        tissue:
+          - blood
+          - muscle
+    preparations:
+      - infusion
+      - powder
+      - poultice
+      - infused oil
+      - ointment
+      - bath
+      - food
+    dosage:
+      - infusion, 1 teaspoon ground seed per cup for 5 minutes, up to 3 cups a day
+      - poultice, 4 tablespoons powdered seed mixed with warm water, 10-15 minutes for adults or 5-10 minutes for children over 6
+      - foot bath, 2 teaspoons powdered or crushed seed per litre of hot water for 20 minutes
+    safety:
+      - safe in food amounts
+      - the powder can burn the skin if left on more than 15-30 minutes; dilute it, and limit repeated external use to 2 weeks
+      - the extracted oil is severely toxic and should never be used inside or out
+    interactions:
+      - none known
+    contraindications:
+      - stomach ulcers, excess acid or a sensitive stomach
+      - children under 6
+      - underactive thyroid, at therapeutic doses
+      - large amounts in pregnancy; when breastfeeding use only under a practitioner
+      - kidney disorders, for external use
   citation:
     - morgana-green-witch
     - kynes-correspondences
     - riteofritual-apothecary
+    - cunningham-herbs
+    - herbalreality-herbs

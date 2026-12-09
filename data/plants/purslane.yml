@@ -1,4 +1,5 @@
 purslane:
+  botanical name: Portulaca oleracea, Portulaca sativa
   parts used: leaves, stems, flowers, seeds
   planet: moon
   element: water
@@ -32,11 +33,12 @@ purslane:
       - vitamin c
       - minerals
       - calcium
-    key actions:
-      - diuretic
-      - demulcent
-      - antioxidant
-      - anti-inflammatory
+    herbal actions:
+      western:
+        - diuretic
+        - demulcent
+        - antioxidant
+        - anti-inflammatory
     uses:
       - painful urination
       - dysentery

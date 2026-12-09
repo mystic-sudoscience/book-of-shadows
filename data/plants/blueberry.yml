@@ -1,4 +1,5 @@
 blueberry:
+  botanical name: Vaccinium frondosum, Vaccinium angustifolium, Vaccinium corymbosum, Vaccinium pallidum
   parts used: berries
   planet: moon, venus
   element: water, earth
@@ -22,12 +23,13 @@ blueberry:
       - vitamin b2
       - vitamin c
       - carotene
-    key actions:
-      - supports circulation
-      - antioxidant
-      - anti-inflammatory
-      - astringent
-      - urinary antiseptic
+    herbal actions:
+      western:
+        - circulatory stimulant
+        - antioxidant
+        - anti-inflammatory
+        - astringent
+        - antiseptic
     uses:
       - night vision
       - eye health
@@ -49,3 +51,4 @@ blueberry:
   citation:
     - morgana-green-witch
     - chevallier-herbal-medicine
+    - cunningham-herbs

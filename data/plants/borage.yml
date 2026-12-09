@@ -1,4 +1,5 @@
 borage:
+  botanical name: Borago officinalis
   type: herb & garden
   parts used: young leaves, flowers
   planet: jupiter
@@ -56,11 +57,12 @@ borage:
       - tannins
       - pyrrolizidine alkaloids
       - gamma-linolenic acid in seeds
-    key actions:
-      - demulcent
-      - emollient
-      - diuretic
-      - increases sweating
+    herbal actions:
+      western:
+        - demulcent
+        - emollient
+        - diuretic
+        - diaphoretic
     uses:
       - respiratory problems
       - inflamed skin
@@ -80,3 +82,4 @@ borage:
     - merck-vet-manual
     - nccih-herbs
     - aspca-plants
+    - cunningham-herbs

@@ -1,4 +1,5 @@
 cowslip:
+  botanical name: Primula veris
   type: misc
   parts used: leaves, flowers
   planet: venus
@@ -44,6 +45,7 @@ cowslip:
   holidays:
     - ostara
   medicinal:
+    restriction: with caution
     parts used: flowers, leaves, root
     key constituents:
       - triterpenoid saponins
@@ -51,12 +53,13 @@ cowslip:
       - phenols
       - tannins
       - volatile oil
-    key actions:
-      - expectorant
-      - sedative
-      - antispasmodic
-      - anti-inflammatory
-      - diuretic
+    herbal actions:
+      western:
+        - expectorant
+        - sedative
+        - antispasmodic
+        - anti-inflammatory
+        - diuretic
     uses:
       - coughs
       - bronchitis
@@ -66,6 +69,13 @@ cowslip:
       - asthma
       - allergies
       - rheumatism
+    safety:
+      - safe in small amounts; large doses can cause vomiting and diarrhoea
+    interactions:
+      - anticoagulants
+    contraindications:
+      - pregnancy
+      - aspirin allergy
   citation:
     - morgana-green-witch
     - cunningham-herbs

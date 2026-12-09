@@ -1,4 +1,5 @@
 kava-kava:
+  botanical name: Piper methysticum
   planet: saturn
   element: water
   properties:
@@ -26,12 +27,27 @@ kava-kava:
       - kava lactones
       - kawain
       - piperidine alkaloid pipermethysticine
-    key actions:
-      - tonic
-      - relieves anxiety
-      - urinary antiseptic
-      - analgesic
-      - sedative
+    herbal actions:
+      western:
+        - analgesic
+        - anti-inflammatory
+        - diuretic
+        - immunomodulant
+        - nervine
+        - relaxant
+        - sedative
+    energetics:
+      western:
+        temperature:
+          - warm
+        moisture:
+          - moist
+        tone:
+          - relaxing
+        taste:
+          - astringent
+          - bitter
+          - pungent
     uses:
       - anxiety
       - muscle tension
@@ -47,7 +63,27 @@ kava-kava:
     preparations:
       - tablets
       - infusion
+      - capsules
+      - extract
+      - tincture
+      - decoction
+    dosage:
+      - tincture 1:2, 3-6 ml a day
+      - decoction, 1.5-3 g dried root a day
+      - standardised extract, 100-200 mg kavalactones a day
+    safety:
+      - not for pregnancy or breastfeeding unless guided by a practitioner
+      - heavy use can cause a reversible dry, scaly, yellowish skin rash
+      - rare liver toxicity, mostly linked to acetone extracts, non-traditional varieties or other drugs; traditional water preparations have a good safety record
+      - rare movement disorders have been reported
+    interactions:
+      - may add to benzodiazepines, barbiturates and other sedatives
+      - may raise levels of drugs broken down by cyp3a4, such as midazolam
+    contraindications:
+      - liver problems, other medication or regular alcohol use, without advice
+      - do not drive after large doses
   citation:
     - cunningham-herbs
     - chevallier-herbal-medicine
     - nccih-herbs
+    - herbalreality-herbs

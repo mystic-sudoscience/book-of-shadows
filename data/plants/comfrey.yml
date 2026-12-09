@@ -1,4 +1,5 @@
 comfrey:
+  botanical name: Symphytum officinale
   type: herb & garden
   parts used: flowers, leaves, root
   planet: saturn
@@ -62,6 +63,7 @@ comfrey:
   notes:
     - used to heal broken skin
   medicinal:
+    restriction: external only
     parts used: leaves, aerial parts, root
     key constituents:
       - allantoin
@@ -72,14 +74,29 @@ comfrey:
       - asparagine
       - pyrrolizidine alkaloids
       - tannins
-    key actions:
-      - demulcent
-      - astringent
-      - anti-inflammatory
-      - wound healer
-      - tissue repair
-      - soothes bruises
-      - soothes sprains
+    herbal actions:
+      western:
+        - analgesic
+        - anti-inflammatory
+        - antioxidant
+        - antirheumatic
+        - astringent
+        - demulcent
+        - expectorant
+        - vulnerary
+    energetics:
+      western:
+        temperature:
+          - cold
+          - neutral
+        moisture:
+          - moist
+        tone:
+          - toning
+        taste:
+          - astringent
+          - bitter
+          - salty
     uses:
       - sprains
       - bruises
@@ -96,6 +113,32 @@ comfrey:
       - tincture
       - poultice
       - ointment
+      - infusion
+      - extract
+      - decoction
+      - cream
+      - wash
+    dosage:
+      - tincture 1:5 in 40%, 2-4 ml 3 times a day, up to 100 ml a week, leaf only
+      - fluid extract 1:1 in 25%, 2-8 ml 3 times a day
+      - infusion, 2-4 g dried leaf 3 times a day
+      - ointment, cream or oil with 5-30% root extract, 3 times a day; poultice of crushed fresh root or leaf
+      - keep pyrrolizidine alkaloids under 100 micrograms a day, about 11 g dried herb
+    safety:
+      - contains pyrrolizidine alkaloids, highest in the root, which can cause serious liver damage
+      - uk medical herbalists restrict the root to external use and the leaf tincture to 6 weeks
+      - european guidance allows external use only, for adults, for up to 10 days
+      - cannot be prescribed for internal use in australia and new zealand
+      - restricted to practitioner use
+    interactions:
+      - avoid with anything that speeds up liver enzyme cyp3a, such as st john's wort, schisandra and epilepsy drugs
+      - avoid with drugs that use up liver glutathione
+      - avoid with other herbs that contain pyrrolizidine alkaloids, such as coltsfoot, borage, boneset and tansy
+    contraindications:
+      - liver disease
+      - broken skin
+      - pregnancy and breastfeeding
+      - children under 18
   citation:
     - morgana-green-witch
     - cunningham-herbs
@@ -104,3 +147,4 @@ comfrey:
     - riteofritual-apothecary
     - merck-vet-manual
     - nccih-herbs
+    - herbalreality-herbs

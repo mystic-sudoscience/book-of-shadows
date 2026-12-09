@@ -1,4 +1,5 @@
 dill:
+  botanical name: Anethum graveolens
   type: herb & garden
   parts used: seeds, leaves
   planet: mercury, jupiter
@@ -70,15 +71,33 @@ dill:
       - coumarins
       - xanthones
       - triterpenes
-    key actions:
-      - carminative
-      - antispasmodic
-      - diuretic
-      - increases breast milk
-      - antioxidant
-      - digestive support
-      - lowers blood sugar
-      - tonic
+    herbal actions:
+      western:
+        - anti-inflammatory
+        - antibacterial
+        - antihyperglycaemic
+        - antihyperlipidaemic
+        - antioxidant
+        - antipruritic
+        - antispasmodic
+        - carminative
+        - digestive tonic
+        - diuretic
+        - emmenagogue
+        - expectorant
+        - galactagogue
+        - nervine
+        - stimulant
+        - stomachic
+        - vermifuge
+    energetics:
+      western:
+        temperature:
+          - cool
+        tone:
+          - toning
+        taste:
+          - aromatic
     uses:
       - gas
       - indigestion
@@ -93,6 +112,22 @@ dill:
       - low breast milk
     preparations:
       - infusion
+      - decoction
+      - tincture
+      - essential oil
+      - powder
+    dosage:
+      - tincture 1:2, 20-40 ml a week
+      - infusion, half a teaspoon of seeds per cup steeped 10 minutes
+    safety:
+      - very safe at food and therapeutic doses; rare allergy in people sensitive to the carrot family
+      - not recommended in pregnancy, as it was used to bring on labour
+      - generally considered safe when breastfeeding
+    interactions:
+      - may in theory raise lithium levels and add to diabetes medication
+      - may in theory change how some drugs are broken down
+    contraindications:
+      - none known
   holidays:
     - walpurgis
   citation:
@@ -101,3 +136,5 @@ dill:
     - chevallier-herbal-medicine
     - riteofritual-apothecary
     - aspca-plants
+    - cunningham-herbs
+    - herbalreality-herbs

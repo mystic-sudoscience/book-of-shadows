@@ -1,4 +1,5 @@
 licorice:
+  botanical name: Glycyrrhiza glabra
   planet: venus, mercury
   element: water
   zodiac sign: gemini, virgo
@@ -35,15 +36,75 @@ licorice:
       - formononetin
       - polysaccharides
       - phytosterols
-    key actions:
-      - anti-inflammatory
-      - expectorant
-      - demulcent
-      - adrenal agent
-      - laxative
-      - adaptogen
-      - respiratory support
-      - antiulcer
+    herbal actions:
+      western:
+        - adaptogen
+        - anti-inflammatory
+        - antioxidant
+        - antirheumatic
+        - antitussive
+        - carminative
+        - demulcent
+        - expectorant
+        - hepatic
+        - hepatoprotective
+        - immunomodulant
+        - laxative
+        - stomachic
+        - vulnerary
+      ayurvedic:
+        - eyesight improver
+        - life-bringing
+        - rejuvenating
+        - reproductive strength increasing
+        - stop bleeding
+        - throat soothing
+      chinese:
+        - clear heat and dry damp
+        - tonify the blood
+        - tonify the qi
+        - treat cough and stop wheezing
+    energetics:
+      western:
+        temperature:
+          - cool
+        moisture:
+          - moist
+        taste:
+          - sweet
+      ayurvedic:
+        potency:
+          - cooling
+        taste:
+          - sweet
+        quality:
+          - heavy
+        dosha:
+          - kapha decreasing
+          - pitta decreasing
+          - pitta increasing
+          - vata decreasing
+        tissue:
+          - blood
+          - bone
+          - fat
+          - muscle
+          - nervous
+          - plasma
+          - reproductive
+        channel:
+          - nervous
+          - reproductive
+      chinese:
+        temperature:
+          - neutral
+        taste:
+          - sweet
+        channel:
+          - heart
+          - lung
+          - spleen
+          - stomach
     uses:
       - mouth ulcers
       - gastritis
@@ -66,9 +127,31 @@ licorice:
       - powder
       - tincture
       - decoction
+      - infusion
+      - capsules
+    dosage:
+      - tincture 1:5 in 45%, 1-5 ml 3 times a day
+      - fluid extract 1:1 in 45%, 2-6 ml a day
+      - decoction, 3-12 g dried root per cup simmered 10-15 minutes, 3 times a day
+      - capsules, 1.5-5 g dried root a day
+      - deglycyrrhizinated extract, 1.2-4.8 ml a day
+    safety:
+      - safe in food amounts, but regular high intake can raise blood pressure, lower potassium and cause fluid retention
+      - keep glycyrrhizin under 10 mg a day; deglycyrrhizinated liquorice can be taken up to 4.5 g a day for 16 weeks
+      - not for pregnancy or breastfeeding
+      - use with caution in older people, men with impotence or infertility, and liver, kidney or heart disease
+    interactions:
+      - may interact with corticosteroids, potassium-depleting diuretics and laxatives
+      - avoid with digoxin, beta blockers and warfarin
+      - use with caution with oral contraceptives
+    contraindications:
+      - high blood pressure, fluid retention or congestive heart failure
+      - inflammatory liver disease or kidney disease
+      - severe obesity
   citation:
     - cunningham-herbs
     - chevallier-herbal-medicine
     - riteofritual-apothecary
     - nccih-herbs
     - pubchem
+    - herbalreality-herbs

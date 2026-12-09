@@ -1,4 +1,5 @@
 squill:
+  botanical name: Drimia maritima
   parts used: flowers, leaves, bulbs
   planet: mars
   element: fire
@@ -23,6 +24,7 @@ squill:
       - contains cardiac glycosides, which can interact with medicines
       - contains cardiac glycosides, which are toxic to dogs, cats, horses and livestock
   medicinal:
+    restriction: practitioner only
     parts used: bulb
     key constituents:
       - cardiac glycosides
@@ -31,15 +33,20 @@ squill:
       - stigmasterol
       - anthocyanidins
       - mucilage
-    key actions:
-      - diuretic
-      - emetic
-      - cardiotonic
-      - expectorant
+    herbal actions:
+      western:
+        - diuretic
+        - cardiotonic
+        - expectorant
     uses:
       - fluid retention
       - heart failure
       - coughs
+    safety:
+      - toxic; use only under professional supervision
+      - wear gloves when handling
+    interactions:
+      - its cardiac glycosides can interact with medicines
   citation:
     - morgana-green-witch
     - cunningham-herbs
@@ -47,3 +54,4 @@ squill:
     - csu-poisonous-plants
     - merck-vet-manual
     - pubchem
+    - gbif-backbone

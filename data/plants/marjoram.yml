@@ -1,4 +1,5 @@
 marjoram:
+  botanical name: Origanum majorana, Origanum vulgare
   type: herb & garden
   parts used: leaves
   planet: mercury
@@ -72,6 +73,7 @@ marjoram:
       - avoid as a medicine if pregnant
       - do not take essential oil internally
   medicinal:
+    botanical name: Origanum majorana
     parts used: aerial parts, essential oil
     key constituents:
       - volatile oil
@@ -83,15 +85,29 @@ marjoram:
       - caffeic acid
       - rosmarinic acid
       - triterpenoids
-    key actions:
-      - stimulant
-      - antispasmodic
-      - tonic
-      - anti-inflammatory
-      - antimicrobial
-      - antioxidant
-      - digestive support
-      - respiratory support
+    herbal actions:
+      western:
+        - anti-inflammatory
+        - antimicrobial
+        - antioxidant
+        - antispasmodic
+        - bitter
+        - carminative
+        - hepatoprotective
+        - nervine
+        - relaxant
+        - stomachic
+        - vasodilator
+    energetics:
+      western:
+        temperature:
+          - cool
+        moisture:
+          - dry
+        taste:
+          - astringent
+          - bitter
+          - sweet
     uses:
       - gas
       - colic
@@ -99,9 +115,24 @@ marjoram:
       - anxiety
       - headaches
       - insomnia
+    preparations:
+      - infusion
+      - tincture
+    dosage:
+      - tincture 1:5 in 45%, 2-3 ml in a little water up to twice a day
+      - infusion, 1 teaspoon dried herb per cup steeped 10-15 minutes, drunk hot up to 3 times a day
+    safety:
+      - safe in food amounts; some sources advise against it in pregnancy
+      - not for children or infants at medicinal doses
+    interactions:
+      - none known
+    contraindications:
+      - none known
   citation:
     - morgana-green-witch
     - kynes-correspondences
     - chevallier-herbal-medicine
     - riteofritual-apothecary
     - aspca-plants
+    - cunningham-herbs
+    - herbalreality-herbs

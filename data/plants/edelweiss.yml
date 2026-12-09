@@ -1,5 +1,7 @@
 edelweiss:
+  botanical name: Leontopodium nivale
   properties:
     - invisibility
   citation:
     - cunningham-herbs
+    - gbif-backbone

@@ -1,4 +1,5 @@
 henbane:
+  botanical name: Hyoscyamus niger
   type: misc
   parts used: flowers, seeds
   planet: saturn
@@ -34,17 +35,25 @@ henbane:
       - contains tropane alkaloids, hyoscyamine and hyoscine, which are toxic
       - contains tropane alkaloids, hyoscyamine and hyoscine, which are toxic to horses, livestock and birds
   medicinal:
+    restriction: practitioner only
     parts used: leaves, flowering tops
     key constituents:
       - tropane alkaloids
       - hyoscyamine
       - hyoscine
       - flavonoids
-    key actions:
-      - sedative
-      - analgesic
-      - antispasmodic
-      - astringent
+    herbal actions:
+      western:
+        - analgesic
+        - antispasmodic
+        - sedative
+    energetics:
+      western:
+        temperature:
+          - neutral
+        taste:
+          - bitter
+          - sweet
     uses:
       - painful urination
       - kidney stones
@@ -57,9 +66,20 @@ henbane:
       - rheumatism
     preparations:
       - oil
+      - tincture
+    dosage:
+      - practitioner only; at most 100 mg a dose, 300 mg a day, or 20 ml of a 1:10 tincture a week, started low in drop doses
+    safety:
+      - poisonous, with an effective dose close to a toxic one
+      - overdose starts with dry mouth, dilated pupils and flushing and can lead to delirium, coma and death
+      - a restricted herb in the uk and illegal in many countries
+    contraindications:
+      - pregnancy and breastfeeding
+      - glaucoma, rapid heart rhythm and urinary retention
   citation:
     - morgana-green-witch
     - cunningham-herbs
     - kynes-correspondences
     - chevallier-herbal-medicine
     - csu-poisonous-plants
+    - herbalreality-herbs

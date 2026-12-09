@@ -1,4 +1,5 @@
 astragalus:
+  botanical name: Astragalus membranaceus
   parts used: root
   planet: jupiter
   element: earth
@@ -11,11 +12,62 @@ astragalus:
     - strength
     - vitality
   medicinal:
-    key actions:
-      - immune support
-      - adaptogen
-      - anti-inflammatory
-      - supports circulation
-      - energizing
+    herbal actions:
+      western:
+        - adaptogen
+        - alterative
+        - anti-inflammatory
+        - antimicrobial
+        - antioxidant
+        - diuretic
+        - hepatoprotective
+        - immunomodulant
+        - renal tonic
+        - vasodilator
+        - vulnerary
+      chinese:
+        - drain dampness
+        - tonify the blood
+        - tonify the qi
+    energetics:
+      western:
+        temperature:
+          - warm
+        moisture:
+          - moist
+        tone:
+          - toning
+        taste:
+          - bitter
+          - salty
+          - sweet
+      chinese:
+        temperature:
+          - warm
+        taste:
+          - sweet
+        channel:
+          - lung
+          - spleen
+    preparations:
+      - powder
+      - decoction
+      - tincture
+      - capsules
+      - extract
+      - infusion
+    dosage:
+      - tincture 1:5 in 40%, 2-4 ml 3 times a day
+      - fluid extract 1:1, 4-8 ml a day
+      - decoction or powder, 10-30 g dried root a day
+    safety:
+      - avoid in pregnancy and breastfeeding unless prescribed by a medical herbalist
+      - in chinese medicine it is not used during active colds and flu, or with stagnation, damp, food stagnation or yin deficiency with heat
+    interactions:
+      - may raise the risk of low blood sugar with diabetes medication
+      - use with caution alongside immunosuppressant drugs
+    contraindications:
+      - acute infection, unless guided by a medical herbalist
   citation:
     - riteofritual-apothecary
+    - herbalreality-herbs

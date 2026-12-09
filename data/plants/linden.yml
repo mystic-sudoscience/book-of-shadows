@@ -1,4 +1,5 @@
 linden:
+  botanical name: Tilia europaea
   type: tree
   planet: jupiter, mercury
   element: air
@@ -49,6 +50,7 @@ linden:
     cats: false
     horses: false
   medicinal:
+    botanical name: Tilia × europaea, Tilia cordata
     parts used: flowers, bracts
     key constituents:
       - flavonoids
@@ -58,13 +60,29 @@ linden:
       - mucilage
       - tannins
       - volatile oil
-    key actions:
-      - antispasmodic
-      - increases sweating
-      - sedative
-      - emollient
-      - reduces fever
-      - decongestant
+    herbal actions:
+      western:
+        - anti-inflammatory
+        - antispasmodic
+        - astringent
+        - carminative
+        - demulcent
+        - diaphoretic
+        - diuretic
+        - nervine
+        - relaxant
+        - sedative
+        - thymoleptic
+    energetics:
+      western:
+        temperature:
+          - cool
+        tone:
+          - relaxing
+        taste:
+          - astringent
+          - bitter
+          - sweet
     uses:
       - tension headaches
       - sinus headaches
@@ -80,6 +98,22 @@ linden:
       - itchy skin
     preparations:
       - lotion
+      - infusion
+      - tincture
+      - extract
+      - decoction
+    dosage:
+      - tincture 1:5 in 25%, 2.5-10 ml in a little water up to 3 times a day
+      - fluid extract in 25%, 2-4 ml 3 times a day
+      - infusion, 1 teaspoon dried flowers per cup steeped 10 minutes, drunk hot 3 times a day
+    safety:
+      - safe for the whole family, with no reports of toxicity
+      - avoid in pregnancy and breastfeeding, or seek advice
+      - large doses can cause nausea; the pollen can rarely cause skin or breathing sensitivity
+    interactions:
+      - may in theory add to the side effects of lithium
+    contraindications:
+      - allergy to the mallow family
   holidays:
     - beltane
     - summer solstice
@@ -88,3 +122,5 @@ linden:
     - chevallier-herbal-medicine
     - riteofritual-apothecary
     - aspca-plants
+    - cunningham-herbs
+    - herbalreality-herbs

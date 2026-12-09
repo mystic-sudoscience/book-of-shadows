@@ -1,4 +1,5 @@
 daisy:
+  botanical name: Leucanthemum vulgare, Bellis perennis
   type: herb & garden
   planet: venus
   element: water
@@ -42,7 +43,57 @@ daisy:
     cats: true
     notes:
       - toxic to dogs and cats
+  medicinal:
+    botanical name: Bellis perennis
+    herbal actions:
+      western:
+        - alterative
+        - anti-inflammatory
+        - antimicrobial
+        - antioxidant
+        - astringent
+        - diuretic
+        - expectorant
+        - immunomodulant
+        - lymphatic
+        - thymoleptic
+        - vulnerary
+    energetics:
+      western:
+        temperature:
+          - cold
+          - cool
+        moisture:
+          - dry
+        tone:
+          - toning
+        taste:
+          - bitter
+          - salty
+          - sour
+          - sweet
+    preparations:
+      - infusion
+      - decoction
+      - tincture
+      - ointment
+      - lotion
+      - syrup
+    dosage:
+      - tincture 1:2 in 25%, 5-10 ml 3 times a day
+      - infusion, 1 teaspoon dried or 2 fresh per 300 ml cup, 3 times a day
+      - ointment, lotion or compress, 2-3 times a day
+      - doses are based on traditional use, as modern guidance is limited
+    safety:
+      - safe inside and out, but can cause allergy in people sensitive to the daisy family
+    interactions:
+      - none known
+    contraindications:
+      - dry, irritable or spasmodic cough, for internal use
+      - pregnancy, and breastfeeding unless guided by a practitioner
   citation:
     - cunningham-herbs
     - kynes-correspondences
     - aspca-plants
+    - herbalreality-herbs
+    - gbif-backbone

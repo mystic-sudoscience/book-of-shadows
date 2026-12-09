@@ -1,4 +1,5 @@
 thistle, milk:
+  botanical name: Silybum marianum, Sonchus oleraceus
   planet: mars, saturn
   element: fire, earth
   zodiac sign: virgo
@@ -19,20 +20,35 @@ thistle, milk:
   notes:
     - per cunningham, enrages snakes
   medicinal:
+    botanical name: Silybum marianum
     parts used: seeds, flower heads
     key constituents:
       - flavonolignans known as silymarin
       - bitter principles
       - polyacetylenes
-    key actions:
-      - liver support
-      - anticancer
-      - anti-allergenic
-      - increases breast milk
-      - detoxifying
-      - anti-inflammatory
-      - digestive support
-      - antioxidant
+    herbal actions:
+      western:
+        - anti-inflammatory
+        - antihyperlipidaemic
+        - antimicrobial
+        - antioxidant
+        - cholagogue and choleretic
+        - demulcent
+        - galactagogue
+        - hepatic
+        - hepatoprotective
+        - trophorestorative
+    energetics:
+      western:
+        temperature:
+          - cool
+        moisture:
+          - moist
+        tone:
+          - toning
+        taste:
+          - bitter
+          - sweet
     uses:
       - liver support
       - hepatitis
@@ -46,7 +62,24 @@ thistle, milk:
       - tincture
       - capsules
       - tablets
+      - extract
+      - infusion
+    dosage:
+      - tincture 1:5 in 25%, 2-4 ml 3 times a day
+      - fluid extract 1:1 in 25%, 4-9 ml a day
+      - decoction, 4-9 g dried seed per cup simmered 15-20 minutes, up to 3 times a day
+      - standardised capsules with at least 200 mg silymarin for serious liver damage, under a clinical herbalist
+    safety:
+      - well tolerated, and safe for children short term at suitable doses
+      - no known problems in pregnancy or breastfeeding, but consult a medical herbalist
+    interactions:
+      - may add to diabetes medication
+      - use with caution with drugs broken down by cyp2b6
+      - may speed clearance of some drugs, such as losartan and metronidazole
+    contraindications:
+      - allergy to the daisy family
   citation:
     - cunningham-herbs
     - chevallier-herbal-medicine
     - riteofritual-apothecary
+    - herbalreality-herbs

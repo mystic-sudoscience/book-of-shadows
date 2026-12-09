@@ -1,4 +1,5 @@
 eleuthero:
+  botanical name: Eleutherococcus senticosus
   type: misc
   planet: sun
   element: fire
@@ -27,11 +28,37 @@ eleuthero:
       - polysaccharides
       - triterpenoid saponins
       - glycans
-    key actions:
-      - adaptogen
-      - tonic
-      - immune support
-      - energizing
+    herbal actions:
+      western:
+        - adaptogen
+        - antioxidant
+        - aphrodisiac
+        - immunomodulant
+      chinese:
+        - nourish the heart and calm the spirit
+        - tonify the qi
+        - tonify the yang
+    energetics:
+      western:
+        temperature:
+          - warm
+        moisture:
+          - moist
+        tone:
+          - neutralising
+        taste:
+          - bitter
+          - sweet
+      chinese:
+        temperature:
+          - warm
+        taste:
+          - acrid
+          - bitter
+        channel:
+          - heart
+          - kidney
+          - spleen
     uses:
       - stress
       - nervous exhaustion
@@ -44,6 +71,18 @@ eleuthero:
       - tablets
       - tincture
       - capsules
+    dosage:
+      - dried root, 1-4 g a day
+      - tincture 1:2, 2-8 ml a day
+      - take in courses, such as 6 weeks on and 2 weeks off, and no more than 2 months at a time
+    safety:
+      - mild side effects such as headache, breast tenderness and nervousness
+      - traditional russian sources advise against it in high blood pressure, nervous tension, mania and perimenopause, though this is unproven
+      - often adulterated; buy from a reputable source
+    interactions:
+      - may lower digoxin levels
+      - traditional sources advise against use with hormone treatment, antipsychotics or coffee
   citation:
     - riteofritual-apothecary
     - chevallier-herbal-medicine
+    - herbalreality-herbs

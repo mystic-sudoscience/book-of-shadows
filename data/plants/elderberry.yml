@@ -1,4 +1,5 @@
 elderberry:
+  botanical name: Sambucus canadensis
   parts used: leaves, berries, bark
   planet: venus, mercury
   element: water, air
@@ -81,6 +82,8 @@ elderberry:
       - all parts except the ripe berries are toxic, especially wilted leaves and new growth
       - remove the hard seeds from ripe berries
   medicinal:
+    botanical name: Sambucus nigra
+    restriction: with caution
     parts used: flowering tops, berries
     key constituents:
       - flavonoids
@@ -92,18 +95,34 @@ elderberry:
       - volatile oil
       - mucilage
       - tannins
-    key actions:
-      - antiviral
-      - decongestant
-      - anti-inflammatory
-      - diuretic
-      - increases sweating
-      - antioxidant
-      - immune support
-      - respiratory support
-      - digestive support
-      - demulcent
-      - skin support
+    herbal actions:
+      western:
+        - alterative
+        - anti-inflammatory
+        - antimicrobial
+        - antioxidant
+        - antiviral
+        - astringent
+        - diaphoretic
+        - expectorant
+        - immunomodulant
+        - laxative
+        - nervine
+    energetics:
+      western:
+        temperature:
+          - neutral
+        moisture:
+          - dry
+          - moist
+        tone:
+          - relaxing
+          - toning
+        taste:
+          - astringent
+          - bitter
+          - sour
+          - sweet
     uses:
       - colds
       - flu
@@ -121,6 +140,19 @@ elderberry:
       - infusion
       - tincture
       - decoction
+      - syrup
+    dosage:
+      - infusion, 10 g dried berries per cup, several cups a day
+      - syrup when acute, adults 1-2 tablespoons up to 4 times a day, children 1 teaspoon 4 times a day
+      - syrup ongoing, adults 2 teaspoons a day, children 1 teaspoon a day
+    safety:
+      - use with caution, under supervision, in pregnancy and breastfeeding
+      - the leaves can irritate sensitive skin
+      - do not take the root, bark or raw or unripe berries internally, as they can cause vomiting
+    interactions:
+      - may interact with immunosuppressant drugs
+    contraindications:
+      - none known
   holidays:
     - beltane
     - midsummer's eve
@@ -133,3 +165,5 @@ elderberry:
     - riteofritual-apothecary
     - kynes-correspondences
     - csu-poisonous-plants
+    - cunningham-herbs
+    - herbalreality-herbs

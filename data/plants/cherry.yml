@@ -1,4 +1,5 @@
 cherry:
+  botanical name: Prunus avium
   planet: venus
   element: water
   properties:
@@ -57,11 +58,12 @@ cherry:
       - carotenoids
       - vitamin c
       - melatonin
-    key actions:
-      - diuretic
-      - astringent
-      - anti-inflammatory
-      - laxative
+    herbal actions:
+      western:
+        - diuretic
+        - astringent
+        - anti-inflammatory
+        - laxative
     uses:
       - cystitis
       - nephritis

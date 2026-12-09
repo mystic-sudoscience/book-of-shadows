@@ -1,4 +1,5 @@
 knotweed:
+  botanical name: Polygonum aviculare
   planet: saturn
   element: earth
   properties:
@@ -11,11 +12,12 @@ knotweed:
       - polyphenols
       - silicic acid
       - mucilage
-    key actions:
-      - astringent
-      - diuretic
-      - expels worms
-      - stops bleeding
+    herbal actions:
+      western:
+        - astringent
+        - diuretic
+        - anthelmintic
+        - styptic
     uses:
       - diarrhea
       - dysentery

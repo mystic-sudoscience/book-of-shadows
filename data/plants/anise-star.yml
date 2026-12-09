@@ -1,4 +1,5 @@
 anise, star:
+  botanical name: Illicium verum
   parts used: seed pods
   planet: jupiter, mars
   element: fire
@@ -30,11 +31,51 @@ anise, star:
     - psychic ability
     - purification
   medicinal:
-    key actions:
-      - antiviral
-      - antibacterial
-      - digestive support
-      - expectorant
+    herbal actions:
+      western:
+        - analgesic
+        - anti-inflammatory
+        - antiemetic
+        - antimicrobial
+        - antioxidant
+        - antirheumatic
+        - antispasmodic
+        - antiviral
+        - aphrodisiac
+        - bronchodilator
+        - carminative
+        - diuretic
+        - expectorant
+        - sedative
+        - stimulant
+        - stomachic
+    energetics:
+      western:
+        temperature:
+          - warm
+        moisture:
+          - moist
+        taste:
+          - aromatic
+          - pungent
+          - sweet
+    preparations:
+      - infusion
+      - tincture
+      - essential oil
+      - inhalation
+      - decoction
+    dosage:
+      - infusion, 2-3 stars or 0.5-1 g ground seed per cup, about 3 g a day
+    safety:
+      - safe for adults and children, but can be mixed up with highly toxic japanese star anise; buy from a source that names the latin species
+      - because of that risk, avoid for young children and in pregnancy and breastfeeding
+    interactions:
+      - none known
+    contraindications:
+      - none known
   citation:
     - riteofritual-apothecary
     - kynes-correspondences
+    - cunningham-herbs
+    - herbalreality-herbs

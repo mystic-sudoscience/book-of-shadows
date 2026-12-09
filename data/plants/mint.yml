@@ -1,4 +1,5 @@
 mint:
+  botanical name: Mentha spp.
   parts used: leaves
   planet: mercury
   element: air
@@ -16,6 +17,83 @@ mint:
     dogs: true
     cats: true
     horses: true
+  medicinal:
+    botanical name: Mentha × piperita, Mentha arvensis
+    herbal actions:
+      western:
+        - analgesic
+        - antiemetic
+        - antimicrobial
+        - antipruritic
+        - antitussive
+        - carminative
+        - diaphoretic
+        - expectorant
+        - nervine
+        - sedative
+      chinese:
+        - regulate the qi
+        - release the exterior
+    energetics:
+      western:
+        temperature:
+          - cool
+        moisture:
+          - dry
+        taste:
+          - astringent
+          - sweet
+      ayurvedic:
+        potency:
+          - cooling
+          - heating
+        taste:
+          - pungent
+        quality:
+          - dry
+          - light
+        dosha:
+          - kapha decreasing
+          - pitta decreasing
+          - vata decreasing
+        tissue:
+          - blood
+          - nervous
+          - plasma
+        channel:
+          - nervous
+      chinese:
+        temperature:
+          - cool
+        taste:
+          - acrid
+        channel:
+          - liver
+          - lung
+    preparations:
+      - tincture
+      - infusion
+      - essential oil
+      - capsules
+      - oil
+    dosage:
+      - tincture 1:5 in 45%, 1-3 ml in a little water up to 3 times a day
+      - infusion, 3-6 g dried leaf per cup steeped 10-15 minutes, drunk hot 3 times a day
+    safety:
+      - well tolerated; side effects come mostly from peppermint oil, which can cause contact dermatitis
+      - do not put the oil on or near the face of infants or young children
+      - peppermint tea can reduce iron absorption
+      - safe in food amounts in pregnancy; consult a herbalist about medicinal doses in pregnancy or breastfeeding
+    interactions:
+      - peppermint oil may affect how some drugs are broken down
+    contraindications:
+      - blocked bile ducts, gallbladder inflammation or liver damage
+      - acid reflux
+      - constipation
+      - iron deficiency anaemia
+      - sensitivity to the mint family or menthol
   citation:
     - morgana-green-witch
     - aspca-plants
+    - cunningham-herbs
+    - herbalreality-herbs

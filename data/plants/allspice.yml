@@ -1,4 +1,5 @@
 allspice:
+  botanical name: Pimenta dioica
   type: misc
   parts used: berries
   planet: mars, uranus
@@ -53,15 +54,15 @@ allspice:
       - eugenol
       - lignins
       - terpenoids
-    key actions:
-      - digestive support
-      - carminative
-      - antiseptic
-      - analgesic
-      - estrogenic
-      - anti-inflammatory
-      - antifungal
-      - antiemetic
+    herbal actions:
+      western:
+        - digestive tonic
+        - carminative
+        - antiseptic
+        - analgesic
+        - anti-inflammatory
+        - antifungal
+        - antiemetic
     uses:
       - gas
       - indigestion

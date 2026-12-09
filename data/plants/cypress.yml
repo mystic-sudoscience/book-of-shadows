@@ -1,4 +1,5 @@
 cypress:
+  botanical name: Cupressus sempervirens
   type: tree
   planet: saturn
   element: earth
@@ -75,10 +76,10 @@ cypress:
       - camphene
       - cedrol
       - tannins
-    key actions:
-      - astringent
-      - antispasmodic
-      - tonic
+    herbal actions:
+      western:
+        - astringent
+        - antispasmodic
     uses:
       - varicose veins
       - hemorrhoids

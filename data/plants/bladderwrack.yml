@@ -1,4 +1,5 @@
 bladderwrack:
+  botanical name: Fucus vesiculosus
   parts used: whole plant
   planet: moon, sun
   element: water, fire
@@ -27,20 +28,64 @@ bladderwrack:
       - polysaccharides
       - minerals
       - iodine
-    key actions:
-      - thyroid stimulant
-      - immune support
-      - raises metabolic rate
-      - anti-inflammatory
-      - emollient
-      - supports circulation
+    herbal actions:
+      western:
+        - alterative
+        - anthelmintic
+        - anti-inflammatory
+        - antihyperlipidaemic
+        - antimicrobial
+        - antioxidant
+        - antirheumatic
+        - demulcent
+        - diuretic
+        - expectorant
+        - laxative
+    energetics:
+      western:
+        temperature:
+          - cool
+        moisture:
+          - moist
+        tone:
+          - toning
+        taste:
+          - salty
     uses:
       - goiter
       - underactive thyroid
       - weight loss
       - rheumatism
+    preparations:
+      - tincture
+      - infusion
+      - powder
+      - capsules
+      - tablets
+      - extract
+    dosage:
+      - tincture 1:5 in 25%, 2-6 ml 3 times a day
+      - fluid extract 1:1 in 25%, 0.5-2 ml 3 times a day
+      - infusion, 0.8-2 g dried plant 3 times a day
+      - powder, 130 mg twice a day, two hours before a meal
+      - do not exceed 400 micrograms of total iodine a day
+    safety:
+      - not for children or anyone under 18
+      - high iodine can worsen acne, and excess use has caused thyroid disorders and longer menstrual cycles
+      - prolonged use can cause diarrhoea and reduce iron absorption
+      - can accumulate heavy metals such as arsenic, so source carefully
+      - use with caution with diabetes medication or on a low-sodium diet
+    interactions:
+      - may interact with thyroid drugs such as amiodarone and carbimazole
+      - lithium can strengthen the thyroid-lowering effect of excess iodine
+      - may raise bleeding risk with anticoagulants
+    contraindications:
+      - pregnancy and breastfeeding
+      - overactive thyroid, or heart rhythm problems linked to it
+      - partial thyroid removal or hashimoto's thyroiditis
   citation:
     - morgana-green-witch
     - cunningham-herbs
     - chevallier-herbal-medicine
     - riteofritual-apothecary
+    - herbalreality-herbs

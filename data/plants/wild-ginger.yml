@@ -1,4 +1,5 @@
 wild ginger:
+  botanical name: Asarum canadense
   parts used: leaves, root
   planet: moon
   element: water
@@ -17,3 +18,4 @@ wild ginger:
       - mildly toxic to humans
   citation:
     - morgana-green-witch
+    - gbif-backbone

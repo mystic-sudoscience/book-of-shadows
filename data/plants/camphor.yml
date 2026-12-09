@@ -1,4 +1,5 @@
 camphor:
+  botanical name: Cinnamomum camphora
   planet: moon
   element: water
   properties:
@@ -21,12 +22,13 @@ camphor:
       - eugenol
       - terpineol
       - lignans
-    key actions:
-      - antiseptic
-      - counterirritant
-      - analgesic
-      - stimulant
-      - antispasmodic
+    herbal actions:
+      western:
+        - antiseptic
+        - rubefacient
+        - analgesic
+        - stimulant
+        - antispasmodic
     uses:
       - arthritis
       - rheumatism

@@ -1,4 +1,5 @@
 tarragon:
+  botanical name: Artemisia dracunculus
   parts used: leaves
   planet: neptune, mars
   element: water, fire
@@ -17,12 +18,14 @@ tarragon:
     cats: true
     horses: true
   medicinal:
-    key actions:
-      - digestive support
-      - sedative
-      - antioxidant
-      - menstrual regulation
-      - oral health support
+    herbal actions:
+      western:
+        - digestive tonic
+        - sedative
+        - antioxidant
+        - emmenagogue
+    uses:
+      - toothache
   citation:
     - riteofritual-apothecary
     - aspca-plants

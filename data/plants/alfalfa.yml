@@ -1,4 +1,5 @@
 alfalfa:
+  botanical name: Medicago sativa
   parts used: leaves, seeds, sprouts
   planet: venus, jupiter
   element: earth
@@ -26,13 +27,13 @@ alfalfa:
       - alkaloids
       - vitamins
       - porphyrins
-    key actions:
-      - estrogenic
-      - lowers cholesterol
-      - lowers blood sugar
-      - menstrual regulation
-      - anti-inflammatory
-      - diuretic
+    herbal actions:
+      western:
+        - antihyperlipidaemic
+        - antihyperglycaemic
+        - emmenagogue
+        - anti-inflammatory
+        - diuretic
     uses:
       - high cholesterol
       - menstrual problems

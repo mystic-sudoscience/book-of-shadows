@@ -1,4 +1,5 @@
 benzoin:
+  botanical name: Styrax benzoin
   planet: sun
   element: air
   properties:
@@ -13,11 +14,12 @@ benzoin:
       - benzoic acid
       - benzaldehyde
       - vanillin
-    key actions:
-      - antiseptic
-      - astringent
-      - expectorant
-      - antispasmodic
+    herbal actions:
+      western:
+        - antiseptic
+        - astringent
+        - expectorant
+        - antispasmodic
     uses:
       - cuts and scrapes
       - skin ulcers

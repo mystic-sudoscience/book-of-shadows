@@ -327,7 +327,6 @@ ACTIONS = [
     "antiemetic",
     "antifungal",
     "antigalactagogue",
-    "antimalarial",
     "antimicrobial",
     "antioxidant",
     "antiparasitic",
@@ -345,7 +344,6 @@ ACTIONS = [
     "cooling",
     "cough suppressant",
     "counterirritant",
-    "decongestant",
     "demulcent",
     "detoxifying",
     "digestive support",
@@ -353,7 +351,6 @@ ACTIONS = [
     "emetic",
     "emollient",
     "energizing",
-    "estrogenic",
     "expectorant",
     "expels worms",
     "eye support",
@@ -366,14 +363,12 @@ ACTIONS = [
     "insect repellent",
     "laxative",
     "liver support",
-    "local anesthetic",
     "lowers blood pressure",
     "lowers blood sugar",
     "lowers cholesterol",
     "lymphatic support",
     "menopause support",
     "menstrual regulation",
-    "narcotic",
     "nervine",
     "neuroprotective",
     "nutritive",
@@ -404,7 +399,6 @@ ACTIONS = [
     "tonic",
     "urinary antiseptic",
     "urinary support",
-    "uterine stimulant",
     "uterine tonic",
     "vasoconstrictor",
     "vasodilator",
@@ -2063,7 +2057,7 @@ CONSTITUENT_MAP = {
     "xanthines including caffeine, theobromine, and theophylline": ["xanthines", "caffeine", "theobromine", "theophylline"],
 }
 
-# Old `key actions` term -> term(s) for another field: removed from a plant's
+# Old `key actions` (now `herbal actions`) term -> term(s) for another field: removed from a plant's
 # key actions and added to the end of that field's list. A term also in
 # ACTION_MAP is replaced in key actions as well.
 

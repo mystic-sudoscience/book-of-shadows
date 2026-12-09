@@ -1,4 +1,5 @@
 senna:
+  botanical name: Senna marilandica, Senna alexandrina
   planet: mercury
   element: air
   properties:
@@ -12,6 +13,7 @@ senna:
       - do not take with colitis
       - contains sennosides, which are toxic in large amounts
   medicinal:
+    botanical name: Senna alexandrina
     parts used: leaves, pods
     key constituents:
       - anthraquinone glycosides
@@ -20,9 +22,18 @@ senna:
       - mucilage
       - flavonoids
       - volatile oil
-    key actions:
-      - stimulant
-      - laxative
+    herbal actions:
+      western:
+        - anthelmintic
+        - antimicrobial
+        - laxative
+        - stimulant
+      ayurvedic:
+        - moves vitality downwards
+        - strong laxative
+      chinese:
+        - drain fire
+        - relieve food stagnation
     uses:
       - constipation
       - anal fissures
@@ -31,7 +42,32 @@ senna:
       - decoction
       - infusion
       - tincture
+      - capsules
+      - syrup
+      - extract
+      - ointment
+    dosage:
+      - dried leaf, 1.5-6 g a day, or dried pods, 0.5-2 g a day
+      - liquid extract 1:2, 1.5-6 ml a day
+      - best combined with aromatic herbs such as ginger or mint to ease griping
+    safety:
+      - safe for occasional use, but high or long use causes side effects
+      - not for pregnancy, breastfeeding or children under 12 without medical supervision
+      - use for no more than 10 days at a time; see a herbalist if still constipated after 3 days
+      - may increase menstrual bleeding
+      - do not use the fresh or poorly prepared bark, which causes severe vomiting
+    interactions:
+      - avoid with diuretics, corticosteroids and heart rhythm drugs such as digoxin, as potassium loss can cause arrhythmia
+      - may reduce the effect of other oral medicines by speeding transit
+      - long use can disturb fluid and electrolyte balance and cause dependence
+    contraindications:
+      - bowel obstruction
+      - unexplained abdominal pain
+      - diarrhoea
+      - bowel inflammation such as crohn's disease, ulcerative colitis or appendicitis
   citation:
     - cunningham-herbs
     - chevallier-herbal-medicine
     - pubchem
+    - herbalreality-herbs
+    - gbif-backbone

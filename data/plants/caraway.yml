@@ -1,4 +1,5 @@
 caraway:
+  botanical name: Carum carvi
   parts used: seeds
   planet: mercury
   element: air
@@ -28,12 +29,12 @@ caraway:
       - polysaccharides
       - proteins
       - furanocoumarins
-    key actions:
-      - antispasmodic
-      - carminative
-      - expectorant
-      - tonic
-      - diuretic
+    herbal actions:
+      western:
+        - antispasmodic
+        - carminative
+        - expectorant
+        - diuretic
     uses:
       - colic
       - cramps
@@ -53,3 +54,4 @@ caraway:
     - morgana-green-witch
     - chevallier-herbal-medicine
     - aspca-plants
+    - cunningham-herbs

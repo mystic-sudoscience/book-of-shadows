@@ -1,4 +1,5 @@
 coffee:
+  botanical name: Coffea arabica
   parts used: beans, grounds, oil
   planet: mars
   element: fire, air, earth
@@ -37,3 +38,4 @@ coffee:
       - caffeine is toxic to dogs and cats, so keep grounds, beans and drinks away from them
   citation:
     - awesomeon20-herbs
+    - gbif-backbone

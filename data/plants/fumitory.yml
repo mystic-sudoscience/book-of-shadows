@@ -1,4 +1,5 @@
 fumitory:
+  botanical name: Fumaria officinalis
   planet: saturn
   element: earth
   properties:
@@ -14,12 +15,13 @@ fumitory:
     key constituents:
       - isoquinoline alkaloids
       - flavonoids
-    key actions:
-      - bitter
-      - liver support
-      - increases bile flow
-      - diuretic
-      - laxative
+    herbal actions:
+      western:
+        - bitter
+        - hepatic
+        - cholagogue and choleretic
+        - diuretic
+        - laxative
     uses:
       - itchy skin
       - eczema

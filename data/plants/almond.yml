@@ -1,4 +1,5 @@
 almond:
+  botanical name: Prunus amygdalus
   parts used: nuts, oil
   planet: mercury
   element: air
@@ -13,3 +14,4 @@ almond:
   citation:
     - cunningham-herbs
     - csu-poisonous-plants
+    - gbif-backbone

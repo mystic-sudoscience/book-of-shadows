@@ -1,4 +1,5 @@
 basil, holy:
+  botanical name: Ocimum tenuiflorum
   parts used: leaves
   planet: mars
   element: fire
@@ -22,13 +23,101 @@ basil, holy:
   notes:
     - also known as tulsi.
   medicinal:
-    key actions:
-      - adaptogen
-      - anti-inflammatory
-      - antispasmodic
-      - analgesic
-      - reduces fever
-      - lowers blood sugar
+    herbal actions:
+      western:
+        - adaptogen
+        - anti-inflammatory
+        - antibacterial
+        - antifungal
+        - antihyperglycaemic
+        - antihyperlipidaemic
+        - antimicrobial
+        - antioxidant
+        - antitussive
+        - antiviral
+        - bronchodilator
+        - carminative
+        - circulatory stimulant
+        - diaphoretic
+        - digestive tonic
+        - expectorant
+        - febrifuge
+        - immunomodulant
+        - neuroprotective
+        - trophorestorative
+      ayurvedic:
+        - cleanses the blood
+        - destroying worms
+        - enkindle digestion
+        - fever alleviating
+        - heart tonics
+        - help breathing
+        - moves vitality downwards
+        - poison destroying
+        - skin disease curing
+        - stop coughing
+        - stop itching
+        - toxin digester
+    energetics:
+      western:
+        temperature:
+          - warm
+        moisture:
+          - dry
+        tone:
+          - neutralising
+          - relaxing
+        taste:
+          - aromatic
+          - bitter
+          - pungent
+      ayurvedic:
+        potency:
+          - heating
+        taste:
+          - bitter
+          - pungent
+        quality:
+          - dry
+          - light
+          - sharp
+        dosha:
+          - kapha decreasing
+          - pitta increasing
+          - vata decreasing
+        tissue:
+          - blood
+          - fat
+          - nervous
+          - plasma
+        channel:
+          - air
+          - blood
+          - food
+          - mental
+          - plasma
+          - sweat
+          - urine
+    preparations:
+      - tincture
+      - infusion
+      - powder
+      - juice
+      - decoction
+    dosage:
+      - tincture 1:5 in 45%, 2-5 ml 2-3 times a day
+      - infusion, 2-5 g up to 3 times a day
+      - leaf powder, 2-3 g a day
+      - fresh juice, 5-10 ml a day in small amounts
+    safety:
+      - safe with low toxicity
+      - not recommended in pregnancy or breastfeeding
+      - may aggravate excess pitta and dryness
+    interactions:
+      - may in theory add to anticoagulants, antiplatelets and diabetes medication
+    contraindications:
+      - prone to low blood sugar or needing close blood sugar control
   citation:
     - riteofritual-apothecary
     - kynes-correspondences
+    - herbalreality-herbs

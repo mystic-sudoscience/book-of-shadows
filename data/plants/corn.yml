@@ -1,4 +1,5 @@
 corn:
+  botanical name: Zea mays
   type: grain
   planet: venus, sun, earth
   element: earth
@@ -23,11 +24,30 @@ corn:
       - anthocyanins
       - volatile oil
       - sterols
-    key actions:
-      - demulcent
-      - diuretic
-      - increases bile flow
-      - lowers blood pressure
+    herbal actions:
+      western:
+        - diuretic
+      chinese:
+        - drain dampness
+    energetics:
+      western:
+        temperature:
+          - cool
+        moisture:
+          - dry
+        tone:
+          - toning
+        taste:
+          - sweet
+      chinese:
+        temperature:
+          - neutral
+        taste:
+          - sweet
+        channel:
+          - bladder
+          - kidney
+          - liver
     uses:
       - cystitis
       - prostate problems
@@ -44,6 +64,10 @@ corn:
       - infusion
       - capsules
       - tincture
+    dosage:
+      - standard dose
+    interactions:
+      - none known
   holidays:
     - imbolc
     - lughnasadh
@@ -81,3 +105,4 @@ corn:
     - cunningham-herbs
     - chevallier-herbal-medicine
     - kynes-correspondences
+    - herbalreality-herbs

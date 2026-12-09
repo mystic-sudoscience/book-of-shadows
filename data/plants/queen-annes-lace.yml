@@ -1,4 +1,5 @@
 queen anne's lace:
+  botanical name: Daucus carota
   parts used: flowers
   planet: mercury
   element: air
@@ -28,12 +29,13 @@ queen anne's lace:
       - limonene
       - carotene
       - porphyrins in leaves
-    key actions:
-      - diuretic
-      - detoxifying
-      - carminative
-      - promotes menstruation
-      - expels worms
+    herbal actions:
+      western:
+        - diuretic
+        - depurative
+        - carminative
+        - emmenagogue
+        - anthelmintic
     uses:
       - liver support
       - cystitis
@@ -47,3 +49,4 @@ queen anne's lace:
   citation:
     - morgana-green-witch
     - chevallier-herbal-medicine
+    - cunningham-herbs

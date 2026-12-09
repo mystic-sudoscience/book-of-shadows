@@ -1,4 +1,5 @@
 mallow:
+  botanical name: Malva sylvestris, Malva spp.
   parts used: leaves, flowers, root, seeds
   planet: moon
   element: water
@@ -17,16 +18,18 @@ mallow:
   holidays:
     - beltane
   medicinal:
+    botanical name: Malva sylvestris
     parts used: leaves, flowers, root
     key constituents:
       - flavonol glycosides
       - mucilage
       - tannins
       - malvin
-    key actions:
-      - demulcent
-      - emollient
-      - laxative
+    herbal actions:
+      western:
+        - demulcent
+        - emollient
+        - laxative
     uses:
       - inflamed skin
       - swelling
@@ -39,3 +42,4 @@ mallow:
   citation:
     - morgana-green-witch
     - chevallier-herbal-medicine
+    - cunningham-herbs

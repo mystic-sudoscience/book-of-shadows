@@ -1,4 +1,5 @@
 anise:
+  botanical name: Pimpinella anisum
   type: misc
   parts used: seeds
   planet: jupiter
@@ -65,12 +66,32 @@ anise:
       - fatty acids
       - phenylpropanoids
       - sterols
-    key actions:
-      - carminative
-      - antispasmodic
-      - expectorant
-      - estrogenic
-      - antifungal
+    herbal actions:
+      western:
+        - analgesic
+        - anti-inflammatory
+        - antimicrobial
+        - antioxidant
+        - antispasmodic
+        - aphrodisiac
+        - carminative
+        - diuretic
+        - expectorant
+        - galactagogue
+        - relaxant
+        - stomachic
+    energetics:
+      western:
+        temperature:
+          - hot
+          - warm
+        moisture:
+          - dry
+          - moist
+        tone:
+          - relaxing
+        taste:
+          - sweet
     uses:
       - gas
       - bloating
@@ -89,9 +110,32 @@ anise:
       - scabies
     preparations:
       - essential oil
+      - infusion
+      - tincture
+      - extract
+      - powder
+      - capsules
+    dosage:
+      - infusion, 0.5-1 g, 1-3 times a day
+      - tincture 1:5 in 40-50%, 1-3 ml 3 times a day
+      - powder, 1-9 g a day
+      - topical preparations with 5-10% essential oil
+    safety:
+      - safe as food and medicine, including for children at a dose adjusted for age
+      - do not confuse with star anise, which can be toxic to children
+      - use in pregnancy and breastfeeding only under a medical herbalist
+    interactions:
+      - may interact with diabetes medication, contraceptives, oestrogens and tamoxifen
+    contraindications:
+      - allergy to anise or anethole
+      - inflamed or allergic skin, as the oil can cause contact dermatitis
+      - acid reflux, as it relaxes the lower oesophageal sphincter
+      - hormone-sensitive conditions such as breast, uterine or ovarian cancer, endometriosis and fibroids
+      - pregnancy
   holidays:
     - walpurgis
   citation:
     - cunningham-herbs
     - kynes-correspondences
     - chevallier-herbal-medicine
+    - herbalreality-herbs

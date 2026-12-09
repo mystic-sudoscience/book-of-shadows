@@ -1,4 +1,5 @@
 lettuce, wild:
+  botanical name: Lactuca virosa
   parts used: leaves
   planet: moon, saturn, mars
   element: water
@@ -10,5 +11,44 @@ lettuce, wild:
     - inner darkness
     - psychic ability
     - visions
+  medicinal:
+    herbal actions:
+      western:
+        - analgesic
+        - anti-inflammatory
+        - antispasmodic
+        - antitussive
+        - nervine
+        - relaxant
+        - sedative
+      chinese:
+        - tonify the yin
+    energetics:
+      western:
+        temperature:
+          - cool
+        moisture:
+          - moist
+        tone:
+          - neutralising
+          - toning
+        taste:
+          - astringent
+          - bitter
+    preparations:
+      - tincture
+      - infusion
+    dosage:
+      - tincture 1:1 in 25%, 0.5-4 ml
+      - infusion, 1-2 teaspoons dried herb per mug steeped up to 15 minutes, up to 3 times a day
+      - dried or raw plant, 0.5-4 g a day
+    safety:
+      - large overdoses of fresh herb have caused dilated pupils, dizziness, hallucinations and heart rhythm problems; keep to the dose
+      - avoid in pregnancy and breastfeeding
+    interactions:
+      - may add to sedatives
+    contraindications:
+      - allergy to the daisy family
   citation:
     - riteofritual-apothecary
+    - herbalreality-herbs

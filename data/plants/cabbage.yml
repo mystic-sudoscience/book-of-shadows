@@ -1,4 +1,5 @@
 cabbage:
+  botanical name: Brassica oleracea
   planet: moon
   element: water
   properties:
@@ -13,9 +14,10 @@ cabbage:
       - vitamin b1
       - vitamin b2
       - vitamin c
-    key actions:
-      - detoxifying
-      - digestive support
+    herbal actions:
+      western:
+        - depurative
+        - digestive tonic
     uses:
       - swelling
       - joint pain

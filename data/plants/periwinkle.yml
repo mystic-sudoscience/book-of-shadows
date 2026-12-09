@@ -1,4 +1,5 @@
 periwinkle:
+  botanical name: Vinca minor
   type: herb & garden
   parts used: flowers, leaves
   planet: mercury, venus
@@ -47,6 +48,7 @@ periwinkle:
       - avoid if pregnant
       - contains vincamine, which is toxic in large amounts
   medicinal:
+    restriction: practitioner only
     parts used: leaves
     key constituents:
       - indole alkaloids
@@ -55,10 +57,58 @@ periwinkle:
       - vincaminine
       - bisindole alkaloid vincarubine
       - tannins
-    key actions:
-      - astringent
-      - stops bleeding
-      - supports circulation
+    herbal actions:
+      western:
+        - alterative
+        - astringent
+        - nervine
+        - vasodilator
+      ayurvedic:
+        - binding
+        - cleanses the blood
+      chinese:
+        - astringents to stabilise and bind
+        - clear heat and dry damp
+        - stop bleeding
+        - tonify the blood
+    energetics:
+      western:
+        temperature:
+          - cool
+        moisture:
+          - dry
+        tone:
+          - toning
+        taste:
+          - astringent
+          - bitter
+      ayurvedic:
+        potency:
+          - cooling
+        taste:
+          - pungent
+        quality:
+          - dry
+          - light
+        dosha:
+          - kapha increasing
+          - pitta decreasing
+          - vata increasing
+        tissue:
+          - blood
+          - nervous
+          - plasma
+        channel:
+          - mental
+          - nervous
+      chinese:
+        temperature:
+          - cool
+        taste:
+          - astringent
+          - bitter
+        channel:
+          - heart
     uses:
       - sore throats
       - gingivitis
@@ -70,9 +120,25 @@ periwinkle:
       - dementia from poor blood flow
     preparations:
       - mouthwash
+      - tincture
+      - infusion
+      - lotion
+    dosage:
+      - tincture 1:4 in 25%, never alone but as at most a quarter of a formula, 5 ml of the formula 3 times a day
+    safety:
+      - its alkaloids are strong; high doses may harm the nervous system and kidneys
+    interactions:
+      - high doses may reduce absorption of digoxin
+      - may add to blood pressure medication; monitor blood pressure
+    contraindications:
+      - pregnancy and breastfeeding
+      - low blood pressure, and before surgery
+      - brain tumours
+      - constipation
   citation:
     - morgana-green-witch
     - cunningham-herbs
     - kynes-correspondences
     - chevallier-herbal-medicine
     - pubchem
+    - herbalreality-herbs

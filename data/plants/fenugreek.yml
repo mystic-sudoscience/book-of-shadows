@@ -1,4 +1,5 @@
 fenugreek:
+  botanical name: Trigonella foenum-graecum
   planet: mercury
   element: air
   properties:
@@ -20,13 +21,37 @@ fenugreek:
       - vitamin a
       - vitamin b1
       - vitamin c
-    key actions:
-      - nutritive
-      - demulcent
-      - reduces fever
-      - increases breast milk
-      - lowers blood sugar
-      - lowers cholesterol
+    herbal actions:
+      western:
+        - anti-inflammatory
+        - demulcent
+        - galactagogue
+      ayurvedic:
+        - enkindle digestion
+        - moves vitality downwards
+        - strong laxative
+        - toxin digester
+      chinese:
+        - tonify the yang
+    energetics:
+      western:
+        temperature:
+          - warm
+        moisture:
+          - dry
+          - moist
+        taste:
+          - bitter
+          - pungent
+          - sweet
+      chinese:
+        temperature:
+          - warm
+        taste:
+          - bitter
+        channel:
+          - kidney
+          - liver
     uses:
       - convalescence
       - weight gain
@@ -45,6 +70,12 @@ fenugreek:
     preparations:
       - paste
       - douche
+      - food
+    dosage:
+      - seed, 3-10 g a day; up to 50 g as a food is safe
+    safety:
+      - a very safe food
   citation:
     - cunningham-herbs
     - chevallier-herbal-medicine
+    - herbalreality-herbs

@@ -1,4 +1,5 @@
 cedar:
+  botanical name: Cedrus libani, Cedrus spp.
   type: tree
   parts used: leaves, bark
   planet: sun
@@ -100,13 +101,13 @@ cedar:
     key constituents:
       - essential oil
       - alpha-pinene
-    key actions:
-      - antiseptic
-      - expectorant
-      - astringent
-      - diuretic
-      - sedative
-      - skin support
+    herbal actions:
+      western:
+        - antiseptic
+        - expectorant
+        - astringent
+        - diuretic
+        - sedative
     uses:
       - congestion
       - chest infections
@@ -115,6 +116,7 @@ cedar:
       - skin ulcers
       - psoriasis
       - warts
+      - skin conditions
     preparations:
       - essential oil
       - inhalation

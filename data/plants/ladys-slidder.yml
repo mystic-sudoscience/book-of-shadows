@@ -1,4 +1,5 @@
 lady's slidder:
+  botanical name: Cypripedium parviflorum
   planet: saturn
   element: water
   properties:
@@ -21,3 +22,4 @@ lady's slidder:
     - cunningham-herbs
     - chevallier-herbal-medicine
     - kynes-correspondences
+    - gbif-backbone

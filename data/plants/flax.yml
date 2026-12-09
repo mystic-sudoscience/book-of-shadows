@@ -1,4 +1,5 @@
 flax:
+  botanical name: Linum usitatissimum
   type: misc
   parts used: seeds, flowers
   planet: venus, mercury
@@ -53,12 +54,11 @@ flax:
       - mucilage
       - sterols
       - lignans
-    key actions:
-      - demulcent
-      - emollient
-      - laxative
-      - estrogenic
-      - anticancer
+    herbal actions:
+      western:
+        - demulcent
+        - emollient
+        - laxative
     uses:
       - constipation
       - colitis

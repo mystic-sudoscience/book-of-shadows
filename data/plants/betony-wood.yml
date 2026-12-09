@@ -1,4 +1,5 @@
 betony, wood:
+  botanical name: Stachys officinalis
   planet: jupiter
   element: fire
   zodiac sign: virgo
@@ -56,14 +57,32 @@ betony, wood:
       - betaine
       - choline
       - tannins
-    key actions:
-      - sedative
-      - astringent
-      - bitter
-      - tonic
-      - nervine
-      - digestive support
-      - anti-inflammatory
+    herbal actions:
+      western:
+        - alterative
+        - anti-inflammatory
+        - antioxidant
+        - antispasmodic
+        - astringent
+        - bitter
+        - carminative
+        - diaphoretic
+        - emmenagogue
+        - laxative
+        - nervine
+        - sedative
+        - trophorestorative
+        - vulnerary
+    energetics:
+      western:
+        temperature:
+          - warm
+        tone:
+          - relaxing
+        taste:
+          - astringent
+          - bitter
+          - sweet
     uses:
       - headaches
       - neuralgia
@@ -74,6 +93,19 @@ betony, wood:
       - sinus headaches
       - congestion
       - nosebleeds
+    preparations:
+      - infusion
+      - tincture
+    dosage:
+      - tincture 1:5 in 40%, 2-6 ml in a little water up to 3 times a day
+      - infusion, 1-2 teaspoons dried herb per cup steeped 15-20 minutes, 3 times a day
+    safety:
+      - safe for all ages
+      - avoid in pregnancy and breastfeeding, as it can bring on menstruation
+    interactions:
+      - none known
+    contraindications:
+      - none known
   holidays:
     - midsummer's eve
   citation:
@@ -81,3 +113,4 @@ betony, wood:
     - kynes-correspondences
     - chevallier-herbal-medicine
     - riteofritual-apothecary
+    - herbalreality-herbs

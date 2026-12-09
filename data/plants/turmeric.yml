@@ -1,4 +1,5 @@
 turmeric:
+  botanical name: Curcuma longa
   properties:
     - purification
   toxicity:
@@ -15,11 +16,84 @@ turmeric:
       - turmerone
       - bitter principles
       - resin
-    key actions:
-      - anti-inflammatory
-      - lowers cholesterol
-      - antimicrobial
-      - thins the blood
+    herbal actions:
+      western:
+        - alterative
+        - analgesic
+        - anti-inflammatory
+        - antimicrobial
+        - antioxidant
+        - antirheumatic
+        - astringent
+        - bitter
+        - carminative
+        - demulcent
+        - emmenagogue
+        - hepatoprotective
+        - immunomodulant
+        - vasodilator
+        - vulnerary
+      ayurvedic:
+        - clear the head
+        - destroying worms
+        - enhance complexion
+        - enkindle digestion
+        - pain relieving
+        - poison destroying
+        - promotes the menses
+        - scraping wastes
+        - skin disease curing
+        - stop itching
+      chinese:
+        - dispel wind-damp
+        - invigorate the blood
+        - regulate the qi
+    energetics:
+      western:
+        temperature:
+          - hot
+        moisture:
+          - dry
+        taste:
+          - pungent
+          - sour
+      ayurvedic:
+        potency:
+          - heating
+        taste:
+          - pungent
+        quality:
+          - dry
+          - light
+        dosha:
+          - kapha decreasing
+          - pitta increasing
+          - vata increasing
+        tissue:
+          - blood
+          - bone
+          - fat
+          - muscle
+          - nervous
+          - plasma
+          - reproductive
+        channel:
+          - blood
+          - fat
+          - food
+          - plasma
+          - reproductive
+      chinese:
+        temperature:
+          - aromatic
+          - warm
+        taste:
+          - acrid
+          - bitter
+        channel:
+          - liver
+          - spleen
+          - stomach
     uses:
       - gastritis
       - heartburn
@@ -41,6 +115,21 @@ turmeric:
       - powder
       - tincture
       - poultice
+      - capsules
+    dosage:
+      - tincture 1:3 in 60%, 3-15 ml a day
+      - powder, about 4 g or a heaped teaspoon 1-2 times a day
+    safety:
+      - safe in food amounts; avoid large doses in pregnancy
+      - large doses can upset the stomach
+    interactions:
+      - may weaken some chemotherapy, including alkylating agents and tamoxifen
+      - may add to anticoagulants such as warfarin
+      - may affect drugs broken down by liver enzymes
+    contraindications:
+      - stomach or duodenal ulcers
+      - gallstones or blocked bile ducts
   citation:
     - cunningham-herbs
     - chevallier-herbal-medicine
+    - herbalreality-herbs

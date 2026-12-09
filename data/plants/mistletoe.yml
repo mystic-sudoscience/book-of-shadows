@@ -1,4 +1,5 @@
 mistletoe:
+  botanical name: Viscum album, Phoradendron leucarpum
   type: misc
   parts used: whole plant
   planet: sun, jupiter, saturn
@@ -92,6 +93,8 @@ mistletoe:
     - summer solstice
     - yule
   medicinal:
+    botanical name: Viscum album
+    restriction: practitioner only
     parts used: leaves, branches, berries
     key constituents:
       - glycoproteins
@@ -102,13 +105,28 @@ mistletoe:
       - lignans
       - acetylcholine
       - polysaccharides in berries
-    key actions:
-      - lowers blood pressure
-      - sedative
-      - immune support
-      - anti-inflammatory
-      - antioxidant
-      - antibacterial
+    herbal actions:
+      western:
+        - anti-inflammatory
+        - antispasmodic
+        - astringent
+        - bitter
+        - diuretic
+        - immunomodulant
+        - nervine
+        - vasodilator
+    energetics:
+      western:
+        temperature:
+          - cool
+        moisture:
+          - dry
+        tone:
+          - neutralising
+        taste:
+          - astringent
+          - bitter
+          - sweet
     uses:
       - high blood pressure
       - anxiety
@@ -119,8 +137,26 @@ mistletoe:
       - tinnitus
       - epilepsy
       - hyperactivity
+    preparations:
+      - extract
+      - tincture
+      - capsules
+      - powder
+    dosage:
+      - tincture 1:5 in 45%, 1-2 ml in a little water up to twice a day
+    safety:
+      - use only under a qualified medical herbalist
+      - all parts are toxic at some doses; eating the leaves or berries can cause vomiting, convulsions, coma and death
+    interactions:
+      - consult a professional if taking immunosuppressants
+      - may interact with blood pressure and heart rate medication
+    contraindications:
+      - pregnancy
   citation:
     - morgana-green-witch
     - kynes-correspondences
     - chevallier-herbal-medicine
     - riteofritual-apothecary
+    - cunningham-herbs
+    - herbalreality-herbs
+    - gbif-backbone

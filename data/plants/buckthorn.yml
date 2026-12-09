@@ -1,4 +1,5 @@
 buckthorn:
+  botanical name: Rhamnus cathartica, Frangula alnus, Rhamnus spp.
   planet: saturn, moon, mercury
   element: water
   zodiac sign: scorpio, sagittarius
@@ -25,6 +26,7 @@ buckthorn:
       - berries may be harmful if eaten
       - contains frangulin, which is toxic in large amounts
   medicinal:
+    botanical name: Frangula alnus
     parts used: dried bark
     key constituents:
       - anthraquinones
@@ -35,10 +37,11 @@ buckthorn:
       - alkaloid armepavine
       - tannins
       - flavonoids
-    key actions:
-      - laxative
-      - digestive support
-      - antibacterial
+    herbal actions:
+      western:
+        - laxative
+        - digestive tonic
+        - antibacterial
     uses:
       - constipation
       - gallbladder problems
@@ -47,3 +50,4 @@ buckthorn:
     - chevallier-herbal-medicine
     - riteofritual-apothecary
     - pubchem
+    - gbif-backbone

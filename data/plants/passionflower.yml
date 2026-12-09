@@ -1,4 +1,5 @@
 passionflower:
+  botanical name: Passiflora incarnata
   parts used: leaves, flowers, stems, fruit
   planet: venus
   element: water
@@ -54,11 +55,39 @@ passionflower:
       - cyanogenic glycosides
       - gynocardin
       - indole alkaloids
-    key actions:
-      - sedative
-      - antispasmodic
-      - relaxant
-      - nervine
+    herbal actions:
+      western:
+        - analgesic
+        - antihypertensive
+        - antimicrobial
+        - antispasmodic
+        - anxiolytic
+        - bronchodilator
+        - nervine
+        - relaxant
+        - sedative
+      chinese:
+        - calm the shen
+        - drain fire
+    energetics:
+      western:
+        temperature:
+          - cool
+        tone:
+          - relaxing
+        taste:
+          - salty
+          - sweet
+      chinese:
+        temperature:
+          - cool
+        taste:
+          - bitter
+          - sour
+        channel:
+          - heart
+          - liver
+          - spleen
     uses:
       - insomnia
       - anxiety
@@ -75,9 +104,25 @@ passionflower:
       - tincture
       - infusion
       - tablets
+      - capsules
+      - extract
+      - decoction
+    dosage:
+      - tincture 1:5 in 45%, 1-8 ml a day in 2-3 doses
+      - fluid extract 1:1 in 25%, 1.5-8 ml a day
+      - infusion, 1-2 teaspoons dried herb per mug steeped 15 minutes, up to 3 times a day
+    safety:
+      - usually listed as unsafe in pregnancy and breastfeeding
+    interactions:
+      - may in theory add to sedatives, antispasmodics and anti-anxiety drugs
+      - do not take with maoi antidepressants
+    contraindications:
+      - none known
   citation:
     - morgana-green-witch
     - kynes-correspondences
     - chevallier-herbal-medicine
     - riteofritual-apothecary
     - csu-poisonous-plants
+    - cunningham-herbs
+    - herbalreality-herbs

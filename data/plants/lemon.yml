@@ -1,4 +1,5 @@
 lemon:
+  botanical name: Citrus × limon
   planet: moon, sun
   element: water, fire
   zodiac sign: leo, cancer
@@ -35,14 +36,47 @@ lemon:
       - vitamin b3
       - vitamin c
       - mucilage
-    key actions:
-      - antiseptic
-      - antirheumatic
-      - antibacterial
-      - antioxidant
-      - reduces fever
-      - supports circulation
-      - immune support
+    herbal actions:
+      western:
+        - alterative
+        - carminative
+        - cholagogue and choleretic
+        - expectorant
+        - laxative
+        - vulnerary
+      ayurvedic:
+        - eyesight improver
+        - heart tonics
+    energetics:
+      western:
+        temperature:
+          - cool
+        tone:
+          - toning
+        taste:
+          - bitter
+          - sour
+          - sweet
+      ayurvedic:
+        potency:
+          - cooling
+        taste:
+          - sour
+        quality:
+          - dry
+          - light
+        dosha:
+          - kapha decreasing
+          - pitta decreasing
+          - pitta increasing
+          - vata decreasing
+        tissue:
+          - blood
+          - bone
+          - fat
+          - muscle
+          - nervous
+          - plasma
     uses:
       - colds
       - flu
@@ -66,8 +100,23 @@ lemon:
     preparations:
       - juice
       - essential oil
+      - tincture
+      - infusion
+      - capsules
+    dosage:
+      - tincture 1:3 in 45%, 2-4 ml in a little water up to 3 times a day
+      - peel, 0.25-5 g a day in capsules or tea
+    safety:
+      - safe in food amounts in pregnancy and breastfeeding; medicinal doses are uncertain
+      - the essential oil may be unsafe in pregnancy and breastfeeding
+    interactions:
+      - none known
+    contraindications:
+      - aggravated pitta, in ayurveda
   citation:
     - cunningham-herbs
     - chevallier-herbal-medicine
     - riteofritual-apothecary
     - aspca-plants
+    - herbalreality-herbs
+    - gbif-backbone

@@ -1,4 +1,5 @@
 burdock:
+  botanical name: Arctium lappa
   type: misc
   parts used: stems, leaves, seeds, root
   planet: venus
@@ -40,13 +41,42 @@ burdock:
       - volatile oil
       - inulin
       - lignans
-    key actions:
-      - detoxifying
-      - diuretic
-      - antibacterial
-      - antiseptic
-      - anti-inflammatory
-      - skin support
+    herbal actions:
+      western:
+        - alterative
+        - anti-inflammatory
+        - antimicrobial
+        - antirheumatic
+        - bitter
+        - cholagogue and choleretic
+        - depurative
+        - diaphoretic
+        - diuretic
+        - hepatic
+        - hepatoprotective
+        - laxative
+        - stomachic
+        - vulnerary
+      chinese:
+        - clear heat and relieve toxicity
+        - release the exterior
+    energetics:
+      western:
+        temperature:
+          - cool
+        moisture:
+          - moist
+        taste:
+          - bitter
+          - sweet
+      chinese:
+        temperature:
+          - cold
+        taste:
+          - bitter
+        channel:
+          - heart
+          - lung
     uses:
       - acne
       - boils
@@ -62,9 +92,25 @@ burdock:
       - tincture
       - infusion
       - poultice
+      - capsules
+    dosage:
+      - tincture 1:5 in 25%, 2-4 ml 3 times a day
+      - decoction, 3-18 g dried root a day, starting low and increasing gradually
+    safety:
+      - no significant safety concerns apart from occasional contact dermatitis from the fresh plant
+      - its cleansing effect can temporarily worsen skin problems
+    interactions:
+      - may in theory raise bleeding risk with antiplatelet medication
+    contraindications:
+      - allergy to the daisy family
+      - diarrhoea or weakness
+      - open sores
+      - pregnancy or trying to conceive
   citation:
     - morgana-green-witch
     - kynes-correspondences
     - chevallier-herbal-medicine
     - riteofritual-apothecary
     - csu-poisonous-plants
+    - cunningham-herbs
+    - herbalreality-herbs

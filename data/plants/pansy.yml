@@ -1,4 +1,5 @@
 pansy:
+  botanical name: Viola tricolor
   parts used: flowers, leaves, seeds
   planet: saturn
   element: water
@@ -15,6 +16,7 @@ pansy:
     dogs: false
     cats: false
   medicinal:
+    botanical name: Viola odorata, Viola tricolor
     parts used: aerial parts
     key constituents:
       - saponins
@@ -23,11 +25,34 @@ pansy:
       - mucilage
       - gums
       - resin
-    key actions:
-      - anti-inflammatory
-      - detoxifying
-      - expectorant
-      - diuretic
+    herbal actions:
+      western:
+        - alterative
+        - anti-inflammatory
+        - antimicrobial
+        - antioxidant
+        - antirheumatic
+        - demulcent
+        - depurative
+        - diuretic
+        - expectorant
+        - immunomodulant
+        - laxative
+        - nervine
+        - relaxant
+        - stomachic
+        - vulnerary
+    energetics:
+      western:
+        temperature:
+          - cool
+        moisture:
+          - moist
+        tone:
+          - neutralising
+        taste:
+          - aromatic
+          - sweet
     uses:
       - eczema
       - itchy skin
@@ -41,6 +66,23 @@ pansy:
     preparations:
       - infusion
       - syrup
+      - tincture
+      - cream
+      - decoction
+    dosage:
+      - tincture 1:5 in 25%, 2-5 ml in a little water up to 3 times a day
+      - infusion, 3 g dried herb per cup, covered 10 minutes, drunk hot 1-3 times a day
+      - strong infusion, 5-20 g per litre, as a wet dressing on the skin 2-3 times a day
+    safety:
+      - consult a medical herbalist in pregnancy and breastfeeding
+      - large doses of heartsease can cause nausea and vomiting
+    interactions:
+      - none known
+    contraindications:
+      - salicylate sensitivity
+      - open wounds or large areas of damaged skin, without a herbalist's advice
   citation:
     - morgana-green-witch
     - chevallier-herbal-medicine
+    - cunningham-herbs
+    - herbalreality-herbs

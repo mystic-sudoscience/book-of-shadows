@@ -1,4 +1,5 @@
 sandalwood, red:
+  botanical name: Pterocarpus santalinus
   parts used: wood
   planet: venus, jupiter
   element: fire, earth
@@ -17,10 +18,12 @@ sandalwood, red:
   notes:
     - also known as red sanders.
   medicinal:
-    key actions:
-      - anti-inflammatory
-      - digestive support
-      - diuretic
-      - emollient
+    herbal actions:
+      western:
+        - anti-inflammatory
+        - digestive tonic
+        - diuretic
+        - emollient
   citation:
     - riteofritual-apothecary
+    - cunningham-herbs

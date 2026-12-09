@@ -1,4 +1,5 @@
 cinquefoil:
+  botanical name: Potentilla canadensis, Potentilla erecta, Potentilla reptans
   type: misc
   parts used: leaves, flowers
   planet: jupiter
@@ -83,3 +84,4 @@ cinquefoil:
     - morgana-green-witch
     - kynes-correspondences
     - aspca-plants
+    - cunningham-herbs

@@ -1,4 +1,5 @@
 orange:
+  botanical name: Citrus × sinensis
   planet: sun
   element: fire
   zodiac sign: leo
@@ -19,13 +20,15 @@ orange:
     cats: true
     horses: true
   medicinal:
-    key actions:
-      - supports circulation
-      - digestive support
-      - antioxidant
-      - immune support
+    herbal actions:
+      western:
+        - circulatory stimulant
+        - digestive tonic
+        - antioxidant
+        - immunomodulant
   citation:
     - cunningham-herbs
     - kynes-correspondences
     - riteofritual-apothecary
     - aspca-plants
+    - gbif-backbone

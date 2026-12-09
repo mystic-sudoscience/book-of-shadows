@@ -1,10 +1,12 @@
 sesame:
+  botanical name: Sesamum indicum, Sesamum orientale
   planet: sun
   element: fire
   properties:
     - money
     - lust
   medicinal:
+    botanical name: Sesamum indicum
     parts used: seeds, seed oil, root
     key constituents:
       - fixed oil
@@ -16,11 +18,53 @@ sesame:
       - vitamin b3
       - vitamin e
       - minerals
-    key actions:
-      - nutritive
-      - laxative
-      - increases breast milk
-      - lowers cholesterol
+    herbal actions:
+      western:
+        - aphrodisiac
+        - carminative
+        - demulcent
+        - nervine
+        - uterine tonic
+        - vulnerary
+      ayurvedic:
+        - aphrodisiac
+        - clear the head
+        - enhance complexion
+        - enkindle digestion
+        - rejuvenating
+        - scraping wastes
+        - strengthening
+    energetics:
+      western:
+        taste:
+          - astringent
+          - pungent
+          - sweet
+      ayurvedic:
+        potency:
+          - heating
+        taste:
+          - astringent
+          - pungent
+        quality:
+          - heavy
+          - unctuous
+        dosha:
+          - kapha increasing
+          - pitta increasing
+          - vata decreasing
+        tissue:
+          - bone
+          - nervous
+          - reproductive
+        channel:
+          - air
+          - bone
+          - female reproductive
+          - food
+          - mental
+          - nervous
+          - reproductive
     uses:
       - dizziness
       - tinnitus
@@ -31,6 +75,22 @@ sesame:
       - athlete's foot
     preparations:
       - oil
+      - powder
+      - poultice
+      - infused oil
+      - decoction
+    dosage:
+      - powdered seed, 3-6 g a day
+      - oil, 10-20 ml a day
+    safety:
+      - a valued food in pregnancy
+      - excess oil was traditionally thought to cause hiccups and breathing trouble
+    interactions:
+      - may affect diabetes and blood pressure medication and drugs broken down by the liver
+    contraindications:
+      - sesame allergy
+      - excess heat, high pitta, and eye or skin problems, in ayurveda
   citation:
     - cunningham-herbs
     - chevallier-herbal-medicine
+    - herbalreality-herbs

@@ -1,4 +1,5 @@
 foxglove:
+  botanical name: Digitalis purpurea
   type: herb & garden
   parts used: flowers, leaves
   planet: venus
@@ -37,6 +38,7 @@ foxglove:
   holidays:
     - summer solstice
   medicinal:
+    restriction: historical
     parts used: leaves
     key constituents:
       - cardiac glycosides
@@ -46,12 +48,18 @@ foxglove:
       - anthraquinones
       - flavonoids
       - saponins
-    key actions:
-      - cardiotonic
-      - diuretic
+    herbal actions:
+      western:
+        - cardiotonic
+        - diuretic
     uses:
       - heart disease
       - heart failure
+    safety:
+      - highly toxic, even when dried, and potentially fatal in overdose
+      - restricted; use only under professional supervision
+    interactions:
+      - its cardiac glycosides can interact with medicines
   citation:
     - morgana-green-witch
     - cunningham-herbs

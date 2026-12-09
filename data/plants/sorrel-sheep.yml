@@ -1,4 +1,5 @@
 sorrel, sheep:
+  botanical name: Rumex acetosella
   planet: moon, venus
   element: earth, water
   zodiac sign: taurus
@@ -17,12 +18,14 @@ sorrel, sheep:
     notes:
       - contains oxalates; large amounts are toxic, especially to grazing livestock
   medicinal:
-    key actions:
-      - digestive support
-      - lowers blood pressure
-      - diuretic
-      - laxative
-      - immune support
+    herbal actions:
+      western:
+        - digestive tonic
+        - antihypertensive
+        - diuretic
+        - laxative
+        - immunomodulant
   citation:
     - riteofritual-apothecary
     - csu-poisonous-plants
+    - gbif-backbone

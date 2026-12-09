@@ -1,4 +1,5 @@
 raspberry:
+  botanical name: Rubus idaeus
   type: herb & garden
   parts used: leaves, fruit
   planet: moon, venus
@@ -50,13 +51,44 @@ raspberry:
       - pectin
       - fruit sugars
       - fruit acids
-    key actions:
-      - astringent
-      - uterine tonic
-      - antioxidant
-      - anti-inflammatory
-      - antispasmodic
-      - menstrual regulation
+    herbal actions:
+      western:
+        - anti-inflammatory
+        - antimicrobial
+        - antioxidant
+        - astringent
+        - bitter
+        - carminative
+        - diuretic
+        - galactagogue
+        - sedative
+        - styptic
+        - uterine tonic
+        - vulnerary
+      chinese:
+        - clear heat and dry damp
+        - stop bleeding
+        - tonify the yang
+    energetics:
+      western:
+        temperature:
+          - cool
+        moisture:
+          - dry
+        tone:
+          - toning
+        taste:
+          - astringent
+          - sweet
+      chinese:
+        temperature:
+          - warm
+        taste:
+          - astringent
+          - sweet
+        channel:
+          - kidney
+          - liver
     uses:
       - preparing for childbirth
       - diarrhea
@@ -70,8 +102,25 @@ raspberry:
       - eyewash
       - mouthwash
       - lotion
+      - infusion
+      - tincture
+      - extract
+    dosage:
+      - tincture 1:5 in 25%, 2-4 ml 3 times a day
+      - fluid extract 1:1 in 25%, 4-8 ml 3 times a day
+      - infusion, 4-8 g dried leaf 3 times a day
+    safety:
+      - avoid in the first trimester; later in pregnancy and when breastfeeding use under a medical herbalist
+      - take 2 hours apart from food or medicine, as the tannins can reduce absorption
+    interactions:
+      - none known
+    contraindications:
+      - constipation, iron deficiency anaemia and malnutrition
   citation:
     - morgana-green-witch
     - kynes-correspondences
     - chevallier-herbal-medicine
     - riteofritual-apothecary
+    - cunningham-herbs
+    - herbalreality-herbs
+    - gbif-backbone

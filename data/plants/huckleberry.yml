@@ -1,4 +1,5 @@
 huckleberry:
+  botanical name: Vaccinium myrtillus, Gaylussacia spp.
   planet: venus
   element: water
   properties:
@@ -9,6 +10,7 @@ huckleberry:
     notes:
       - take on professional advice if using anticoagulants or with a bleeding disorder
   medicinal:
+    botanical name: Vaccinium myrtillus
     parts used: berries, leaves
     key constituents:
       - tannins
@@ -20,12 +22,31 @@ huckleberry:
       - vitamin b2
       - vitamin c
       - carotene
-    key actions:
-      - supports circulation
-      - antioxidant
-      - anti-inflammatory
-      - astringent
-      - urinary antiseptic
+    herbal actions:
+      western:
+        - alterative
+        - anti-inflammatory
+        - antimicrobial
+        - antioxidant
+        - antispasmodic
+        - astringent
+        - hepatoprotective
+        - immunomodulant
+        - laxative
+        - nervine
+        - trophorestorative
+    energetics:
+      western:
+        temperature:
+          - cool
+        moisture:
+          - dry
+        tone:
+          - toning
+        taste:
+          - astringent
+          - sour
+          - sweet
     uses:
       - night vision
       - eye health
@@ -44,6 +65,24 @@ huckleberry:
       - decoction
       - tablets
       - tincture
+      - powder
+      - extract
+      - infusion
+    dosage:
+      - tincture 1:5 in 25%, 5-10 ml a day
+      - fluid extract 1:1 in 25%, 3-6 ml a day
+      - infusion or decoction, 2-4 g 3 times a day
+      - about 3 g fresh berries 2-4 times a day, or 320-480 mg a day of an extract with 36% anthocyanins
+    safety:
+      - no significant side effects expected; rare stomach irritation
+      - do not eat the leaves, which can be toxic
+      - safe in food amounts in pregnancy and breastfeeding
+      - stop 2 weeks before surgery
+    interactions:
+      - may in theory add to anticoagulants, antiplatelets and diabetes medication
+    contraindications:
+      - none known
   citation:
     - cunningham-herbs
     - chevallier-herbal-medicine
+    - herbalreality-herbs

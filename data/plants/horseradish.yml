@@ -1,4 +1,5 @@
 horseradish:
+  botanical name: Armoracia rusticana
   planet: mars
   element: fire
   properties:
@@ -22,12 +23,22 @@ horseradish:
       - asparagine
       - resin
       - vitamin c
-    key actions:
-      - digestive support
-      - diuretic
-      - increases sweating
-      - expectorant
-      - antibacterial
+    herbal actions:
+      western:
+        - circulatory stimulant
+        - rubefacient
+    energetics:
+      western:
+        temperature:
+          - hot
+        moisture:
+          - dry
+        tone:
+          - neutralising
+        taste:
+          - astringent
+          - bitter
+          - pungent
     uses:
       - poor appetite
       - weak digestion
@@ -41,6 +52,15 @@ horseradish:
     preparations:
       - raw herb
       - poultice
+      - tincture
+    dosage:
+      - fresh root, 2-4 g before meals
+      - tincture in 25%, 0.25-0.5 ml a day
+      - poultice on painful joints or the chest
+    safety:
+      - grating or cutting the fresh root can irritate eyes and skin
+      - best kept in vinegar, as it loses strength quickly
   citation:
     - cunningham-herbs
     - chevallier-herbal-medicine
+    - herbalreality-herbs

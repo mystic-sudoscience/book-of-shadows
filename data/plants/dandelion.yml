@@ -1,4 +1,5 @@
 dandelion:
+  botanical name: Taraxacum officinale
   type: herb & garden
   parts used: leaves, flowers, root
   planet: jupiter, saturn
@@ -66,13 +67,39 @@ dandelion:
       - minerals
       - potassium
       - calcium
-    key actions:
-      - diuretic
-      - detoxifying
-      - bitter
-      - liver support
-      - digestive support
-      - supports circulation
+    herbal actions:
+      western:
+        - alterative
+        - anti-inflammatory
+        - antirheumatic
+        - bitter
+        - cholagogue and choleretic
+        - digestive tonic
+        - diuretic
+        - galactagogue
+        - hepatic
+        - hepatoprotective
+        - laxative
+      chinese:
+        - clear heat and dry damp
+        - clear heat and relieve toxicity
+    energetics:
+      western:
+        temperature:
+          - cool
+        moisture:
+          - dry
+        taste:
+          - astringent
+      chinese:
+        temperature:
+          - cold
+        taste:
+          - bitter
+          - sweet
+        channel:
+          - liver
+          - stomach
     uses:
       - fluid retention
       - high blood pressure
@@ -93,9 +120,25 @@ dandelion:
       - juice
       - tablets
       - tincture
+      - powder
+    dosage:
+      - root tincture 1:5 in 45%, 5-10 ml 3 times a day
+      - root decoction, 2-8 g 3 times a day
+      - leaf tincture 1:5 in 45%, 2-8 ml 3 times a day
+      - leaf infusion, 3 times a day
+    safety:
+      - generally safe, but the bitterness can cause excess stomach acid in some people
+      - the milky latex can cause dermatitis
+    interactions:
+      - use with caution with anticoagulants, diabetes medication and quinolone antibiotics
+    contraindications:
+      - blocked bile ducts or intestine, gallbladder disease or acute gallbladder inflammation
+      - allergy to the daisy family
   citation:
     - morgana-green-witch
     - kynes-correspondences
     - chevallier-herbal-medicine
     - riteofritual-apothecary
     - johnson-mystical-stitches
+    - cunningham-herbs
+    - herbalreality-herbs

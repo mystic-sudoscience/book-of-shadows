@@ -1,4 +1,5 @@
 lobelia:
+  botanical name: Lobelia inflata
   planet: saturn, neptune
   element: water
   zodiac sign: gemini
@@ -27,18 +28,17 @@ lobelia:
   notes:
     - also known as indian tobacco, pukeweed, gagroot.
   medicinal:
+    restriction: practitioner only
     parts used: aerial parts
     key constituents:
       - piperidine alkaloids
       - lobeline
       - carboxylic acids
-    key actions:
-      - respiratory stimulant
-      - antispasmodic
-      - expectorant
-      - emetic
-      - increases sweating
-      - respiratory support
+    herbal actions:
+      western:
+        - antispasmodic
+        - expectorant
+        - diaphoretic
     uses:
       - asthma
       - bronchitis
@@ -47,10 +47,17 @@ lobelia:
       - quitting smoking
       - chest infections
       - coughs
+      - respiratory problems
     preparations:
       - infusion
       - tincture
       - tablets
+    safety:
+      - use only under professional supervision
+      - high doses are toxic and may be fatal
+      - do not eat the fresh plant
+    contraindications:
+      - pregnancy
   citation:
     - cunningham-herbs
     - chevallier-herbal-medicine

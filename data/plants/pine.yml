@@ -1,4 +1,5 @@
 pine:
+  botanical name: Pinus spp.
   type: tree
   parts used: needles, branches, bark, nuts
   planet: mars, sun, jupiter
@@ -93,20 +94,21 @@ pine:
       - do not take essential oil internally except under professional supervision
       - needles and bark of ponderosa, lodgepole and some other pines can cause abortion in cattle
   medicinal:
+    botanical name: Pinus sylvestris
+    restriction: with caution
     parts used: leaves, branches, stems, seeds, essential oil
     key constituents:
       - volatile oil
       - alpha-pinene
       - resin
       - bitter principles
-    key actions:
-      - antiseptic
-      - diuretic
-      - respiratory stimulant
-      - antioxidant
-      - anti-inflammatory
-      - immune support
-      - respiratory support
+    herbal actions:
+      western:
+        - antiseptic
+        - diuretic
+        - antioxidant
+        - anti-inflammatory
+        - immunomodulant
     uses:
       - chest infections
       - asthma
@@ -114,6 +116,11 @@ pine:
       - arthritis
       - rheumatism
       - gas
+      - respiratory problems
+    safety:
+      - do not take the essential oil internally except under professional supervision
+    contraindications:
+      - prone to allergic skin reactions
   holidays:
     - beltane
     - midsummer's eve
@@ -125,3 +132,4 @@ pine:
     - riteofritual-apothecary
     - johnson-mystical-stitches
     - csu-poisonous-plants
+    - cunningham-herbs

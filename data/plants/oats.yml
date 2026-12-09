@@ -1,4 +1,5 @@
 oats:
+  botanical name: Avena sativa
   type: grain
   planet: venus, earth
   element: earth
@@ -23,12 +24,29 @@ oats:
       - b vitamins
       - minerals
       - calcium
-    key actions:
-      - tonic
-      - antidepressant
-      - nervine
-      - emollient
-      - lowers cholesterol
+    herbal actions:
+      western:
+        - adaptogen
+        - antidepressant
+        - antioxidant
+        - demulcent
+        - emollient
+        - galactagogue
+        - nervine
+        - nutritive
+        - relaxant
+        - trophorestorative
+        - vulnerary
+    energetics:
+      western:
+        temperature:
+          - cool
+        moisture:
+          - moist
+        tone:
+          - neutralising
+        taste:
+          - sweet
     uses:
       - debility
       - depression
@@ -41,6 +59,22 @@ oats:
       - eczema
     preparations:
       - decoction
+      - tincture
+      - infusion
+      - capsules
+      - food
+      - bath
+    dosage:
+      - tincture 1:5 in 25%, 3-5 ml 3 times a day
+      - infusion, 1-3 teaspoons dried oat straw per cup steeped 15 minutes, 3 times a day
+      - bath, 300-400 g oat straw boiled in 2 litres water for half an hour, or rolled oats in a muslin bag
+      - rolled oats as food
+    safety:
+      - safe in pregnancy and breastfeeding
+    interactions:
+      - may reduce absorption of some drugs, such as lovastatin
+    contraindications:
+      - coeliac disease, as oats are often contaminated with gluten
   holidays:
     - imbolc
     - lughnasadh
@@ -60,3 +94,4 @@ oats:
     - cunningham-herbs
     - chevallier-herbal-medicine
     - kynes-correspondences
+    - herbalreality-herbs

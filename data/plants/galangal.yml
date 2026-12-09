@@ -1,4 +1,5 @@
 galangal:
+  botanical name: Alpinia officinarum, Alpinia galanga
   type: misc
   parts used: root, flowers, leaves, fruit
   planet: mars
@@ -67,6 +68,7 @@ galangal:
   notes:
     - also known as low john.
   medicinal:
+    botanical name: Alpinia officinarum
     parts used: rhizome
     key constituents:
       - volatile oil
@@ -78,17 +80,20 @@ galangal:
       - galangin
       - diterpenes
       - flavonoids
-    key actions:
-      - warming
-      - digestive support
-      - carminative
-      - anti-inflammatory
-      - antiemetic
-      - antibacterial
-      - antifungal
-      - anticancer
-      - supports circulation
-      - antimicrobial
+    herbal actions:
+      western:
+        - digestive tonic
+        - carminative
+        - anti-inflammatory
+        - antiemetic
+        - antibacterial
+        - antifungal
+        - circulatory stimulant
+        - antimicrobial
+    energetics:
+      western:
+        temperature:
+          - warm
     uses:
       - gas
       - indigestion

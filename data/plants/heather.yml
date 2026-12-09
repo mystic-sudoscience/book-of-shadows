@@ -1,4 +1,5 @@
 heather:
+  botanical name: Calluna vulgaris, Erica spp.
   type: herb & garden
   parts used: stems, flowers
   planet: mercury
@@ -67,16 +68,39 @@ heather:
     - samhain
     - summer solstice
   medicinal:
+    botanical name: Calluna vulgaris
     parts used: flowering tips
     key constituents:
       - flavonoids
       - arbutin
       - tannin
       - alkaloid ericodin
-    key actions:
-      - urinary antiseptic
-      - diuretic
-      - detoxifying
+    herbal actions:
+      western:
+        - anti-inflammatory
+        - antidepressant
+        - antimicrobial
+        - antioxidant
+        - antirheumatic
+        - astringent
+        - cholagogue and choleretic
+        - diuretic
+        - relaxant
+        - sedative
+        - vulnerary
+    energetics:
+      western:
+        temperature:
+          - neutral
+        moisture:
+          - dry
+        tone:
+          - relaxing
+        taste:
+          - astringent
+          - salty
+          - sour
+          - sweet
     uses:
       - cystitis
       - urinary relief
@@ -88,7 +112,25 @@ heather:
       - chilblains
     preparations:
       - poultice
+      - infusion
+      - extract
+      - tincture
+      - decoction
+      - bath
+    dosage:
+      - tincture 1:3 in 40%, 3-12 ml a day
+      - fluid extract 1:1 in 25%, 1-2 ml a day
+      - infusion, half to 1 teaspoon per cup steeped 15 minutes, 3 times a day
+      - bath, 500 g flowering tops steeped in a few litres of water and added to a full bath
+    safety:
+      - safe at proper doses inside and out, though not formally assessed
+    interactions:
+      - none known
+    contraindications:
+      - none known; in pregnancy and breastfeeding use under a practitioner
   citation:
     - morgana-green-witch
     - kynes-correspondences
     - chevallier-herbal-medicine
+    - cunningham-herbs
+    - herbalreality-herbs

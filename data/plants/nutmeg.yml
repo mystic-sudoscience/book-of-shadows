@@ -1,4 +1,5 @@
 nutmeg:
+  botanical name: Myristica fragrans
   planet: jupiter, moon
   element: fire
   zodiac sign: leo, sagittarius
@@ -72,13 +73,67 @@ nutmeg:
       - elemicin
       - safrole
       - fixed oil known as nutmeg butter
-    key actions:
-      - carminative
-      - antispasmodic
-      - antiemetic
-      - stimulant
-      - digestive support
-      - anti-inflammatory
+    herbal actions:
+      western:
+        - aphrodisiac
+        - astringent
+        - carminative
+        - expectorant
+        - nervine
+      ayurvedic:
+        - aphrodisiac
+        - binding
+        - destroying worms
+        - enkindle digestion
+        - heart tonics
+        - intoxicating
+        - pain relieving
+        - rejuvenating
+        - sleep inducing
+        - stops digestive spasms
+        - toxin digester
+      chinese:
+        - regulate the qi
+        - warm the interior and expel cold
+    energetics:
+      western:
+        temperature:
+          - warm
+        tone:
+          - neutralising
+        taste:
+          - astringent
+          - pungent
+          - sweet
+      ayurvedic:
+        potency:
+          - heating
+        taste:
+          - pungent
+        quality:
+          - light
+        dosha:
+          - kapha decreasing
+          - pitta increasing
+          - vata decreasing
+        tissue:
+          - bone
+          - muscle
+          - nervous
+          - plasma
+          - reproductive
+        channel:
+          - nervous
+          - reproductive
+      chinese:
+        temperature:
+          - warm
+        taste:
+          - acrid
+        channel:
+          - large intestine
+          - spleen
+          - stomach
     uses:
       - gastroenteritis
       - nausea
@@ -95,9 +150,15 @@ nutmeg:
       - infusion
       - essential oil
       - ointment
+      - tincture
+    dosage:
+      - 0.5-6 g a day, or tincture 1:3 in 45%, 1-6 ml a day
+    interactions:
+      - none known, but use with caution with sedatives, blood pressure medication and antidepressants
   citation:
     - cunningham-herbs
     - kynes-correspondences
     - chevallier-herbal-medicine
     - riteofritual-apothecary
     - pubchem
+    - herbalreality-herbs

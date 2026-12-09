@@ -1,4 +1,5 @@
 patchouli:
+  botanical name: Pogostemon cablin
   planet: saturn
   element: earth
   zodiac sign: taurus, virgo, scorpio
@@ -79,12 +80,78 @@ patchouli:
       - volatile oil
       - patchoulol
       - bulnesene
-    key actions:
-      - aphrodisiac
-      - antidepressant
-      - antiseptic
-      - stimulant
-      - cognitive support
+    herbal actions:
+      western:
+        - anti-inflammatory
+        - antibacterial
+        - antidepressant
+        - antifungal
+        - antimicrobial
+        - antiseptic
+        - carminative
+        - digestive tonic
+        - diuretic
+        - febrifuge
+        - immunomodulant
+        - relaxant
+        - venotonic
+      ayurvedic:
+        - aphrodisiac
+        - clear the head
+        - fever alleviating
+        - reducing hemorrhoids
+        - skin disease curing
+        - stop diarrhoea
+        - stops nausea
+        - toxin digester
+      chinese:
+        - calm the shen
+        - clear heat and relieve toxicity
+        - invigorate the blood
+        - nourish the heart and calm the spirit
+        - tonify the qi
+    energetics:
+      western:
+        temperature:
+          - neutral
+          - warm
+        moisture:
+          - dry
+        tone:
+          - relaxing
+        taste:
+          - aromatic
+          - astringent
+          - pungent
+      ayurvedic:
+        potency:
+          - heating
+        taste:
+          - astringent
+          - bitter
+          - pungent
+        quality:
+          - dry
+          - heavy
+        dosha:
+          - vata decreasing
+        tissue:
+          - nervous
+        channel:
+          - air
+          - nervous
+      chinese:
+        temperature:
+          - neutral
+          - warm
+        taste:
+          - astringent
+        channel:
+          - heart
+          - kidney
+          - lung
+          - spleen
+          - stomach
     uses:
       - headaches
       - fevers
@@ -95,6 +162,21 @@ patchouli:
       - hemorrhoids
     preparations:
       - essential oil
+      - infusion
+      - ointment
+      - cream
+      - inhalation
+    dosage:
+      - infusion, 1-5 g dried leaf per 250 ml water, as suggested by suppliers rather than medical guidance
+      - 2-4% essential oil in a carrier oil, cream or salve
+      - diffuser, 2-3 drops in water
+    safety:
+      - the essential oil is a low allergy risk
+    interactions:
+      - anticoagulants
+    contraindications:
+      - haemophilia and other bleeding disorders
+      - major surgery
   holidays:
     - samhain
   citation:
@@ -102,3 +184,4 @@ patchouli:
     - kynes-correspondences
     - chevallier-herbal-medicine
     - riteofritual-apothecary
+    - herbalreality-herbs

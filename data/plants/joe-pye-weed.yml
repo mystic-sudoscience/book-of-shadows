@@ -1,4 +1,5 @@
 joe-pye weed:
+  botanical name: Eutrochium purpureum
   properties:
     - love
     - respect
@@ -13,8 +14,18 @@ joe-pye weed:
       - volatile oil
       - flavonoids
       - resin
-    key actions:
-      - diuretic
+    herbal actions:
+      western:
+        - astringent
+        - bitter
+        - diuretic
+    energetics:
+      western:
+        temperature:
+          - neutral
+        taste:
+          - astringent
+          - bitter
     uses:
       - kidney stones
       - bladder stones
@@ -23,6 +34,21 @@ joe-pye weed:
       - enlarged prostate
       - rheumatism
       - gout
+    preparations:
+      - decoction
+      - tincture
+    dosage:
+      - dried root, 2-4 g 1-3 times a day
+      - decoction, half to 1 teaspoon per mug simmered 15-20 minutes, half a cup per dose
+      - tincture 1:3, 3-8 ml a day
+    safety:
+      - kidney stones need medical care
+      - may contain liver-damaging pyrrolizidine alkaloids, and is sometimes adulterated with boneset; the research is mixed
+    contraindications:
+      - children
+      - pregnancy and breastfeeding
   citation:
     - cunningham-herbs
     - chevallier-herbal-medicine
+    - herbalreality-herbs
+    - gbif-backbone

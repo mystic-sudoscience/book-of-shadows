@@ -1,4 +1,5 @@
 amaranth:
+  botanical name: Amaranthus hypochondriacus
   type: herb & garden
   parts used: flowers, seeds, leaves
   planet: saturn
@@ -15,8 +16,9 @@ amaranth:
     key constituents:
       - tannins
       - red pigment
-    key actions:
-      - astringent
+    herbal actions:
+      western:
+        - astringent
     uses:
       - heavy menstrual bleeding
       - vaginal discharge

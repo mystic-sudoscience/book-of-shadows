@@ -1,4 +1,5 @@
 slippery elm:
+  botanical name: Ulmus rubra
   planet: saturn
   element: air
   properties:
@@ -14,11 +15,32 @@ slippery elm:
       - mucilage
       - starch
       - tannins
-    key actions:
-      - demulcent
-      - emollient
-      - nutritive
-      - laxative
+    herbal actions:
+      western:
+        - anti-inflammatory
+        - antimicrobial
+        - antitussive
+        - carminative
+        - demulcent
+        - diuretic
+        - expectorant
+        - laxative
+        - vulnerary
+      ayurvedic:
+        - cools burning
+        - drying action
+        - stop coughing
+        - strengthening
+    energetics:
+      western:
+        temperature:
+          - cool
+        moisture:
+          - moist
+        tone:
+          - neutralising
+        taste:
+          - sweet
     uses:
       - heartburn
       - indigestion
@@ -41,7 +63,21 @@ slippery elm:
       - capsules
       - powder
       - tablets
+      - decoction
+    dosage:
+      - 1 part powdered bark to 8 parts water, or 1 tablespoon in a pint of water
+      - simmered with water into a paste, taken internally or put on wounds
+      - on burns, wounds, inflammation and fissures, or as a drawing poultice for boils
+    safety:
+      - not for infants or small children
+      - taken by mouth it is now considered safe in pregnancy; never use it vaginally
+    interactions:
+      - none known
+    contraindications:
+      - may slow absorption of other medicines; take it 2 hours apart
   citation:
     - cunningham-herbs
     - kynes-correspondences
     - chevallier-herbal-medicine
+    - herbalreality-herbs
+    - gbif-backbone

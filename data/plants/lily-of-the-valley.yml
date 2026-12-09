@@ -1,4 +1,5 @@
 lily of the valley:
+  botanical name: Convallaria majalis
   type: herb & garden
   planet: mercury
   element: air
@@ -51,18 +52,54 @@ lily of the valley:
       - contains cardiac glycosides, which can interact with medicines
       - contains cardiac glycosides, convallotoxin and convalloside, which are toxic to dogs, cats, horses and livestock
   medicinal:
+    restriction: practitioner only
     parts used: leaves, flowers
     key constituents:
       - cardiac glycosides
       - convallotoxin
       - convalloside
       - flavonoid glycosides
-    key actions:
-      - cardiotonic
-      - diuretic
+    herbal actions:
+      western:
+        - circulatory stimulant
+        - diuretic
+        - vasodilator
+    energetics:
+      western:
+        temperature:
+          - warm
+        tone:
+          - toning
+        taste:
+          - aromatic
+          - astringent
+          - sour
+          - sweet
     uses:
       - heart failure
       - irregular heartbeat
+    preparations:
+      - tincture
+      - infusion
+      - poultice
+      - extract
+      - powder
+    dosage:
+      - practitioner only; legal maximums in the uk are 150 mg a dose, 450 mg a day and 3.1 g a week
+      - tincture 1:8 in 45%, 1.2-3.6 ml a day, at most 1.2 ml a dose and 25 ml a week
+      - fluid extract 1:1 in 45%, 0.15-0.45 ml a day, at most 3.1 ml a week
+      - infusion, 0.1-0.5 g a day
+    safety:
+      - in the uk, only a medical herbalist may supply it, after a consultation
+      - toxic signs include nausea, vomiting, rapid or irregular pulse, flushing, confusion, trembling and collapse
+    interactions:
+      - do not take with digoxin or other herbs or drugs with cardiac glycosides
+      - avoid with potassium-depleting drugs such as some diuretics, quinine and corticosteroids, and with blood pressure medication
+      - avoid with beta blockers
+    contraindications:
+      - high blood pressure
+      - low potassium
+      - pregnancy and breastfeeding
   citation:
     - cunningham-herbs
     - kynes-correspondences
@@ -71,3 +108,4 @@ lily of the valley:
     - merck-vet-manual
     - pubchem
     - aspca-plants
+    - herbalreality-herbs

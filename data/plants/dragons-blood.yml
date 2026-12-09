@@ -1,4 +1,5 @@
 dragon's blood:
+  botanical name: Calamus draco, Calamus propinquus
   type: tree
   planet: mars
   element: fire
@@ -64,3 +65,4 @@ dragon's blood:
   citation:
     - cunningham-herbs
     - kynes-correspondences
+    - gbif-backbone

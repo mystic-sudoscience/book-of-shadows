@@ -38,6 +38,13 @@ cunningham-herbs:
   publisher: Llewellyn Publications
   year: 1985
   citation: Cunningham, Scott. Cunningham’s Encyclopedia of Magical Herbs. Llewellyn Publications, 1985.
+gbif-backbone:
+  title: GBIF Backbone Taxonomy
+  website: Global Biodiversity Information Facility
+  publisher: GBIF Secretariat
+  url: www.gbif.org/dataset/d7dddbf4-2cf0-4f39-9b2a-bb099caae36c
+  accessed: 2026-12-08
+  citation: GBIF Backbone Taxonomy. Global Biodiversity Information Facility, GBIF Secretariat, www.gbif.org/dataset/d7dddbf4-2cf0-4f39-9b2a-bb099caae36c. Accessed 8 Dec. 2026.
 healthline-chakras:
   author:
     last: Stelter
@@ -49,6 +56,13 @@ healthline-chakras:
   url: www.healthline.com/health/fitness-exercise/7-chakras
   accessed: 2026-11-07
   citation: "Stelter, Gretchen. “Your 7 Chakras: What They Mean, How to Find Them, and What Happens If They’re Blocked.” Healthline, Healthline Media, 4 Oct. 2016, www.healthline.com/health/fitness-exercise/7-chakras. Accessed 7 Nov. 2026."
+herbalreality-herbs:
+  title: Herbs
+  website: Herbal Reality
+  publisher: The Earthsong Foundation
+  url: www.herbalreality.com/herbs/
+  accessed: 2026-12-08
+  citation: Herbs. Herbal Reality, The Earthsong Foundation, www.herbalreality.com/herbs/. Accessed 8 Dec. 2026.
 hermitsmirror-minor-sequences:
   author:
     last: Thomas of Hermit's Mirror

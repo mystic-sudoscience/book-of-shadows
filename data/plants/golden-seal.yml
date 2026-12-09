@@ -1,4 +1,5 @@
 golden seal:
+  botanical name: Hydrastis canadensis
   type: herb & garden
   planet: sun
   element: fire
@@ -32,12 +33,24 @@ golden seal:
       - canadine
       - volatile oil
       - resin
-    key actions:
-      - bitter
-      - anti-inflammatory
-      - antibacterial
-      - uterine stimulant
-      - stops bleeding
+    herbal actions:
+      western:
+        - anti-inflammatory
+        - antimicrobial
+        - bitter
+        - cholagogue and choleretic
+        - emmenagogue
+        - hepatic
+        - stomachic
+        - vulnerary
+    energetics:
+      western:
+        temperature:
+          - cool
+        tone:
+          - toning
+        taste:
+          - bitter
     uses:
       - mucous membrane disorders
       - sore eyes
@@ -53,8 +66,19 @@ golden seal:
       - decoction
       - infusion
       - tincture
+    dosage:
+      - dried root, 0.7-2 g a day
+      - tincture 1:3, 2-4 ml a day, or 1:5, 3.5-7 ml a day
+    safety:
+      - safe at recommended doses
+      - long use may reduce vitamin b absorption
+      - not for pregnancy or breastfeeding
+      - endangered and often adulterated; buy from sustainable, reputable sources
+    contraindications:
+      - high blood pressure
   citation:
     - cunningham-herbs
     - kynes-correspondences
     - chevallier-herbal-medicine
     - pubchem
+    - herbalreality-herbs

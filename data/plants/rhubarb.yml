@@ -1,4 +1,5 @@
 rhubarb:
+  botanical name: Rheum officinale, Rheum palmatum, Rheum tanguticum
   planet: venus
   element: earth
   properties:
@@ -17,6 +18,7 @@ rhubarb:
       - contains calcium oxalate, which can irritate the skin and eyes
       - contains calcium oxalate, which can irritate the mouth and skin of dogs and cats
   medicinal:
+    botanical name: Rheum officinale, Rheum palmatum
     parts used: rhizome
     key constituents:
       - anthraquinones
@@ -28,12 +30,53 @@ rhubarb:
       - phenolic acids
       - tannins
       - calcium oxalate
-    key actions:
-      - laxative
-      - anti-inflammatory
-      - astringent
-      - stops bleeding
-      - antibacterial
+    herbal actions:
+      western:
+        - alterative
+        - antimicrobial
+        - antioxidant
+        - antirheumatic
+        - astringent
+        - bitter
+        - cholagogue and choleretic
+        - depurative
+        - hepatic
+        - laxative
+        - vermifuge
+    energetics:
+      western:
+        temperature:
+          - cool
+        taste:
+          - salty
+          - sweet
+      ayurvedic:
+        potency:
+          - cooling
+        taste:
+          - pungent
+        quality:
+          - dry
+          - light
+        dosha:
+          - kapha decreasing
+          - pitta decreasing
+          - vata increasing
+        tissue:
+          - blood
+          - fat
+          - plasma
+        channel:
+          - female reproductive
+      chinese:
+        temperature:
+          - warm
+        taste:
+          - sour
+          - sweet
+        channel:
+          - kidney
+          - liver
     uses:
       - constipation
       - diarrhea
@@ -45,9 +88,26 @@ rhubarb:
       - decoction
       - tablets
       - tincture
+      - powder
+    dosage:
+      - dried root, about 0.5 g as an astringent for diarrhoea, or 3 g or more as a laxative
+      - decoction of the root, simmered 10 minutes, at similar doses
+      - tincture 1:3 in 25%, 1-6 ml a day
+      - as a laxative, start at the lowest dose and use no more than 2 weeks
+    safety:
+      - not for pregnancy, breastfeeding or children under 10
+    interactions:
+      - long use can lower potassium, which strengthens cardiac glycosides and affects heart rhythm drugs
+      - avoid with other potassium-lowering drugs or herbs, such as thiazide diuretics, corticosteroids and liquorice
+    contraindications:
+      - bowel obstruction or narrowing, or a slack bowel
+      - inflammatory bowel disease or appendicitis
+      - unexplained abdominal pain
+      - severe dehydration
   citation:
     - cunningham-herbs
     - chevallier-herbal-medicine
     - csu-poisonous-plants
     - merck-vet-manual
     - aspca-plants
+    - herbalreality-herbs

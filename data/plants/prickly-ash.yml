@@ -1,4 +1,5 @@
 prickly ash:
+  botanical name: Zanthoxylum americanum, Zanthoxylum clava-herculis
   planet: mars
   element: fire
   properties:
@@ -23,14 +24,36 @@ prickly ash:
       - lignans
       - volatile oil
       - tannins
-    key actions:
-      - supports circulation
-      - increases sweating
-      - antirheumatic
-      - antifungal
-      - anti-inflammatory
-      - reduces fever
-      - diuretic
+    herbal actions:
+      western:
+        - alterative
+        - analgesic
+        - anthelmintic
+        - antimicrobial
+        - antipyretic
+        - antirheumatic
+        - carminative
+        - circulatory stimulant
+        - diaphoretic
+        - diuretic
+        - emmenagogue
+        - hepatic
+        - immunomodulant
+    energetics:
+      western:
+        temperature:
+          - warm
+        moisture:
+          - dry
+        tone:
+          - toning
+        taste:
+          - astringent
+          - bitter
+          - pungent
+          - salty
+          - sour
+          - sweet
     uses:
       - arthritis
       - rheumatism
@@ -47,7 +70,23 @@ prickly ash:
       - tincture
       - tablets
       - lotion
+      - powder
+      - ointment
+      - extract
+    dosage:
+      - tincture 1:5 in 45%, 6-15 ml a day
+      - fluid extract 1:1 in 45%, 3-9 ml a day
+      - decoction, 3-9 g dried bark a day
+    safety:
+      - sources disagree on pregnancy and breastfeeding; consult a medical herbalist
+      - reduce or stop if signs of excess heat appear, such as thirst, dryness or flushing
+    interactions:
+      - may weaken antacids, proton pump inhibitors and h2 blockers
+      - may in theory add to anticoagulants
+    contraindications:
+      - inflamed or ulcerated gut, without a herbalist's advice
   citation:
     - cunningham-herbs
     - chevallier-herbal-medicine
     - riteofritual-apothecary
+    - herbalreality-herbs

@@ -1,4 +1,5 @@
 saguaro cactus:
+  botanical name: Carnegiea gigantea
   properties:
     - endurance
     - perseverance
@@ -6,3 +7,4 @@ saguaro cactus:
     - support
   citation:
     - johnson-mystical-stitches
+    - gbif-backbone

@@ -1,4 +1,5 @@
 feverfew:
+  botanical name: Tanacetum parthenium
   type: herb & garden
   parts used: flowers, leaves
   planet: venus
@@ -49,15 +50,35 @@ feverfew:
       - parthenolide
       - sesquiterpenes
       - camphor
-    key actions:
-      - anti-inflammatory
-      - analgesic
-      - reduces fever
-      - antirheumatic
-      - promotes menstruation
-      - headache relief
-      - digestive support
-      - menstrual regulation
+    herbal actions:
+      western:
+        - analgesic
+        - anthelmintic
+        - anti-inflammatory
+        - antimicrobial
+        - antipyretic
+        - antirheumatic
+        - bitter
+        - carminative
+        - diaphoretic
+        - diuretic
+        - emmenagogue
+        - nervine
+        - stimulant
+        - stomachic
+        - vasodilator
+        - vermifuge
+    energetics:
+      western:
+        temperature:
+          - cold
+        moisture:
+          - dry
+        tone:
+          - toning
+        taste:
+          - aromatic
+          - bitter
     uses:
       - migraines
       - headaches
@@ -70,6 +91,19 @@ feverfew:
       - tincture
       - capsules
       - tablets
+      - infusion
+    dosage:
+      - fresh leaf, up to 2 g a day
+      - dried leaf, up to 200 mg a day
+      - fresh leaf tincture 1:1, up to 2 ml in a little water twice a day
+      - dried leaf tincture 1:5, 1-2 ml in a little water twice a day
+    safety:
+      - unsafe in pregnancy because it brings on menstruation
+      - fresh leaves can cause mouth ulcers; freeze-dried leaves are said to be gentler
+    interactions:
+      - may in theory interact with aspirin and anticoagulants
+    contraindications:
+      - allergy to the daisy family
   citation:
     - morgana-green-witch
     - cunningham-herbs
@@ -77,3 +111,4 @@ feverfew:
     - chevallier-herbal-medicine
     - riteofritual-apothecary
     - pubchem
+    - herbalreality-herbs

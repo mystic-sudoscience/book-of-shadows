@@ -1,4 +1,5 @@
 myrrh:
+  botanical name: Commiphora myrrha
   planet: moon, sun
   element: water, air
   zodiac sign: cancer, leo
@@ -76,16 +77,67 @@ myrrh:
       - heerabolene
       - eugenol
       - furanosesquiterpenes
-    key actions:
-      - antiseptic
-      - astringent
-      - antiparasitic
-      - anti-inflammatory
-      - antiulcer
-      - wound healer
-      - oral health support
-      - antimicrobial
-      - antioxidant
+    herbal actions:
+      western:
+        - anthelmintic
+        - anti-inflammatory
+        - antibacterial
+        - antifungal
+        - antimicrobial
+        - antiseptic
+        - antispasmodic
+        - astringent
+        - carminative
+        - emmenagogue
+        - expectorant
+        - hepatoprotective
+        - styptic
+        - vulnerary
+      ayurvedic:
+        - scraping wastes
+        - toxin digester
+      chinese:
+        - calm the shen
+        - invigorate the blood
+    energetics:
+      western:
+        temperature:
+          - warm
+        moisture:
+          - dry
+        tone:
+          - toning
+        taste:
+          - aromatic
+          - astringent
+          - bitter
+      ayurvedic:
+        potency:
+          - heating
+        taste:
+          - pungent
+        quality:
+          - dry
+          - light
+        dosha:
+          - kapha decreasing
+          - vata decreasing
+        tissue:
+          - blood
+          - bone
+          - muscle
+        channel:
+          - bone
+          - reproductive
+      chinese:
+        temperature:
+          - neutral
+        taste:
+          - bitter
+        channel:
+          - heart
+          - liver
+          - spleen
     uses:
       - sore throats
       - mouth ulcers
@@ -105,8 +157,28 @@ myrrh:
       - powder
       - essential oil
       - capsules
+      - infusion
+      - gargle
+      - wash
+      - infused oil
+      - extract
+      - decoction
+    dosage:
+      - tincture 1:5, 0.5-2 ml 3 times a day, 10-30 ml a week
+      - fluid extract 1:1 in 90%, 1-4 ml 3 times a day
+      - infusion, 1-2 teaspoons powder per cup steeped 10-15 minutes, 3 times a day
+      - neat tincture on the skin; mouthwash, 5 ml in a glass of warm water
+    safety:
+      - long regarded as safe; not to be confused with guggul
+      - the essential oil can irritate the skin
+    interactions:
+      - may in theory add to diabetes medication
+      - may counter warfarin
+    contraindications:
+      - pregnancy
   citation:
     - cunningham-herbs
     - kynes-correspondences
     - chevallier-herbal-medicine
     - riteofritual-apothecary
+    - herbalreality-herbs

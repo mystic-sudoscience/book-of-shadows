@@ -1,4 +1,5 @@
 orris:
+  botanical name: Iris florentina
   planet: venus
   element: water
   zodiac sign: pisces
@@ -33,20 +34,23 @@ orris:
     - romance
     - sexuality
   medicinal:
-    key actions:
-      - detoxifying
-      - lymphatic support
-      - stimulates appetite
-      - digestive support
-      - headache relief
-      - analgesic
-      - antirheumatic
-      - laxative
-      - carminative
-      - skin support
-      - lowers blood sugar
+    herbal actions:
+      western:
+        - depurative
+        - lymphatic
+        - stomachic
+        - digestive tonic
+        - analgesic
+        - antirheumatic
+        - laxative
+        - carminative
+        - antihyperglycaemic
+    uses:
+      - headaches
+      - skin conditions
   citation:
     - cunningham-herbs
     - kynes-correspondences
     - riteofritual-apothecary
     - johnson-mystical-stitches
+    - gbif-backbone

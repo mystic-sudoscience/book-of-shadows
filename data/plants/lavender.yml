@@ -1,4 +1,5 @@
 lavender:
+  botanical name: Lavandula angustifolia
   type: herb & garden
   parts used: flowers, leaves, stems
   planet: mercury, venus, moon
@@ -88,16 +89,20 @@ lavender:
       - nerol
       - borneol
       - flavonoids
-    key actions:
-      - antispasmodic
-      - relieves anxiety
-      - antidepressant
-      - neuroprotective
-      - antimicrobial
-      - insect repellent
-      - headache relief
-      - antiseptic
-      - astringent
+    herbal actions:
+      western:
+        - antispasmodic
+        - carminative
+        - thymoleptic
+        - trophorestorative
+    energetics:
+      western:
+        temperature:
+          - cool
+        tone:
+          - relaxing
+        taste:
+          - bitter
     uses:
       - anxiety
       - insomnia
@@ -126,9 +131,19 @@ lavender:
       - essential oil
       - infusion
       - oil
+      - inhalation
+    dosage:
+      - infusion, 1-2 g dried flowers a day
+      - essential oil, 5-10 drops in 5 ml carrier oil for massage, or in hot water for steam inhalation
+    safety:
+      - do not take the essential oil internally
+      - avoid in pregnancy and breastfeeding
   citation:
     - morgana-green-witch
     - kynes-correspondences
     - chevallier-herbal-medicine
     - riteofritual-apothecary
     - aspca-plants
+    - cunningham-herbs
+    - herbalreality-herbs
+    - gbif-backbone

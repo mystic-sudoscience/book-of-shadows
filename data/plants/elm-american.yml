@@ -1,4 +1,5 @@
 elm, american:
+  botanical name: Ulmus americana
   type: tree
   parts used: leaves, bark
   planet: saturn
@@ -47,3 +48,4 @@ elm, american:
   citation:
     - morgana-green-witch
     - kynes-correspondences
+    - gbif-backbone
